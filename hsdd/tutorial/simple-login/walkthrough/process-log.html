@@ -38,7 +38,7 @@
     </div>
   </header>
   <div class="shell has-toc">
-    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#how-this-run-was-done" data-id="how-this-run-was-done">How this run was done</a></li><li><a href="#step-0-inputs" data-id="step-0-inputs">Step 0: Inputs</a></li><li><a href="#step-1-decompose-the-root-hsdd-spec" data-id="step-1-decompose-the-root-hsdd-spec">Step 1: Decompose the root (hsdd-spec)</a></li><li><a href="#step-2-record-the-cross-cutting-decision-hsdd-adr" data-id="step-2-record-the-cross-cutting-decision-hsdd-adr">Step 2: Record the cross-cutting decision (hsdd-adr)</a></li><li><a href="#step-3-author-the-contracts-hsdd-contract" data-id="step-3-author-the-contracts-hsdd-contract">Step 3: Author the contracts (hsdd-contract)</a></li><li><a href="#step-4-plan-the-phases-three-leaf-parents-hsdd-phase-plan" data-id="step-4-plan-the-phases-three-leaf-parents-hsdd-phase-plan">Step 4: Plan the phases, three leaf-parents (hsdd-phase-plan)</a></li><li><a href="#step-5-drain-the-governance-updates-hsdd-reconcile" data-id="step-5-drain-the-governance-updates-hsdd-reconcile">Step 5: Drain the governance updates (hsdd-reconcile)</a></li><li><a href="#step-6-set-up-the-coding-method-hsdd-config-setup" data-id="step-6-set-up-the-coding-method-hsdd-config-setup">Step 6: Set up the coding method (hsdd-config, Setup)</a></li><li><a href="#step-7-switch-the-phase-context-hsdd-config-the-switch" data-id="step-7-switch-the-phase-context-hsdd-config-the-switch">Step 7: Switch the phase context (hsdd-config, the switch)</a></li><li><a href="#step-8-execute-the-phases-two-lanes-in-parallel-superpowers" data-id="step-8-execute-the-phases-two-lanes-in-parallel-superpowers">Step 8: Execute the phases, two lanes in parallel (superpowers)</a><ol><li><a href="#simple-loginbackend1-gate-only-2354-to-2359-wib" data-id="simple-loginbackend1-gate-only-2354-to-2359-wib">simple-login.backend.1 (gate-only), 23:54 to 23:59 WIB</a></li><li><a href="#simple-loginbackend2-full-review-0001-to-0022-wib" data-id="simple-loginbackend2-full-review-0001-to-0022-wib">simple-login.backend.2 (full-review), 00:01 to 00:22 WIB</a></li><li><a href="#the-web-lane-simple-loginweb1-to-web3-2354-to-0047-wib" data-id="the-web-lane-simple-loginweb1-to-web3-2354-to-0047-wib">The web lane: simple-login.web.1 to web.3, 23:54 to 00:47 WIB</a></li><li><a href="#simple-loginintegration1-full-review-0051-to-0119-wib" data-id="simple-loginintegration1-full-review-0051-to-0119-wib">simple-login.integration.1 (full-review), 00:51 to 01:19 WIB</a></li></ol></li><li><a href="#closing-notes-for-the-owner" data-id="closing-notes-for-the-owner">Closing notes for the owner</a><ol><li><a href="#decisions-taken-on-your-behalf-owner-proxy" data-id="decisions-taken-on-your-behalf-owner-proxy">Decisions taken on your behalf [owner proxy]</a></li><li><a href="#rulings-made-during-execution-from-the-executing-plans-ledgers" data-id="rulings-made-during-execution-from-the-executing-plans-ledgers">Rulings made during execution (from the executing-plans ledgers)</a></li><li><a href="#deferred-minors" data-id="deferred-minors">Deferred minors</a></li><li><a href="#open-for-a-person" data-id="open-for-a-person">Open for a person</a></li><li><a href="#findings-about-hsdd-itself" data-id="findings-about-hsdd-itself">Findings about HSDD itself</a></li><li><a href="#the-numbers" data-id="the-numbers">The numbers</a></li></ol></li></ol></nav>
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#how-this-run-was-done" data-id="how-this-run-was-done">How this run was done</a></li><li><a href="#step-0-inputs" data-id="step-0-inputs">Step 0: Inputs</a></li><li><a href="#step-1-decompose-the-root-hsdd-spec" data-id="step-1-decompose-the-root-hsdd-spec">Step 1: Decompose the root (hsdd-spec)</a></li><li><a href="#step-2-record-the-cross-cutting-decisions-hsdd-adr" data-id="step-2-record-the-cross-cutting-decisions-hsdd-adr">Step 2: Record the cross-cutting decisions (hsdd-adr)</a></li><li><a href="#step-3-author-the-contract-hsdd-contract" data-id="step-3-author-the-contract-hsdd-contract">Step 3: Author the contract (hsdd-contract)</a></li><li><a href="#step-4-plan-the-phases-three-leaf-parents-hsdd-phase-plan" data-id="step-4-plan-the-phases-three-leaf-parents-hsdd-phase-plan">Step 4: Plan the phases, three leaf-parents (hsdd-phase-plan)</a></li><li><a href="#step-5-drain-the-governance-updates-hsdd-reconcile" data-id="step-5-drain-the-governance-updates-hsdd-reconcile">Step 5: Drain the governance updates (hsdd-reconcile)</a></li><li><a href="#step-6-set-up-the-coding-method-hsdd-config-setup" data-id="step-6-set-up-the-coding-method-hsdd-config-setup">Step 6: Set up the coding method (hsdd-config, Setup)</a></li><li><a href="#step-7-switch-the-phase-contexts-hsdd-config" data-id="step-7-switch-the-phase-contexts-hsdd-config">Step 7: Switch the phase contexts (hsdd-config)</a><ol><li><a href="#step-7a-rewrite-web3-to-cite-d5-hsdd-phase-plan" data-id="step-7a-rewrite-web3-to-cite-d5-hsdd-phase-plan">Step 7a: Rewrite web.3 to cite D5 (hsdd-phase-plan)</a></li><li><a href="#step-7b-switch-web3-again-hsdd-config" data-id="step-7b-switch-web3-again-hsdd-config">Step 7b: Switch web.3 again (hsdd-config)</a></li></ol></li><li><a href="#step-8-execute-the-phases-two-lanes-in-parallel-superpowers" data-id="step-8-execute-the-phases-two-lanes-in-parallel-superpowers">Step 8: Execute the phases, two lanes in parallel (superpowers)</a><ol><li><a href="#simple-loginbackend1-gate-only-1248-to-1251" data-id="simple-loginbackend1-gate-only-1248-to-1251">simple-login.backend.1 (gate-only), 12:48 to 12:51</a></li><li><a href="#simple-loginweb1-gate-only-1248-to-1251" data-id="simple-loginweb1-gate-only-1248-to-1251">simple-login.web.1 (gate-only), 12:48 to 12:51</a></li><li><a href="#simple-loginweb2-spot-check-1251-to-1253" data-id="simple-loginweb2-spot-check-1251-to-1253">simple-login.web.2 (spot-check), 12:51 to 12:53</a></li><li><a href="#simple-loginbackend2-full-review-1251-to-1300" data-id="simple-loginbackend2-full-review-1251-to-1300">simple-login.backend.2 (full-review), 12:51 to 13:00</a></li><li><a href="#step-8a-rewrite-backend3-from-a-learning-hsdd-phase-plan" data-id="step-8a-rewrite-backend3-from-a-learning-hsdd-phase-plan">Step 8a: Rewrite backend.3 from a Learning (hsdd-phase-plan)</a></li><li><a href="#step-8b-switch-backend3-again-hsdd-config" data-id="step-8b-switch-backend3-again-hsdd-config">Step 8b: Switch backend.3 again (hsdd-config)</a></li><li><a href="#simple-loginweb3-full-review-1253-to-1309" data-id="simple-loginweb3-full-review-1253-to-1309">simple-login.web.3 (full-review), 12:53 to 13:09</a></li><li><a href="#simple-loginbackend3-full-review-1304-to-1321" data-id="simple-loginbackend3-full-review-1304-to-1321">simple-login.backend.3 (full-review), 13:04 to 13:21</a></li><li><a href="#what-the-reviews-of-the-lane-phases-caught" data-id="what-the-reviews-of-the-lane-phases-caught">What the reviews of the lane phases caught</a></li><li><a href="#step-8c-switch-integration1-now-that-it-is-runnable-hsdd-config" data-id="step-8c-switch-integration1-now-that-it-is-runnable-hsdd-config">Step 8c: Switch integration.1 now that it is runnable (hsdd-config)</a></li><li><a href="#simple-loginintegration1-full-review-1325-to-1402" data-id="simple-loginintegration1-full-review-1325-to-1402">simple-login.integration.1 (full-review), 13:25 to 14:02</a></li></ol></li><li><a href="#step-9-the-review-gate-signed-by-delegation" data-id="step-9-the-review-gate-signed-by-delegation">Step 9: The review gate, signed by delegation</a></li><li><a href="#decisions-for-the-owner" data-id="decisions-for-the-owner">Decisions for the owner</a><ol><li><a href="#the-twelve-answers-you-gave-and-where-each-was-used" data-id="the-twelve-answers-you-gave-and-where-each-was-used">The twelve answers you gave, and where each was used</a></li><li><a href="#decisions-taken-on-your-behalf-owner-proxy" data-id="decisions-taken-on-your-behalf-owner-proxy">Decisions taken on your behalf [owner proxy]</a></li></ol></li><li><a href="#open-for-a-person" data-id="open-for-a-person">Open for a person</a></li><li><a href="#deferred-minors" data-id="deferred-minors">Deferred minors</a></li><li><a href="#findings-about-hsdd-itself" data-id="findings-about-hsdd-itself">Findings about HSDD itself</a><ol><li><a href="#fixed-in-v0140" data-id="fixed-in-v0140">Fixed in v0.14.0</a></li><li><a href="#not-fixed" data-id="not-fixed">Not fixed</a></li></ol></li><li><a href="#the-numbers" data-id="the-numbers">The numbers</a></li></ol></nav>
     <main id="main" tabindex="-1"><header class="doc-head">
       <p class="eyebrow">Tutorial 1 · simple-login · process log</p>
       <h1>Process log: simple-login, from PRD to running code</h1>
@@ -46,684 +46,1249 @@
       <div class="cta-row"><a class="btn" href="./">← Walkthrough</a><a class="btn" href="../">Tutorial overview</a></div>
       <p class="source">Source: <a href="https://github.com/mpurbo/hsdd/blob/main/docs/tutorial/simple-login/walkthrough/process-log.md"><code>docs/tutorial/simple-login/walkthrough/process-log.md</code></a> on GitHub</p>
     </header>
-    <article class="prose"><p>The complete record of one HSDD run, written as it happened. The interactive
-walkthrough (<code>index.html</code> in this folder) summarizes it; this file is the
-source the walkthrough cites.</p>
+    <article class="prose"><p>The complete record of one HSDD run, written from the run&#39;s own history.
+The interactive walkthrough (<code>index.html</code> in this folder) summarizes it;
+this file is the source the walkthrough cites.</p>
+<p>This is the second recording of the tutorial. The first was made with the
+v0.10.0 skills. Release v0.14.0 changes how the skills write their
+documents, so the tutorial was recorded again from the same two inputs, as
+a new run. Nothing below describes the first recording.</p>
 <h2 id="how-this-run-was-done"><a class="anchor" href="#how-this-run-was-done" aria-hidden="true" tabindex="-1">#</a>How this run was done</h2>
 <ul>
-<li><strong>Builder:</strong> Claude (Opus 5.5) in Claude Code, one session, started
-2026-10-29 23:39 WIB.</li>
-<li><strong>Skills:</strong> the HSDD skills were followed from this repository&#39;s
-<code>skills/</code> directory at commit <code>f3d9673</code> (v0.10.0, the release on <code>main</code>).
-The superpowers skills were invoked through the Skill tool.</li>
-<li><strong>The human role.</strong> HSDD stops for a human at a few places: the &quot;who
-builds what?&quot; question, ADR acceptance, <code>request</code> resolution in
-reconcile, and every phase&#39;s review gate. The owner was asleep and asked
-for no questions, so Claude took the human role at those stops and
-marked every such call <strong>[owner proxy]</strong> below. Each one is a decision
-the owner (or a tutorial participant) should look at, not a fact.</li>
+<li><strong>The orchestrator.</strong> One session of Claude Fable 5.2 in Claude Code ran
+the whole run on 2026-12-08. It ran no skill itself. Each HSDD step was
+one fresh agent that got the skill file, the project root and the
+owner&#39;s answers, and nothing of the earlier agents&#39; context. The
+orchestrator committed after each agent.</li>
+<li><strong>Planning agents.</strong> Steps 1 to 7, and the later rewrites and switches,
+ran on Claude Opus 5.5 at high effort. Every planning agent got the same
+brief, with the owner&#39;s twelve answers (listed under &quot;Decisions for the
+owner&quot; below).</li>
+<li><strong>Builders.</strong> <code>gate-only</code> and <code>spot-check</code> phases were built by Claude
+Sonnet 5.5 at medium effort, <code>full-review</code> phases by Claude Opus 5.5 at
+high effort. A builder&#39;s only specification was its phase&#39;s superpowers
+context file (<code>hsdd-context/superpowers/{phase-id}.md</code>). It was told not
+to open the specs, the ADRs or the source documents, so that anything the
+context lacked would show up as a finding. The builders of backend.3 and
+integration.1 were also allowed to read the verification docs of earlier
+phases.</li>
+<li><strong>Reviews.</strong> Every <code>full-review</code> phase was read by a second fresh agent
+(Claude Opus 5.5, high effort) before its commit. A reviewer wrote
+nothing. It reported to the orchestrator, which sent the findings back to
+the builder, and the builder applied them.</li>
+<li><strong>The human role.</strong> The owner answered the tutorial&#39;s open questions
+before the run. Where a step used one of those answers, this log says
+<strong>owner</strong>. Where an agent or the orchestrator decided something the owner
+had not answered, this log marks it <strong>[owner proxy]</strong>: it is a decision
+for the owner to look at, not a fact. The owner delegated the review gate
+to the orchestrator. The seven Sign-offs are therefore delegated
+sign-offs (Step 9). Each one counts as done, and each waits for the owner
+to ratify it at the next checkpoint.</li>
+<li><strong>The skills were being finished during the run.</strong> The skills were the
+ones of this repository&#39;s release branch while release v0.14.0 was being
+finished, and other agents worked on the release (the user&#39;s guide, the
+interactive guide, the changelog) in the same hours. The planning steps
+doubled as trials of the new skill texts. Where an agent reported that a
+skill left something open, the skill and the specification were fixed in
+this repository, with a test. Step 1 was run twice: the first result was
+discarded after fixes to <code>hsdd-spec</code>, and the step was run again. The
+recorded commit is the second run. The other steps were run once and
+kept, because their fixes wrote down the reading the agent had already
+taken.</li>
+<li><strong>Lockfiles are not committed.</strong> <code>package-lock.json</code> is in <code>.gitignore</code>,
+as in the first recording, because this repository&#39;s pre-commit check can
+reject a lockfile&#39;s integrity hashes. The cost is in integration.1&#39;s
+second Learning: installs float within the version ranges, and the setup
+is <code>npm install</code>, not <code>npm ci</code>.</li>
+<li><strong>The orchestrator&#39;s mistake with Node.js.</strong> The builders&#39; brief at first
+did not say which Node.js to use, and the shell&#39;s default was Node 22.
+backend.1 and web.1 passed their gates on Node 22. The orchestrator then
+sent both builders back to run the gate on Node 24.18.0 and to correct
+their verification docs. This was the orchestrator&#39;s mistake, not a
+finding about HSDD. From then on the brief named Node 24.</li>
 <li><strong>Where things live.</strong> <code>../execute/</code> is the repository the run produced:
-<code>hsdd/</code> (governance), <code>hsdd-context/</code> (per-phase contexts),
-<code>docs/superpowers/plans/</code> (one superpowers plan per phase), <code>backend/</code>,
-<code>web/</code>, and the root scripts.</li>
-<li><strong>Commits.</strong> Every step below is one or more commits on branch
-<code>feat/tutorial</code>, so <code>git log -- docs/tutorial/simple-login</code> replays the
-run in order.</li>
+<code>hsdd/</code> (the inputs under <code>hsdd/context/</code>, the specs, ADRs, the contract,
+conventions, the verification docs), <code>hsdd-context/</code> (the phase
+contexts), <code>docs/superpowers/plans/</code> (one superpowers plan per phase),
+<code>backend/</code>, <code>web/</code>, <code>e2e/</code> and the root <code>package.json</code>.</li>
+<li><strong>The replay.</strong> The run was made in a separate repository. Its history
+was then replayed into <code>../execute/</code>, one commit per commit of that
+repository, in the same order and with the same subjects. The run&#39;s
+subject &quot;Step 9&quot; (the last switch) became &quot;Step 8c&quot; here.
+<code>stages.json</code> in this folder names the replayed commit that closes each
+stage of the interactive page. Every commit this log names is a commit of
+this repository. One exception is inside the files: the stamp of each
+phase context (<code>spec 221ec9d</code> and so on) names a commit of the run&#39;s own
+repository. The four that appear are <code>221ec9d</code> (Step 6 here, <code>9d9bfaf</code>),
+<code>26fd691</code> (Step 7a, <code>1ab39ac</code>), <code>6a9e23f</code> (Step 8a, <code>da49afa</code>) and
+<code>2d9dbe2</code> (backend.3, <code>775afcb</code>).</li>
+<li><strong>Machine paths are replaced.</strong> The replay changed one thing in the
+files. Three superpowers plans and three verification docs held a path
+of the machine the run was made on. In <code>../execute/</code> the path of the
+run&#39;s repository reads <code>{repository}</code> and the directory of Node.js 24
+reads <code>{node-24-bin}</code>. This was the orchestrator&#39;s second mistake: its
+brief gave the builders an absolute path, and three builders copied it
+into their plans.</li>
+<li><strong>Screenshots.</strong> The two pictures in <code>screens/</code> were taken again from the
+finished app: headless Chrome, the real backend, signed in as <code>ayu</code>. The
+app has no stylesheet, so they show plain browser styling.</li>
+<li><strong>Times</strong> are local time (WIB, UTC+7).</li>
 </ul>
 <h2 id="step-0-inputs"><a class="anchor" href="#step-0-inputs" aria-hidden="true" tabindex="-1">#</a>Step 0: Inputs</h2>
 <ul>
-<li><code>template/hsdd/context/prd-simple-login.md</code>: a one-page PRD. Three user
-stories (sign in, see my profile, sign out), eight acceptance criteria,
-two demo accounts, the team (&quot;one backend developer, one frontend
-developer, in parallel&quot;), and success criteria.</li>
-<li><code>template/hsdd/context/rfc-simple-login.md</code>: an accepted RFC. The API
-(two endpoints, one error envelope), the session model (opaque bearer
-tokens, 30 minutes), scrypt passwords, TypeScript + Fastify for the
-backend, TypeScript + React + Vite for the web, <code>sessionStorage</code> for the
-token, the testing approach. Every choice has a table of alternatives.</li>
-<li>Both were copied unchanged into <code>execute/hsdd/context/</code>.</li>
+<li><code>hsdd/context/prd-simple-login.md</code>: an approved one-page PRD. Three user
+stories (sign in, see my profile, sign out), seven acceptance criteria
+(AC-1.1 to AC-3.1), the Login and Home screens as sketches, two demo
+accounts, the scope, the team (&quot;One backend developer builds the service;
+one frontend developer builds the web app&quot;), and two success criteria.</li>
+<li><code>hsdd/context/rfc-simple-login.md</code>: an accepted RFC in ten sections. The
+API (two endpoints, one error envelope), the session model, scrypt
+passwords, Fastify for the backend, React and Vite for the web app,
+testing with shared example payloads, the repository layout, security
+notes, and what it leaves undecided.</li>
+<li>Both are the files of <code>../template/hsdd/context/</code>, unchanged.</li>
 </ul>
-<p>Commit <code>6dfd24d</code>.</p>
+<p>Commit <code>c3140a2</code> (11:55).</p>
 <h2 id="step-1-decompose-the-root-hsdd-spec"><a class="anchor" href="#step-1-decompose-the-root-hsdd-spec" aria-hidden="true" tabindex="-1">#</a>Step 1: Decompose the root (hsdd-spec)</h2>
 <p><strong>Prompt a participant would type:</strong> &quot;Write a high-level spec for
 simple-login from @hsdd/context/prd-simple-login.md and
 @hsdd/context/rfc-simple-login.md.&quot;</p>
-<p>What the skill did, in its own order:</p>
+<p><strong>The first attempt was discarded.</strong> The first agent (launched 12:14)
+reported six places where <code>hsdd-spec</code> left it to guess. The most important
+one: it had nowhere to put the owner&#39;s answers about what the API answers
+(answers 4, 6 and 7), so it wrote them as backend decisions D3 to D5, which
+would state the same facts twice once the contract existed. The skill was
+fixed (commit <code>54a6883</code>: an interface&#39;s answers belong to the contract and
+get no node decision; <code>hsdd-adr</code> sets <code>Governed by</code>, not <code>hsdd-spec</code>; and
+three more readings). The result was thrown away and the step was run again
+at 12:20, with one addition to the report: a list of &quot;Facts for
+hsdd-contract&quot;.</p>
+<p>What the second run did:</p>
 <ol>
-<li><strong>Normalized the input.</strong> Purpose, three flows, hard constraints (no
-database, exactly two endpoints, laptop only), success criteria, and one
-stated assumption (AC-1.2&#39;s &quot;never says which was wrong&quot; extends to
-response timing, as RFC §4 says).</li>
-<li><strong>The axis question did not need asking.</strong> hsdd-spec must stop and ask
-&quot;who builds what?&quot; when a system spans stacks and the input is silent.
-The PRD answers it (&quot;one backend developer builds the service; one
-frontend developer builds the web app&quot;), so the split follows the
-stack: <code>simple-login.backend</code> and <code>simple-login.web</code>.</li>
-<li><strong>Inventoried the sources.</strong> Both documents went into the root&#39;s
-<code>## Sources</code>; each child&#39;s <code>Sources</code> line names only the sections that
-govern it (backend: RFC §2 to §5, §7, §9; web: RFC §1, §2, §6, §7).</li>
-<li><strong>Added an integration node.</strong> The two children exchange contracts, so
-the skill&#39;s rule adds <code>simple-login.integration</code> with <code>hard</code> edges to
-both. It owns the end-to-end test and the one command that starts
-everything.</li>
-<li><strong>Named contracts by id, typed every edge.</strong> <code>auth-api@v1</code> and
-<code>profile-api@v1</code>, both <code>contract</code> edges from backend to web. Because the
-edges are <code>contract</code>, not <code>hard</code>, the web lane can start as soon as the
-contracts are stable, without waiting for the backend.</li>
-<li><strong>Decided recursion.</strong> All three children are leaf-parents: each has one
-owner who can hold it in their head, and each splits into a handful of
-phases. The tree is two levels deep, which is as deep as this product
-needs.</li>
-<li><strong>Proposed one ADR.</strong> The session-token model spans both nodes and both
-contracts, so it is ADR-001, not a node-local <code>D{n}</code>. Fastify, React,
-scrypt and sessionStorage stay node-local: each lives on one side.</li>
-<li><strong>Minted one open question.</strong> OQ1, deployment beyond a laptop (one
-origin or CORS). Nothing in v1 waits on it.</li>
-<li><strong>Seeded conventions</strong> from the skill&#39;s template, with one override: a
-layout line for <code>hsdd/context/</code>, the input folder this tutorial uses,
-and the OQ prefixes <code>B</code>, <code>W</code>, <code>I</code>.</li>
+<li><p><strong>Did not stop at &quot;who builds what?&quot;.</strong> The PRD&#39;s team section and the
+owner&#39;s answer 12 settle it, so the split follows the teams:
+<code>simple-login.backend</code> (backend developer), <code>simple-login.web</code> and
+<code>simple-login.integration</code> (both frontend developer, <strong>owner</strong>, answer 2).</p>
+</li>
+<li><p><strong>Wrote the root in the v0.14.0 shape.</strong> A field block, a short
+Overview as a labelled list, one child-node table, a Dependencies
+section, Decisions and Sources. The Overview:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Primary flows:** A user signs in (US-1), sees their profile on Home (US-2) and signs out (US-3).
+- **Hard constraints:**
+  - Exactly two endpoints (`POST /api/login`, `GET /api/me`).
+  - No database. Two built-in demo accounts.</code></pre></div>
+<p>The child-node table has one row per child with Team, Purpose,
+Consumes, Produces and the spec file. The root holds no embedded child
+block, edge table or contract matrix.</p>
+</li>
+<li><p><strong>One contract for both endpoints.</strong> <code>login-api@v1</code> covers
+<code>POST /api/login</code>, <code>GET /api/me</code> and the error envelope <strong>[owner proxy]</strong>.</p>
+</li>
+<li><p><strong>Typed every edge, with two edges where a pair needs two.</strong> The
+Dependencies diagram has a <code>contract: login-api@v1</code> edge from the
+backend to the web app and to the integration node, and two <code>hard</code>
+edges into the integration node that name the decisions they rely on:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">backend -- &quot;hard: the service&#39;s start and replay scripts (simple-login.backend D1)&quot; --&gt; integration
+web -- &quot;hard: the web app&#39;s API client and dev server (simple-login.web D1, D2)&quot; --&gt; integration</code></pre></div>
+<p>Below the diagram, the order of work: &quot;Lane 1: simple-login.backend and
+simple-login.web run in parallel once <code>login-api@v1</code> is stable. Lane 2:
+simple-login.integration waits until simple-login.backend and
+simple-login.web have shipped.&quot;</p>
+</li>
+<li><p><strong>Wrote node decisions only where a node chose among alternatives.</strong>
+Backend D1 (its four npm scripts and port 3000), web D1 (the API client
+<code>createApiClient(baseUrl)</code>, whose calls never reject and answer
+<code>UNAVAILABLE</code> when the backend gives no answer the contract describes),
+web D2 (the <code>check</code> script and the Vite dev server), D3 (error text by
+code), D4 (expiry noticed at the next profile read), D5 (backend
+unreachable), integration D1 (the root scripts) and D2 (no
+expired-session case). Choices that the RFC already fixes (the stacks,
+<code>sessionStorage</code>) stay in the Overview with their RFC citation.</p>
+</li>
+<li><p><strong>Proposed three ADRs</strong>, each stating the decision the owner had already
+made (<strong>owner</strong>, answer 1): ADR-001 session model, ADR-002 one
+repository and one origin in development, ADR-003 shared example
+payloads.</p>
+</li>
+<li><p><strong>Passed three facts on to <code>hsdd-contract</code></strong> instead of writing them
+down: <code>id</code> is a string, <code>u1</code> and <code>u2</code>; the username is compared exactly;
+a field that is not a string or a body that is not JSON gets 400. The
+agent marked two parts as its own reading <strong>[owner proxy]</strong>: &quot;exactly&quot;
+also means no case folding, and the code for the 400 is
+<code>VALIDATION_FAILED</code>.</p>
+</li>
+<li><p><strong>Seeded conventions</strong> from the skill&#39;s template with three edits:
+<code>**Coding method:** superpowers</code>, <code>**Teams:** multi-team</code>, and the
+open-question prefixes <code>B</code>, <code>W</code> and <code>I</code>. No open question was needed.</p>
+</li>
 </ol>
-<p>Files: <code>hsdd/conventions.md</code>, <code>hsdd/spec/simple-login.md</code> (root, with the
-DAG, the contract matrix and OQ1), and one file per child:
-<code>simple-login.backend.md</code>, <code>simple-login.web.md</code>,
-<code>simple-login.integration.md</code>. <code>hsdd/scripts/gen-registry.mjs</code> was copied
-verbatim from hsdd-contract.</p>
-<p><strong>Teaching note.</strong> <code>hsdd/context/</code> (inputs, this tutorial&#39;s choice) and
-<code>hsdd-context/</code> (generated per-phase contexts, an HSDD default) differ by
-one character. The conventions line calls it out; the walkthrough does too.</p>
-<p>Commit <code>0469b87</code>.</p>
-<h2 id="step-2-record-the-cross-cutting-decision-hsdd-adr"><a class="anchor" href="#step-2-record-the-cross-cutting-decision-hsdd-adr" aria-hidden="true" tabindex="-1">#</a>Step 2: Record the cross-cutting decision (hsdd-adr)</h2>
-<p><strong>Prompt:</strong> &quot;Write the ADR for the session-token decision hsdd-spec
-proposed.&quot;</p>
-<p><code>hsdd/adr/001-session-tokens.md</code>, <code>status: accepted</code>. The RFC was already
-accepted, so the decision is the owner&#39;s, not invented: the ADR is born
-<code>accepted</code> and becomes binding in every phase context that names it.
-<code>affects</code> lists both nodes and both contracts; each carries
-<code>Governed by: [ADR-001]</code>. Only <code>## Decision</code> and <code>## Consequences</code> will be
-injected into phase contexts; <code>## Context</code> and the alternatives stay out.</p>
-<h2 id="step-3-author-the-contracts-hsdd-contract"><a class="anchor" href="#step-3-author-the-contracts-hsdd-contract" aria-hidden="true" tabindex="-1">#</a>Step 3: Author the contracts (hsdd-contract)</h2>
-<p><strong>Prompt:</strong> &quot;Define the auth-api and profile-api contracts: the backend
-produces them, the web app and the integration node consume them.&quot;</p>
+<p>The skill fixes that followed this run are in commit <code>d3536ed</code>: a decision
+with several parts is a nested list, a stack that a source fixes is not a
+decision, and a pair of nodes with a contract and a <code>hard</code> dependency has
+two edges.</p>
+<p>Files: <code>hsdd/spec/simple-login.md</code> (623 words at this commit),
+<code>simple-login.backend.md</code> (349), <code>simple-login.web.md</code> (570),
+<code>simple-login.integration.md</code> (310), <code>hsdd/conventions.md</code>.</p>
+<p>Commit <code>3618652</code> (12:25).</p>
+<h2 id="step-2-record-the-cross-cutting-decisions-hsdd-adr"><a class="anchor" href="#step-2-record-the-cross-cutting-decisions-hsdd-adr" aria-hidden="true" tabindex="-1">#</a>Step 2: Record the cross-cutting decisions (hsdd-adr)</h2>
+<p><strong>Prompt:</strong> &quot;Write the three ADRs that hsdd-spec proposed in the root spec:
+ADR-001, ADR-002 and ADR-003. I accept all three as proposed.&quot;</p>
 <ul>
-<li><code>hsdd/contract/auth-api.md</code>: <code>POST /api/login</code>, three outcomes (200,
-400 <code>VALIDATION_FAILED</code>, 401 <code>INVALID_CREDENTIALS</code>), six guarantees (the
-30-minute expiry, unknown user and wrong password byte-identical, the
-token is opaque, no password in any response, branch on <code>code</code> never on
-<code>message</code>).</li>
-<li><code>hsdd/contract/profile-api.md</code>: <code>GET /api/me</code>, 200 with exactly five
-profile fields, one 401 <code>UNAUTHORIZED</code> body for every rejection reason.</li>
-<li>Both start <code>status: draft</code>, <code>phase_ids: provisional</code>. <code>produced_by</code> and
-<code>consumers</code> are first-phase guesses (<code>simple-login.backend.1</code>,
-<code>simple-login.web.1</code>, <code>simple-login.integration.1</code>); only hsdd-reconcile
-may correct them, after the phase plans exist.</li>
-<li><strong>Executable validation.</strong> A contract may not become <code>stable</code> without a
-schema or fixtures, so authoring wrote both:
-<code>schema/auth-api.schema.json</code>, <code>schema/profile-api.schema.json</code>, and ten
-fixture files (five per contract): success, wrong password, unknown
-user, missing field, empty field; Ayu&#39;s profile, Budi&#39;s profile, no
-token, unknown token, expired token.</li>
-<li><strong>The fixture format is part of the contract.</strong> Each file is a request
-and the response it must get. <code>replay: exact</code> means the backend&#39;s real
-body must equal the fixture; <code>replay: schema</code> (only <code>login-success</code>,
-whose token and expiry vary) means it must validate against the schema.
-<code>{{token:ayu}}</code> and <code>{{expired-token:ayu}}</code> in a request header are
-placeholders the backend&#39;s replay fills in.</li>
-<li><strong>No shared code package.</strong> Each side writes its own TypeScript types
-from the Interface. The schema and fixtures are the only shared
-artifacts; the backend replays them, the web app stubs <code>fetch</code> with them.</li>
-<li><code>hsdd/scripts/gen-registry.mjs</code> (copied verbatim) generated
-<code>contract/INDEX.md</code> and <code>adr/INDEX.md</code>.</li>
+<li><p>Three files under <code>hsdd/adr/</code>, each born <code>accepted</code> (<strong>owner</strong>, answer
+1), each with a one-paragraph Context, a Decision of one sentence and a
+numbered list, and Consequences. ADR-001 in part:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">2. A session lasts 30 minutes from sign-in. Using the session does not
+   extend it.
+3. There is no logout endpoint. To sign out, the web app forgets its session
+   token and sends no request.</code></pre></div>
+</li>
+<li><p>The root&#39;s three Decisions entries shrank to the id and the title
+(<code>- **ADR-001: Session model.**</code>), so each fact has one document.</p>
+</li>
+<li><p>Each child spec gained a <code>Governed by</code> line: backend and web all three
+ADRs, integration ADR-002 and ADR-003.</p>
+</li>
+<li><p><code>affects</code> lists <strong>[owner proxy]</strong>: ADR-001 names the backend, the web app
+and <code>login-api@v1</code>, not the integration node. ADR-003 names the three
+nodes and the contract. The ports were left out of ADR-002, because
+backend D1 and web D2 already state them.</p>
+</li>
+<li><p>ADR-003&#39;s Consequences put a requirement on the next step: &quot;A running
+service cannot repeat two values of a fixture: the session token that
+<code>POST /api/login</code> returns, and its <code>expiresAt</code>. <code>login-api@v1</code> states
+how a check compares these two fields.&quot;</p>
+</li>
+<li><p><code>hsdd/scripts/gen-registry.mjs</code> was copied unchanged from the
+<code>hsdd-contract</code> skill and generated <code>hsdd/adr/INDEX.md</code>.</p>
+</li>
 </ul>
-<p><strong>What went wrong, and was caught.</strong> A scratch check compiled both
-schemas with Ajv in strict mode and validated all ten fixtures. The first
-draft failed: Ajv&#39;s <code>strictTypes</code> rejects a subschema that uses
-<code>properties</code> without <code>type: &quot;object&quot;</code>. Fixed at authoring time by adding
-the type to every such subschema; all ten fixtures then validated. Had
-this slipped through, the backend&#39;s first replay would have failed, which
-is the point of making the contract executable.</p>
-<p>Commit <code>78a16b7</code>.</p>
+<p>Commit <code>ee1fe29</code> (12:28).</p>
+<h2 id="step-3-author-the-contract-hsdd-contract"><a class="anchor" href="#step-3-author-the-contract-hsdd-contract" aria-hidden="true" tabindex="-1">#</a>Step 3: Author the contract (hsdd-contract)</h2>
+<p><strong>Prompt:</strong> &quot;Define the login-api contract: the backend produces it, the
+web app and the integration node consume it.&quot; The launch prompt also
+passed on the three facts from Step 1.</p>
+<p><code>hsdd/contract/login-api.md</code> in the v0.14.0 shape: Interface, Guarantees,
+Versioning and Validation.</p>
+<ul>
+<li><p><strong>Interface.</strong> One error table (<code>VALIDATION_FAILED</code> 400,
+<code>INVALID_CREDENTIALS</code> 401, <code>UNAUTHORIZED</code> 401, each with one fixed
+<code>message</code>), then each endpoint. <code>POST /api/login</code> lists four cases that
+the service checks in order, &quot;and answers with the first that applies&quot;.
+The 200 body is a table of three fields; the profile is a table of five.</p>
+</li>
+<li><p><strong>Guarantees G1 to G5.</strong> G1 is the owner&#39;s answer 6 in contract words:
+&quot;The service compares <code>username</code> and <code>password</code> exactly as sent, with no
+trimming and no change of case.&quot;</p>
+</li>
+<li><p><strong>Validation</strong>, with labelled items for the schema format, the example
+payload and Replay:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Values of `given`:**
+  - `none`: the case needs no state. The test sends the request as it is.
+  - `session:ayu`: the test first sends the request of `login-ayu.json`, then puts the `token` of that answer in place of `{{token}}`.</code></pre></div>
+</li>
+<li><p><strong>Twenty fixtures</strong> under <code>fixture/login-api/</code>: 14 for <code>POST /api/login</code>
+and 6 for <code>GET /api/me</code>. One file is one case: <code>case</code>, <code>given</code>,
+<code>request</code>, <code>response</code> and the <code>guarantees</code> it proves. For example
+<code>login-username-case.json</code> sends <code>&quot;username&quot;: &quot;Ayu&quot;</code> and expects 401
+<code>INVALID_CREDENTIALS</code>, proving G1. Only <code>me-expired-token</code> is marked as
+not replayable in another process, because another process cannot move
+the service&#39;s clock.</p>
+</li>
+<li><p><strong>The schema</strong>, <code>schema/login-api.schema.json</code>, is JSON Schema draft-07.
+Its root describes one fixture file, and <code>definitions</code> hold the four
+bodies (<code>loginRequest</code>, <code>loginSuccess</code>, <code>profile</code>, <code>errorBody</code>) that a
+test checks a real answer against. The agent checked every fixture
+against the schema with a throwaway validator, because no validator was
+installed: all 20 passed.</p>
+</li>
+<li><p>The contract starts <code>status: draft</code>, <code>phase_ids: provisional</code>, with
+first-phase guesses for <code>produced_by</code> and <code>consumers</code>.</p>
+</li>
+</ul>
+<p>Decisions <strong>[owner proxy]</strong>, among others: two of the three error messages
+are the agent&#39;s own text; a <code>Content-Type</code> other than <code>application/json</code>
+gets 400, not Fastify&#39;s 415; answer bodies allow no extra fields, so the
+producer&#39;s replay catches a leaked hash; the fixture format gains
+<code>rawBody</code> (a body that is not JSON) and the <code>{{token}}</code> placeholder.</p>
+<p>Two of the agent&#39;s readings became skill text in commit <code>85fab70</code>: Schema
+format says which part of the schema a real output is checked against, and
+Replay says how a request carries a value that exists only at run time.</p>
+<p>Commit <code>95b1a1c</code> (12:33).</p>
 <h2 id="step-4-plan-the-phases-three-leaf-parents-hsdd-phase-plan"><a class="anchor" href="#step-4-plan-the-phases-three-leaf-parents-hsdd-phase-plan" aria-hidden="true" tabindex="-1">#</a>Step 4: Plan the phases, three leaf-parents (hsdd-phase-plan)</h2>
-<p><strong>Prompts:</strong> &quot;simple-login.backend is small enough to phase. Write its phase
-plan.&quot; Then the same for <code>simple-login.web</code> and <code>simple-login.integration</code>.</p>
-<p>In a team these three runs happen in parallel, one git worktree per node.
-Here they ran one after another in the same session, but each plan was
-written only from the frozen governance snapshot (conventions, the three
-node specs, the two contracts, ADR-001) and the node&#39;s own sources. No
-planner used another node&#39;s plan: that is the sibling-isolation rule, and
-it is why the three plans below disagree in one place (see step 5).</p>
+<p><strong>Prompts:</strong> &quot;simple-login.backend is small enough to phase. Write its
+phase plan.&quot; Then the same for <code>simple-login.web</code> and
+<code>simple-login.integration</code>.</p>
+<p>Three agents ran in parallel (launched 12:33), in one working tree. Each
+wrote only into its own node&#39;s spec, and each was told to read a sibling&#39;s
+spec only down to the end of its <code>## Decisions</code>, never its plan.</p>
 <div class="tbl-wrap"><table class="tbl">
 <thead>
 <tr>
 <th>Node</th>
 <th>Phases</th>
 <th>Tiers</th>
-<th>Notes</th>
+<th>Size (tasks)</th>
 </tr>
 </thead>
 <tbody><tr>
 <td>simple-login.backend</td>
-<td>2</td>
-<td>gate-only, full-review</td>
-<td>the draft had 3; the sizing floor merged two full-review phases</td>
+<td>3</td>
+<td>gate-only, full-review, full-review</td>
+<td>≤6, ≤7, ≤7</td>
 </tr>
 <tr>
 <td>simple-login.web</td>
 <td>3</td>
-<td>spot-check, spot-check, full-review</td>
-<td>no merge candidates: web.1 and web.2 share a tier but not their contracts</td>
+<td>gate-only, spot-check, full-review</td>
+<td>≤5, ≤4, ≤8</td>
 </tr>
 <tr>
 <td>simple-login.integration</td>
 <td>1</td>
 <td>full-review</td>
-<td>a single composition phase with <code>hard</code> dependencies</td>
+<td>≤6</td>
 </tr>
 </tbody></table></div>
-<p><strong>Six phases in total.</strong> Each one is a Phase Equivalent: at most 8 tasks
-and about 400 changed lines, sized to one review sitting.</p>
-<p><strong>The sizing floor at work (backend).</strong> The first draft split the backend
-into skeleton (gate-only), password and session logic (full-review), and
-HTTP routes (full-review). The floor&#39;s four conditions all held for the
-last two (same tier, same consumed contracts, nothing depends on one
-without the other, together still ≤ 8 tasks), so they merged. The skeleton
-stayed separate on its tier boundary. The plan records that in one
-paragraph.</p>
-<p><strong>Reading the sources changed the plan.</strong> hsdd-phase-plan reads the
-sources, not just the node spec&#39;s summary of them. Three details exist only
-in the RFC, and each landed in a phase&#39;s Scope so the coding session sees
-it: the dummy-hash comparison for unknown users (RFC §4), &quot;no password or
-token in any log line&quot; (RFC §9), and the injected clock and random source
-(RFC §7).</p>
-<p><strong>Each phase&#39;s gate.</strong> Backend: <code>npm --prefix backend run gate</code>, and for
-backend.2, which produces both contracts, the contract replay
-<code>npm --prefix backend run replay</code>. Web: <code>npm --prefix web run gate</code>
-(types, tests, build). Integration: <code>npm test</code>, which runs everything
-including the browser suite.</p>
-<p><strong>Node-local decisions.</strong> Backend D1 (usernames match exactly) and D2 (it
-listens on <code>127.0.0.1:3000</code>, <code>PORT</code> overrides). Web D1 (expiry is noticed
-on a 401, no client timer), D2 (the <code>sessionStorage</code> key), D3 (one message
-per failure), D4 (no router).</p>
-<p><strong>Governance updates, emitted, not applied.</strong> The governance freeze means
-no planner edits a contract. Each plan ends with a
-<code>## Governance updates (pending reconcile)</code> section instead:</p>
+<p><strong>Seven phases in all.</strong> Each plan opens with a summary table and a
+<code>**Default gate:**</code> line (backend <code>cd backend &amp;&amp; npm run typecheck &amp;&amp; npm test</code>, web <code>cd web &amp;&amp; npm run check</code>), and each phase&#39;s Scope is a list of
+deliverables. backend.2 in part:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Scope:**
+  - Build in the account `ayu`: id `u1`, password `sunrise-42`, display name `Ayu Lestari`, email `ayu@example.com`, member since `2024-03-14` (PRD Demo accounts).
+  - Store each password as a `scrypt` hash with its own salt, made with Node&#39;s built-in `crypto` (RFC §4). The source holds the salt and the hash, never the password.</code></pre></div>
+<p>What each planner chose <strong>[owner proxy]</strong>:</p>
 <ul>
-<li>backend: <code>confirm</code> both contracts&#39; <code>produced_by</code> = backend.2; <code>amend</code>
-auth-api@v1 with D1 (exact username match); <code>amend</code> both contracts with
-D2 (the development address <code>http://127.0.0.1:3000</code>).</li>
-<li>web: <code>confirm</code> consumers (web.1, web.2 for auth-api; web.1, web.3 for
-profile-api); <code>request</code> &quot;where does the service listen in development?&quot;
-assuming <code>http://localhost:3000</code>; <code>request</code> &quot;is username matching
-case-sensitive; should a client trim?&quot; assuming &quot;send it as typed&quot;.</li>
-<li>integration: <code>confirm</code> integration.1 as a consumer of both; <code>request</code>
-the development address, also assuming <code>http://localhost:3000</code>.</li>
+<li><strong>backend.</strong> Types and the fixture rig first, then accounts, passwords
+and sessions, then the HTTP service. backend.3, not backend.1, produces
+<code>login-api@v1</code>, because its output is what the fixtures are replayed
+against. Its gate adds the contract replay, run inside the test process
+through <code>app.inject()</code>, so that <code>me-expired-token</code> is replayed too. The
+Scope writes out the demo accounts&#39; values, because a phase context does
+not carry the PRD.</li>
+<li><strong>web.</strong> web.2 (the API client) is <code>spot-check</code>, because every answer it
+handles comes from a fixture. The session token is kept under the key
+<code>simple-login.token</code>. web.2&#39;s gate adds <code>node src/api.ts</code>, which proves
+that Node.js 24 loads the client with no build step.</li>
+<li><strong>integration.</strong> One phase, <code>e2e/run.ts</code>, run by Node.js 24 with no
+typecheck, because the root may have only the two scripts of answer 11.
+<code>dev</code> uses <code>concurrently --kill-others</code>. The run fails at once if port
+3000 already answers before it starts the service.</li>
 </ul>
-<p>Nothing here was staged. The development address really is missing from
-both contracts (the API Interface says paths, not where the service runs),
-and the web planner, reading only the RFC diagram, really would assume
-<code>localhost</code>.</p>
-<p>Commit <code>4b29815</code>.</p>
+<p><strong>Governance updates, emitted, not applied.</strong> Each plan ended with a
+<code>## Governance updates (pending reconcile)</code> section:</p>
+<ul>
+<li><p>backend: <code>confirm</code> <code>produced_by: [simple-login.backend.3]</code>; <code>amend</code> check
+1 of <code>POST /api/login</code> so that <code>application/json; charset=utf-8</code> counts
+as <code>application/json</code>; a <code>note</code> on the new <code>backend/</code> package.</p>
+</li>
+<li><p>web: <code>confirm</code> consumers web.1 to web.3; two <code>note</code>s (the new <code>web/</code>
+package, and that <code>web/src/api.ts</code> imports only with <code>import type</code>).</p>
+</li>
+<li><p>integration: <code>confirm</code> consumer integration.1; a <code>note</code> on the new root
+<code>e2e/</code> directory; and a <strong>sibling need</strong>:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- note: needs from `simple-login.web`: `web/src/api.ts` loads in Node.js 24 by type stripping when `e2e/run.ts` imports it by path, without Vite or Vitest. It uses only TypeScript syntax that Node.js can strip, and each relative import it has names its `.ts` file.
+  - simple-login.web D1 says the module runs in Node.js 24, but not whether it runs without a build or test tool.</code></pre></div>
+<p>The integration planner could not read the web plan, so it could not
+know that the web planner had already put the same rule into web.2&#39;s
+Scope and gate. The note hands the question to reconcile.</p>
+</li>
+</ul>
+<p>The planners&#39; readings became skill text in commit <code>efb5604</code>: a phase that
+a <code>hard</code> edge makes wait is exempt from the fixtures-first checklist item;
+the replay command may run in the test process; <code>Produces</code> goes on the
+phase whose output is replayed; a node draws only what its own phases wait
+for; Dependencies names direct dependencies; and the sizing-floor example
+is now a real merge candidate.</p>
+<p>Commit <code>1fd1e71</code> (12:39).</p>
 <h2 id="step-5-drain-the-governance-updates-hsdd-reconcile"><a class="anchor" href="#step-5-drain-the-governance-updates-hsdd-reconcile" aria-hidden="true" tabindex="-1">#</a>Step 5: Drain the governance updates (hsdd-reconcile)</h2>
 <p><strong>Prompt:</strong> &quot;Reconcile the phase plans: drain the pending governance
 updates.&quot;</p>
-<p>Reconcile is the single writer of governance after planning. It runs once,
-at the root, after every planning branch has merged.</p>
 <ol>
-<li><strong>Scan.</strong> Three pending sections: backend (2 confirms, 3 amends), web
-(2 confirms, 2 requests), integration (2 confirms, 1 request).</li>
-<li><strong>Group by contract and look for collisions before applying anything.</strong><ul>
-<li>auth-api@v1, development address: the backend&#39;s <code>amend</code> says
-<code>http://127.0.0.1:3000</code>; the web and integration <code>request</code>s assumed
-<code>http://localhost:3000</code>. That is a collision (a request assumption
-that conflicts with another node&#39;s entry), so it goes to the human,
-with both sides quoted. <strong>[owner proxy]</strong> Decided for
-<code>127.0.0.1</code>: the backend binds that address only (backend D2), and
-<code>localhost</code> may resolve to the IPv6 <code>::1</code> first, which would make a
-proxy pointed at <code>localhost</code> fail in a way that is slow to diagnose.
-The losing plans were updated to match: web.1&#39;s and integration.1&#39;s
-Scope lines now name <code>http://127.0.0.1:3000</code>.</li>
-<li>auth-api@v1, username matching: the web <code>request</code> (&quot;is matching
-case-sensitive; should a client trim?&quot;) is answered by the backend&#39;s
-<code>amend</code> (exact match, no trimming). The web&#39;s assumption (&quot;send it as
-typed&quot;) held. No collision, and web.2&#39;s Scope now cites the contract
-instead of an assumption.</li>
-</ul>
-</li>
-<li><strong>Applied the confirms.</strong> auth-api@v1: <code>produced_by: [simple-login.backend.2]</code>, <code>consumers: [simple-login.web.1, simple-login.web.2, simple-login.integration.1]</code>. profile-api@v1: the
-same producer; consumers web.1, web.3, integration.1. Both sides
-confirmed, so <code>phase_ids: provisional</code> became <code>final</code>.</li>
-<li><strong>Applied the answers and amends to the contract bodies.</strong> A
-&quot;Development address&quot; paragraph in both Interfaces, and an exact-match
-guarantee in auth-api@v1. Both are compatible additions, so the version
-stays <code>v1</code>; the Versioning section records the change.</li>
-<li><strong>Flipped status.</strong> <code>phase_ids: final</code>, no open request, and the schema
-and fixtures exist on disk, so both contracts went <code>draft</code> to <code>stable</code>.
-From now on, any phase may build against them.</li>
-<li><strong>Stamped each drained section</strong> with one line, regenerated the
-registries, and found no open question to sweep (OQ1 is untouched).</li>
+<li><strong>Confirms.</strong> <code>produced_by: [simple-login.backend.3]</code> replaced the
+provisional backend.1, and <code>consumers</code> became web.1, web.2, web.3 and
+integration.1. Both sides had confirmed, so <code>phase_ids</code> went to
+<code>final</code>.</li>
+<li><strong>The amend.</strong> Applied to check 1 of <code>POST /api/login</code>. Read strictly,
+the contract&#39;s own Versioning list calls &quot;a new status or code for an
+existing case&quot; breaking. <strong>[owner proxy]</strong> Not breaking, v1 kept: the
+contract was a draft and no consumer had shipped. No fixture was added
+for the charset case, so only backend.3&#39;s own tests can prove it.</li>
+<li><strong>The sibling need.</strong> Reconcile checked the integration&#39;s note against
+the web spec, the ADRs and the web plan. web.1 sets
+<code>erasableSyntaxOnly</code> and <code>verbatimModuleSyntax</code>; web.2 imports only with
+<code>import type</code>, and its gate runs <code>node src/api.ts</code>. Under
+<code>verbatimModuleSyntax</code> every <code>import type</code> is erased, so the module has
+no relative import left at run time. <strong>[owner proxy]</strong> The web side
+states the same fact, so the note was dropped. The skill had no row for
+a fact that follows from what a node states; commit <code>a48cede</code> added
+one.</li>
+<li><strong>Notes</strong> that restate a node&#39;s Owns or Scope were dropped.</li>
+<li><strong>Status.</strong> <code>phase_ids: final</code>, no open request, and the schema and
+fixtures exist, so <code>login-api@v1</code> went from <code>draft</code> to <code>stable</code>.</li>
+<li><strong>Stamped</strong> each drained section with one line, &quot;Reconciled 2026-12-08
+by hsdd-reconcile. Drained entries are in git history.&quot;, and
+regenerated the registries. No collision, no open question to sweep.</li>
 </ol>
-<p><strong>Why this matters for the tutorial.</strong> Three planners, working from the
-same frozen snapshot without seeing each other, found the same gap (where
-the service runs) and two of them guessed differently from the third. In a
-single-spec workflow that disagreement surfaces at integration time as a
-proxy that cannot connect. Here it surfaced as one line in a reconcile
-report, before any code.</p>
-<p>Commit <code>c28b097</code>.</p>
+<p>Commit <code>9714670</code> (12:42).</p>
 <h2 id="step-6-set-up-the-coding-method-hsdd-config-setup"><a class="anchor" href="#step-6-set-up-the-coding-method-hsdd-config-setup" aria-hidden="true" tabindex="-1">#</a>Step 6: Set up the coding method (hsdd-config, Setup)</h2>
 <p><strong>Prompt:</strong> &quot;Set up HSDD for superpowers.&quot;</p>
 <ul>
-<li><code>hsdd/conventions.md</code>: <code>**Coding method:** superpowers</code>. Every phase
-switch now writes the superpowers derivative next to the generic context.</li>
-<li><code>hsdd/templates/verification.md</code> copied verbatim from hsdd-config. Every
-phase&#39;s verification doc is written from it.</li>
-<li>Companion skills found: superpowers (writing-plans, executing-plans,
-subagent-driven-development, test-driven-development,
-verification-before-completion, requesting-code-review). No language
-skill is named in conventions, so the derivative has constraints 1 to 8
-and no constraint 9.</li>
+<li><code>hsdd/templates/verification.md</code> was copied unchanged from the skill.</li>
+<li><code>**Coding method:** superpowers</code> was already in conventions (<strong>owner</strong>,
+answer 12). Setup&#39;s steps only read the method, so the agent wrote
+nothing to &quot;record&quot; it <strong>[owner proxy]</strong>.</li>
+<li>Companion skills: all the superpowers skills were installed; no language
+skill. So every derivative has constraints 1 to 10 and no constraint 11.
+The execution skill by tier: <code>executing-plans</code> for backend.1, web.1 and
+web.2, <code>subagent-driven-development</code> for the four <code>full-review</code> phases.</li>
 </ul>
-<p>Commit <code>995f28a</code>.</p>
-<h2 id="step-7-switch-the-phase-context-hsdd-config-the-switch"><a class="anchor" href="#step-7-switch-the-phase-context-hsdd-config-the-switch" aria-hidden="true" tabindex="-1">#</a>Step 7: Switch the phase context (hsdd-config, the switch)</h2>
-<p><strong>Prompt:</strong> &quot;/hsdd-config simple-login.backend.1&quot; (and so on per phase).</p>
-<p>Each switch writes two files outside <code>hsdd/</code>:</p>
+<p>Commit <code>9d9bfaf</code> (12:44).</p>
+<h2 id="step-7-switch-the-phase-contexts-hsdd-config"><a class="anchor" href="#step-7-switch-the-phase-contexts-hsdd-config" aria-hidden="true" tabindex="-1">#</a>Step 7: Switch the phase contexts (hsdd-config)</h2>
+<p><strong>Prompts:</strong> &quot;/hsdd-config simple-login.backend.1&quot;, and so on per phase.</p>
+<p>Three agents ran in parallel (launched 12:44): one for the backend&#39;s three
+phases, one for the web&#39;s three, and one for integration.1. Each switch
+writes two files:</p>
 <ul>
-<li><code>hsdd-context/{phase-id}.md</code>, the generic phase context: the phase&#39;s
-bullet block, its node&#39;s purpose and boundaries, the full Interface and
-Guarantees of every contract it touches, the Decision and Consequences of
-every ADR that governs it, the fixed Discipline lines, and links. Every
-line is a verbatim excerpt or fixed template text; the switch writes no
-sentence of its own.</li>
-<li><code>hsdd-context/superpowers/{phase-id}.md</code>, the derivative: eight Global
-Constraints (test-first, the task cap from the Size estimate, the gate,
-the verification doc, the governance freeze), a Plan check, and the
-generic context between markers. The equality check (<code>diff</code> of the two
-bodies) printed nothing for every phase.</li>
+<li><code>hsdd-context/{phase-id}.md</code>, the generic phase context: <code>## Goal</code> (the
+Scope items), <code>## Node</code>, <code>## Phase</code> (the phase&#39;s bullet block),
+<code>## Contracts</code> (Interface, Guarantees and Validation of each contract,
+copied verbatim), <code>## Decisions</code> (the Decision and Consequences of each
+ADR, and each node decision the phase cites), <code>## Discipline</code> and
+<code>## Links</code>.</li>
+<li><code>hsdd-context/superpowers/{phase-id}.md</code>, the derivative: ten Global
+Constraints, a Plan check, and the generic context between markers. The
+equality check printed nothing for all seven phases.</li>
 </ul>
-<p>The excerpts were copied by a scratch helper that follows the skill&#39;s
-template, so nothing was retyped; the helper is not part of HSDD and was
-not committed.</p>
-<p><strong>What each phase sees.</strong> backend.1 sees no contract at all (it consumes
-and produces none) and only ADR-001. web.1 sees both contracts and
-ADR-001. Nobody sees another node&#39;s spec, another phase&#39;s plan, or any
-code outside its own directory.</p>
-<p><strong>The self-contained gate tripped, twice.</strong> Rule 2 says every contract,
-ADR and OQ id a context names must have its text inline. web.2 consumes
-only auth-api@v1, but auth-api&#39;s guarantees say a token &quot;is accepted by
-<code>profile-api@v1</code> until <code>expiresAt</code>&quot;; web.3 consumes only profile-api@v1,
-whose Interface names <code>auth-api@v1</code> as the token&#39;s source. Both contexts
-named a contract they did not carry. Fixed in the file, as the skill
-says (never the rule): each gained the referenced contract&#39;s subsection.
-The template&#39;s direction field allows only <code>consumes</code> or <code>produces</code>, so the
-subsection is headed <code>· referenced ·</code>. <strong>Finding for HSDD:</strong> contracts that
-cite each other make the gate pull in contracts a phase neither consumes
-nor produces, and the template has no word for that. Recorded for the
-owner in the closing notes below.</p>
-<p><strong>A second finding, from backend.1.</strong> backend.1 builds the contract replay
-rig, so it needs the fixture format and the placeholder rules. Those live
-in each contract&#39;s <code>## Validation</code> section, which the switch never
-injects (only Interface and Guarantees). And backend.1 consumes and
-produces no contract, so its context carries no contract text at all. The
-coding session had to follow the Links to the contract files. That is
-&quot;pull&quot;, which the skill reserves for provenance and escalation.</p>
-<p><strong>Contexts for the web lane were written up front.</strong> In a team, each phase
-is switched just before it starts. Here web.1 to web.3 were switched
-together, before the web lane was handed to a separate agent (step 8),
-because governance was frozen after reconcile and the generic context is
-pure selection from it; the next-runnable check&#39;s warning that web.2&#39;s and
-web.3&#39;s dependencies had no verification doc yet is expected and was
-accepted.</p>
-<p>Commit <code>67865d4</code>.</p>
+<p><strong>What each phase sees.</strong></p>
+<ul>
+<li>backend.1 and backend.2 neither consume nor produce the contract, but
+their Scope names it. So it is carried under the heading
+<code>### login-api@v1 · referenced · stable</code>, and the Discipline gains the
+line for a referenced contract. backend.3 carries it as <code>produces</code>, with
+the Contract replay line.</li>
+<li>The integration context carries the decisions of other nodes that its
+<code>hard</code> edges name: <code>simple-login.backend D1</code>, <code>simple-login.web D1</code> and
+<code>D2</code>, each under its own heading, such as
+<code>### simple-login.backend D1 · node decision</code>.</li>
+<li>ADR-003&#39;s Consequences name ADR-002 in passing. The filling rule did not
+bring ADR-002 in for backend.2 and web.2, but the self-contained gate
+requires its text. Both agents inlined it. Commit <code>021b522</code> made the
+rule say so, with four more readings from the three agents.</li>
+</ul>
+<p><strong>A plan gap that the switch found and could not fix.</strong> The web agent
+reported (its reading 7) that web.3&#39;s Verification line tests what D5
+decides (&quot;With the backend stopped, Sign in changes nothing on the
+screen&quot;), but no Scope item of web.3 cites D5. A phase context carries
+only the decisions that its phase cites, so the builder of web.3 would not
+get D5&#39;s text. The switch may not edit a plan.</p>
+<p><strong>Contexts written before the phases ran.</strong> All seven were written at
+planning time, so the switches warned that no dependency phase had shipped.
+The integration agent was told to carry on and write a preview; it was
+switched again in Step 8c.</p>
+<p>Commit <code>343f7e4</code> (12:48).</p>
+<h3 id="step-7a-rewrite-web3-to-cite-d5-hsdd-phase-plan"><a class="anchor" href="#step-7a-rewrite-web3-to-cite-d5-hsdd-phase-plan" aria-hidden="true" tabindex="-1">#</a>Step 7a: Rewrite web.3 to cite D5 (hsdd-phase-plan)</h3>
+<p><strong>Prompt:</strong> &quot;Rewrite the unshipped phase simple-login.web.3 so that it
+covers the unreachable-backend behaviour of D5. Change nothing else in the
+plan.&quot; Sending the gap back to the planner was the orchestrator&#39;s call
+<strong>[owner proxy]</strong>.</p>
+<p>web.3 was already at 8 Scope items and ≤8 tasks, so the planner put D5
+into the two items it changes instead of adding a ninth <strong>[owner proxy]</strong>:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">  - Show the message of a failed sign-in by its `code` (D3): &quot;Incorrect username or password.&quot; for `INVALID_CREDENTIALS` (AC-1.2). If sign-in ends with `UNAVAILABLE`, Login keeps its fields and message line as they are (D5).</code></pre></div>
+<p>The pending section gained an emission line that names the rewrite and
+says &quot;No governance changes.&quot; The planner reported that the skill did not
+say which rules apply to a rewrite, how to write an emission with no
+entry, or what a phase at the task limit does. Commit <code>e4c8882</code> answered
+all three.</p>
+<p>Commit <code>1ab39ac</code> (12:49).</p>
+<h3 id="step-7b-switch-web3-again-hsdd-config"><a class="anchor" href="#step-7b-switch-web3-again-hsdd-config" aria-hidden="true" tabindex="-1">#</a>Step 7b: Switch web.3 again (hsdd-config)</h3>
+<p><strong>Prompt:</strong> &quot;/hsdd-config simple-login.web.3&quot;</p>
+<p>Both files were rewritten whole. The diff against the Step 7 context: the
+spec stamp, the two changed Scope items (in Goal and in Phase), and a new
+subsection <code>### simple-login.web D5 · node decision</code>. Nothing else
+changed.</p>
+<p>Commit <code>4d30c8c</code> (12:52).</p>
 <h2 id="step-8-execute-the-phases-two-lanes-in-parallel-superpowers"><a class="anchor" href="#step-8-execute-the-phases-two-lanes-in-parallel-superpowers" aria-hidden="true" tabindex="-1">#</a>Step 8: Execute the phases, two lanes in parallel (superpowers)</h2>
-<p>The root DAG has <code>contract</code> edges from backend to web, so the two lanes
-start together. To make the isolation real rather than claimed, the web
-lane was given to a separate agent in its own git worktree, whose only
-specification was the three <code>hsdd-context/superpowers/simple-login.web.*.md</code>
-files. It was told not to open the backend&#39;s spec or code (the backend did
-not exist yet anyway). Claude ran the backend lane in the main checkout.</p>
-<p>Every phase follows the same superpowers sequence the derivative
-prescribes:</p>
-<ol>
-<li><code>superpowers:writing-plans</code>, given the derivative&#39;s path, never
-brainstorming (the design was already reviewed in HSDD). The plan copies
-the eight Global Constraints verbatim and is saved under
-<code>docs/superpowers/plans/</code>.</li>
-<li>The derivative&#39;s Plan check (five boxes).</li>
-<li><code>superpowers:executing-plans</code>, inline, with
-<code>superpowers:test-driven-development</code> on every task: the failing test is
-written and seen to fail before any code.</li>
-<li>The gate, then the verification doc from <code>hsdd/templates/verification.md</code>
-with Sign-off left blank.</li>
-<li>The HSDD review gate at the phase&#39;s tier, then Sign-off.</li>
-</ol>
-<p>Since v0.10.2 the derivative names the execution skill by review tier, so
-a re-run would execute backend.2, web.3 and integration.1 (full-review)
-with <code>superpowers:subagent-driven-development</code> and the rest with
-<code>executing-plans</code>. Its constraints also name <code>test-driven-development</code>,
-<code>verification-before-completion</code> and <code>systematic-debugging</code>.</p>
-<h3 id="simple-loginbackend1-gate-only-2354-to-2359-wib"><a class="anchor" href="#simple-loginbackend1-gate-only-2354-to-2359-wib" aria-hidden="true" tabindex="-1">#</a>simple-login.backend.1 (gate-only), 23:54 to 23:59 WIB</h3>
-<ul>
-<li><strong>Plan:</strong> <code>docs/superpowers/plans/2026-10-29-simple-login.backend.1.md</code>,
-5 tasks (the derivative&#39;s cap). Review Focus listed five failure modes no
-task&#39;s tests would otherwise exercise (a different working directory, a
-sixth fixture added later, a README in a fixture directory, a one-field
-body difference, a placeholder for an unknown account); each got a test.</li>
-<li><strong>Tasks:</strong> package skeleton, domain types and <code>buildApp</code>; the built-in
-accounts as scrypt data; the replay rig&#39;s loading and schema validation;
-the rig&#39;s placeholders and replay modes; the verification doc.</li>
-<li><strong>TDD evidence:</strong> every task&#39;s test failed first (<code>Cannot find module</code>,
-then <code>fillHeaders is not a function</code>), then passed.</li>
-<li><strong>Gate:</strong> <code>npm --prefix backend run gate</code>: <code>tsc</code> clean, 17 tests passed.</li>
-<li><strong>Diff:</strong> 378 lines in 10 files (74 source, 262 test, 42 config).</li>
-<li><strong>What went wrong:</strong><ul>
-<li>The first commit was rejected by the repository&#39;s local pre-commit
-guard: a base64 integrity hash in <code>package-lock.json</code> happened to
-contain a guarded word. Lockfiles are now git-ignored in the tutorial;
-the guard was not bypassed. The web agent was warned before it hit the
-same wall.</li>
-<li><code>tsc</code> rejected Ajv&#39;s default import under <code>nodenext</code> (Ajv is CommonJS).
-Fixed by taking the class from <code>.default</code>; recorded as a ruling.</li>
-</ul>
-</li>
-<li><strong>Learning (dispositioned <code>dropped</code>):</strong> the context carried no contract
-text, yet the phase builds the replay rig; see step 7.</li>
-<li><strong>Review gate [owner proxy]:</strong> gate-only, so the gate re-run (17/17) was
-the review; the diff was not read, as the tier allows. superpowers&#39;
-executing-plans asks for a fresh-reviewer final review; the HSDD tier was
-ruled to govern instead (ledgered), so the fresh reviewer is spent on the
-full-review phases.</li>
-</ul>
-<h3 id="simple-loginbackend2-full-review-0001-to-0022-wib"><a class="anchor" href="#simple-loginbackend2-full-review-0001-to-0022-wib" aria-hidden="true" tabindex="-1">#</a>simple-login.backend.2 (full-review), 00:01 to 00:22 WIB</h3>
-<ul>
-<li><strong>Switch:</strong> the context carried both contracts (as <code>produces</code>), ADR-001,
-and the Contract replay discipline line. Spec <code>7b3e10a</code>, clean.</li>
-<li><strong>Plan:</strong> <code>docs/superpowers/plans/2026-10-30-simple-login.backend.2.md</code>,
-6 tasks under a cap of 7. Full-review tier, so the plan carries design
-rationale: async scrypt, the dummy hash, <code>now &lt; expiresAt</code>, taking raw
-bodies so every malformed request reaches one parser, the
-case-insensitive Bearer scheme, logging without headers or bodies.</li>
-<li><strong>Tasks:</strong> password verification; the session store; pure parsing of
-the body and the header; the two routes plus the contract replay; the
-server entry and log hygiene; the verification doc.</li>
-<li><strong>TDD evidence:</strong> the replay test was written before the routes and
-failed with ten <code>status 404, expected …</code> lines; then all ten fixtures
-reproduced.</li>
-<li><strong>Gate:</strong> 70 tests, replay 10 of 10. Manual check with <code>curl</code> against
-the real server on <code>127.0.0.1:3000</code>: a token, Ayu&#39;s profile, two
-byte-identical 401 bodies (wrong password, unknown user), 401 with no
-token, and no password or token in the server log.</li>
-<li><strong>Diff:</strong> 525 lines in 14 files (187 source, 334 test). The plan said
-~380: the Phase Equivalent counts tests, and a test-first security phase
-is test-heavy. It still fit one review sitting.</li>
-<li><strong>Final review:</strong> a fresh reviewer (the superpowers code-reviewer, on
-the most capable model) read the whole phase diff, re-ran the gate,
-booted the server and probed every Review Focus item over real sockets.
-0 Critical, 0 Important, 6 Minor. Two Minors were re-graded by their
-effect on a user and fixed test-first: lengths were counted in UTF-16
-units where the contract says characters (a 40-emoji username got 400
-instead of 401), and <code>engines</code> said Node 24 while <code>import.meta.main</code>
-needs 24.2 (the server would exit silently). Four were deferred and
-listed.</li>
-<li><strong>What went wrong:</strong> backend.1&#39;s test &quot;no routes yet&quot; failed once the
-routes existed; it asserted a phase-1 fact and was replaced (ruling in
-the ledger).</li>
-<li><strong>Learnings (all <code>dropped</code>, each with a reason):</strong> the Scope cites
-node-local D1 and D2, which the switch does not inject (their content
-reached the session only through the contracts); the size estimate
-undershot; the two fixed findings.</li>
-<li><strong>Review gate [owner proxy]:</strong> full-review: the diff read twice (author
-and fresh reviewer), the manual check run, the edge cases confirmed.
-Signed off.</li>
-</ul>
-<h3 id="the-web-lane-simple-loginweb1-to-web3-2354-to-0047-wib"><a class="anchor" href="#the-web-lane-simple-loginweb1-to-web3-2354-to-0047-wib" aria-hidden="true" tabindex="-1">#</a>The web lane: simple-login.web.1 to web.3, 23:54 to 00:47 WIB</h3>
-<p>Run by a separate agent in its own git worktree. Its brief named the three
-derivative files as its only specification and listed what it must not
-open (the backend&#39;s spec and code, the integration plan). It followed the
-same sequence: writing-plans, Plan check, executing-plans with TDD, gate,
-verification doc, and one fresh reviewer per phase.</p>
+<p>The root&#39;s order of work lets the backend and the web app run in parallel
+once <code>login-api@v1</code> is stable, so the two lanes started together at 12:48,
+in the same working tree. Each builder was told which directory its phase
+owns and that another agent worked in the other one. The integration phase
+ran last, alone.</p>
+<p>Every builder followed the same method: <code>superpowers:writing-plans</code> to
+<code>docs/superpowers/plans/2026-12-08-{phase-id}.md</code>, the context&#39;s Plan
+check, the plan&#39;s tasks test-first, the gate exactly as the context gives
+it, and the verification doc at the depth of its tier. The four
+<code>full-review</code> builders were told that, as one agent, they execute the
+tasks themselves, one at a time, instead of dispatching subagents as
+<code>subagent-driven-development</code> would.</p>
 <div class="tbl-wrap"><table class="tbl">
 <thead>
 <tr>
 <th>Phase</th>
 <th>Tier</th>
-<th>Wall-clock</th>
+<th>Model</th>
+<th>Launched to commit</th>
 <th align="right">Tasks</th>
-<th align="right">Tests after</th>
-<th>Product lines (src + test + config)</th>
-<th>Process lines (plan + verification doc)</th>
+<th>Tests after (new)</th>
+<th>Source + test lines</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>web.1</td>
-<td>spot-check</td>
-<td>23:54 to 00:15</td>
+<td>backend.1</td>
+<td>gate-only</td>
+<td>Sonnet 5.5, medium</td>
+<td>12:48 to 12:51</td>
 <td align="right">5</td>
-<td align="right">35</td>
-<td>604 (182 + 344 + 78)</td>
-<td>488</td>
+<td>25 (25)</td>
+<td>105 + 69</td>
+</tr>
+<tr>
+<td>web.1</td>
+<td>gate-only</td>
+<td>Sonnet 5.5, medium</td>
+<td>12:48 to 12:51</td>
+<td align="right">5</td>
+<td>9 (9)</td>
+<td>25 + 187</td>
 </tr>
 <tr>
 <td>web.2</td>
 <td>spot-check</td>
-<td>00:15 to 00:31</td>
-<td align="right">5</td>
-<td align="right">51</td>
-<td>385 (188 + 197)</td>
-<td>439</td>
+<td>Sonnet 5.5, medium</td>
+<td>12:51 to 12:53</td>
+<td align="right">3</td>
+<td>40 (31)</td>
+<td>70 + 155</td>
+</tr>
+<tr>
+<td>backend.2</td>
+<td>full-review</td>
+<td>Opus 5.5, high</td>
+<td>12:51 to 13:00</td>
+<td align="right">6</td>
+<td>49 (24)</td>
+<td>130 + 242</td>
 </tr>
 <tr>
 <td>web.3</td>
 <td>full-review</td>
-<td>00:31 to 00:47</td>
+<td>Opus 5.5, high</td>
+<td>12:53 to 13:09</td>
+<td align="right">8</td>
+<td>92 (52)</td>
+<td>189 + 593</td>
+</tr>
+<tr>
+<td>backend.3</td>
+<td>full-review</td>
+<td>Opus 5.5, high</td>
+<td>13:04 to 13:21</td>
+<td align="right">7</td>
+<td>158 (109)</td>
+<td>329 + 549</td>
+</tr>
+<tr>
+<td>integration.1</td>
+<td>full-review</td>
+<td>Opus 5.5, high</td>
+<td>13:25 to 14:02</td>
 <td align="right">6</td>
-<td align="right">79</td>
-<td>456 (245 + 211)</td>
-<td>570</td>
+<td>21 (21)</td>
+<td>287 + 312</td>
 </tr>
 </tbody></table></div>
-<p><strong>The contract edge, in practice.</strong> web.1 started at 23:54, when the
-backend had no code at all. backend.2&#39;s routes landed at 00:04 on a
-branch the web agent never saw, and no web phase needed them: the web
-app&#39;s only knowledge of the backend was the two contracts and their
-fixtures, and its fetch stub answers each request with the fixture for
-that method and path.</p>
-<p><strong>What went wrong, and was caught:</strong></p>
+<p>Lines are the lines each phase&#39;s commit added under <code>src/</code>, <code>test/</code>,
+<code>e2e/</code> and <code>web/index.html</code> (<code>git show --numstat</code>). Test counts are the
+gate&#39;s counts in each verification doc, and they match a fresh run of the
+three suites.</p>
+<h3 id="simple-loginbackend1-gate-only-1248-to-1251"><a class="anchor" href="#simple-loginbackend1-gate-only-1248-to-1251" aria-hidden="true" tabindex="-1">#</a>simple-login.backend.1 (gate-only), 12:48 to 12:51</h3>
 <ul>
-<li>The worktree was cut from <code>main</code>, not from <code>feat/tutorial</code>, so it had no
-<code>docs/tutorial/</code>. The agent&#39;s attempt to fast-forward its branch was
-refused by the session&#39;s permission classifier, so it restored the
-tutorial inputs into its working tree, untracked, and committed only
-what it created. It checked that the 34 restored governance files were
-byte-identical to <code>feat/tutorial</code>. The lane was merged with a merge
-commit (<code>3894bc0</code>); the two lanes touched disjoint paths, so the merge
-was clean by construction.</li>
-<li>Vite rewrites <code>new URL(literal, import.meta.url)</code> into an asset URL,
-which broke the fixture loader in tests; switched to <code>node:path</code>.</li>
-<li>user-event and Testing Library&#39;s async helpers hang under Vitest fake
-timers; the busy-state tests fake the clock only while the request is in
-flight.</li>
-<li><strong>Reviews:</strong> web.1&#39;s reviewer found no request timeout (a hung backend
-would leave the form busy forever); re-graded to Important and fixed
-test-first with a 10-second abort. web.2&#39;s reviewer found that iOS
-capitalizes the first letter of the username field, and auth-api@v1
-matches usernames exactly, so <code>ayu</code> typed on a phone would fail; fixed
-with <code>autocapitalize=&quot;none&quot;</code>. That second one is the exact-match <code>amend</code>
-from reconcile paying off in a place nobody planned for.</li>
-</ul>
-<p><strong>Learnings that changed the tree (dispositions executed at the root by
-the owner proxy at the gate):</strong></p>
-<ul>
-<li>web.2: D3 named no message for <code>invalid-input</code>. <code>spec-updated</code>: D3 now
-says it shows the AC-1.2 message.</li>
-<li>web.3: the spec was silent on a network failure while checking a stored
-session. <code>spec-updated</code>: new D5 (keep the session, show Login with the
-network message, retry on the next load); the Overview sentence gained
-the exception.</li>
-<li>web.3: auth-api@v1 says &quot;characters&quot; without defining them. The agent
-proposed <code>dropped</code> (moot with built-in accounts). But the backend&#39;s
-final review had met the same ambiguity from the other side (it counted
-UTF-16 units and fixed it to code points). Two lanes, one ambiguity:
-<strong>[owner proxy]</strong> clarified auth-api@v1 through hsdd-contract (a
-character is a code point, as JSON Schema counts), a compatible change,
-still v1. The disposition vocabulary has no word for &quot;amended without a
-bump&quot;; recorded as <code>dropped</code>, superseded, with the reason.</li>
-</ul>
-<p><strong>Review gates [owner proxy]:</strong> web.1 and web.2 at spot-check (gate re-run
-in the main checkout after the merge, 79 of 79, build clean); web.3 at
-full-review (the composition and the state machine read in full). The
-real-backend walk was deferred to integration.1, which exists for it. The
-screen-reader passes were waived: there is no assistive technology here;
-they are listed for the owner below.</p>
-<h3 id="simple-loginintegration1-full-review-0051-to-0119-wib"><a class="anchor" href="#simple-loginintegration1-full-review-0051-to-0119-wib" aria-hidden="true" tabindex="-1">#</a>simple-login.integration.1 (full-review), 00:51 to 01:19 WIB</h3>
-<ul>
-<li><strong>Switch:</strong> both contracts as <code>consumes</code> (with the auth-api@v1
-clarification from the web.3 gate already in), ADR-001 through the
-contracts. Dependencies backend.2 and web.3 both had signed-off
-verification docs, so the next-runnable check was clean.</li>
-<li><strong>Plan:</strong> <code>docs/superpowers/plans/2026-10-30-simple-login.integration.1.md</code>,
-6 tasks. Design rationale: AC-2.3 by restarting the backend instead of
-seeding browser storage (seeding needs the web app&#39;s storage key, a web
-internal; profile-api@v1 guarantees an unknown token answers exactly
-like an expired one, and ADR-001 says a restart signs everyone out); the
-backend as a restartable Playwright worker fixture, the web dev server
-as a <code>webServer</code>; the installed Chrome; the PRD&#39;s words as selectors.</li>
-<li><strong>Tasks:</strong> root scripts and the dev runner; the browser rig and AC-1.1;
-the rest of US-1 to US-3; AC-2.3 through a restart; the contract replay
-through the dev proxy; the verification doc.</li>
-<li><strong>TDD for tests of behavior that already exists:</strong> each task&#39;s red came
-from missing wiring (config, fixture, helpers). To show a green test can
-still bite, a mutation check changed one message in the web app: both
-AC-1.2 tests failed, then passed after the revert.</li>
-<li><strong>Gate:</strong> <code>npm test</code>: backend 70, replay 10, web 79 and build, runner 3,
-browser 18 (9 acceptance tests, 9 fixtures replayed through the proxy).
-12 seconds end to end. Then a fresh clone: <code>npm run install:all</code> and
-<code>npm test</code>, both green.</li>
-<li><strong>The headline:</strong> every browser test passed on its first green run. The
-two halves, built in two lanes that never saw each other, needed no
-change to meet. The labels the PRD names were the labels the web agent
-had used; the address reconcile settled was the address both sides used.</li>
-<li><strong>What went wrong, and was caught:</strong><ul>
-<li>The first Playwright run, before its config existed, collected the dev
-runner&#39;s node test, started both servers and killed the runner hard;
-two orphan servers held the ports. Found by the next run (&quot;5173 is
-already used&quot;), killed, and the config now limits Playwright to <code>e2e/</code>.</li>
-<li>The first version of a runner test passed before the runner existed
-(a missing script also exits non-zero); strengthened to require the
-runner to name the server that failed.</li>
+<li><strong>Plan:</strong> 5 tasks. <strong>Gate:</strong> <code>cd backend &amp;&amp; npm run typecheck &amp;&amp; npm test</code>: <code>tsc</code> clean, 4 test files, 25 tests (one per fixture against the
+schema root, plus the loader, the body check and the types).</li>
+<li><strong>What went wrong.</strong><ul>
+<li>The gate first ran on Node 22, and the builder set <code>engines</code> to
+<code>&gt;=22</code>. The orchestrator sent it back: <code>engines</code> became <code>&gt;=24</code>, the
+gate was run again on Node 24.18.0 and the doc corrected. Nothing
+behaved differently.</li>
+<li>Vitest erases type-only imports, so a test of the types passed before
+the types existed. The failing step had to be <code>npm run typecheck</code>. The
+red step for <code>ports.ts</code> was not captured the first time; it was
+recorded on the rerun.</li>
 </ul>
 </li>
-<li><strong>Final review:</strong> a fresh reviewer ran <code>npm test</code>, drove <code>npm run dev</code>
-through a real terminal, killed the backend mid-run, and probed every
-Review Focus item. 0 Critical, 2 Important, 6 Minor. Fixed test-first:
-an exported <code>PORT</code> moved the backend off the proxy&#39;s target (and the
-fixture orphaned it); a developer&#39;s running <code>npm run dev</code> made the
-runner test fail on the wrong assertion. Two Minors were re-graded by
-effect and fixed: AC-1.2 matched a substring, so a message that says
-which field was wrong would have passed the PRD&#39;s &quot;never says which&quot;;
-and a dangling timer added 20 seconds to every <code>npm test</code>. Four were
-deferred.</li>
-<li><strong>Review gate [owner proxy]:</strong> full-review, signed off. web.3&#39;s deferred
-real-backend walk was verified here.</li>
+<li><strong>Findings about the context.</strong> The test-first constraint assumes the
+failing step is a test run, while a type-only task fails at the
+typecheck. The context said only that <code>SessionStore</code> &quot;starts a session
+for a user id&quot;; the builder chose <code>start(userId, expiresAt)</code>, which
+shaped backend.2.</li>
+<li><strong>Learnings:</strong> two, both <code>dropped</code> with a reason.</li>
 </ul>
-<h2 id="closing-notes-for-the-owner"><a class="anchor" href="#closing-notes-for-the-owner" aria-hidden="true" tabindex="-1">#</a>Closing notes for the owner</h2>
+<p>Commit <code>f036b7d</code>.</p>
+<h3 id="simple-loginweb1-gate-only-1248-to-1251"><a class="anchor" href="#simple-loginweb1-gate-only-1248-to-1251" aria-hidden="true" tabindex="-1">#</a>simple-login.web.1 (gate-only), 12:48 to 12:51</h3>
+<ul>
+<li><strong>Plan:</strong> 5 tasks. <strong>Gate:</strong> <code>cd web &amp;&amp; npm run check</code>: 3 test files, 9
+tests. The dev server, with a stub listener on port 3000, forwarded
+<code>/api/me</code> to it.</li>
+<li><strong>What went wrong.</strong> The Vite proxy was first written in its string
+shorthand, which the config test could not read; <code>import.meta.url</code> is not
+a <code>file:</code> URL under jsdom, so the fixture loader uses
+<code>import.meta.dirname</code>. The Node 22 rerun, as for backend.1; on Node 24
+<code>node -e &quot;import(&#39;./src/types.ts&#39;)&quot;</code> confirmed that Node&#39;s own type
+stripping loads the types.</li>
+<li><strong>Findings about the context.</strong> &quot;The stub fails the test&quot; did not say
+how, and D1&#39;s client never rejects, so a throw inside the stub would turn
+into <code>UNAVAILABLE</code>. The stub records each mismatch, and an <code>afterEach</code>
+fails the test.</li>
+</ul>
+<p>Commit <code>14432bb</code>.</p>
+<h3 id="simple-loginweb2-spot-check-1251-to-1253"><a class="anchor" href="#simple-loginweb2-spot-check-1251-to-1253" aria-hidden="true" tabindex="-1">#</a>simple-login.web.2 (spot-check), 12:51 to 12:53</h3>
+<ul>
+<li><strong>Plan:</strong> 3 tasks (the context allowed 4). <strong>Gate:</strong> <code>cd web &amp;&amp; npm run check &amp;&amp; node src/api.ts</code>: 5 test files, 40 tests; <code>node src/api.ts</code>
+printed nothing. A call to a port where nothing listens resolves to
+<code>UNAVAILABLE</code>, tested with the real <code>fetch</code>.</li>
+<li><strong>What went wrong:</strong> nothing.</li>
+<li><strong>Findings about the context.</strong> <code>stubFetch</code> cannot replay
+<code>expired-session:*</code> cases, so <code>me-expired-token</code>&#39;s answer is served
+directly. Seven fixtures cannot be sent by the client and are not
+replayed, as the Scope says.</li>
+<li><strong>Review:</strong> none by an agent at this tier; the tier&#39;s check is part of
+the gate in Step 9.</li>
+</ul>
+<p>Commit <code>43ddde6</code>.</p>
+<h3 id="simple-loginbackend2-full-review-1251-to-1300"><a class="anchor" href="#simple-loginbackend2-full-review-1251-to-1300" aria-hidden="true" tabindex="-1">#</a>simple-login.backend.2 (full-review), 12:51 to 13:00</h3>
+<ul>
+<li><strong>Plan:</strong> 6 tasks. <strong>Gate:</strong> 9 test files, 49 tests. A named mutant that
+removes the dummy scrypt comparison failed 3 tests.</li>
+<li><strong>Design choices recorded at full-review depth:</strong> <code>scryptSync</code>, because
+backend.1&#39;s <code>CredentialCheck.check</code> is synchronous (about 17 ms per
+attempt, measured once on this machine); the scrypt parameters written
+out; the stored hashes made once from the fixture passwords, so neither
+password appears in <code>backend/</code>; the dummy hash drawn at module load; the
+session store reads the injected clock in <code>lookup</code> and answers nothing
+from <code>expiresAt</code> on.</li>
+<li><strong>Findings about the context.</strong> The expiry is split: the Scope says the
+store takes &quot;expiry from the injected <code>Clock</code>&quot;, but backend.1&#39;s interface
+takes <code>expiresAt</code> from the caller. The builder exported
+<code>sessionExpiry(signInTime)</code> for the routes phase and did not change
+backend.1&#39;s interface. It also found that the verification template has
+no place for design rationale, and put it under &quot;Design choices&quot; in
+Observed.</li>
+<li><strong>Review: fix first.</strong><ol>
+<li><em>Kind 5, must fix.</em> A Learning was <code>dropped</code> on the ground that the
+routes phase&#39;s fixture replay would catch a wrong expiry. It would
+not: the Replay checks <code>expiresAt</code> against the schema only, and
+<code>me-expired-token</code> catches only a lifetime longer than 30 minutes. A
+routes phase that calls <code>store.start(id, new Date(now + 5 * 60_000))</code>
+passes all 20 fixtures and breaks G3.</li>
+<li><em>Kind 1, minor.</em> The store does not apply the 30-minute lifetime
+itself. The reviewer called either answer defensible.</li>
+<li><em>Kind 3, minor.</em> No test fails if <code>timingSafeEqual</code> is replaced by
+<code>Buffer.compare(...) === 0</code>.</li>
+</ol>
+</li>
+<li><strong>What was done [owner proxy]</strong>, by the orchestrator&#39;s ruling: the
+Learning was rewritten to state the gap, with the disposition
+<code>spec-updated (proposed, ...)</code> naming the two tests the routes phase
+needs, and the same item went under Outstanding. The port stays as
+backend.1 defined it, and the doc says the caller applies the lifetime.
+No mock of <code>node:crypto</code> was added; the doc says <code>timingSafeEqual</code> is
+checked by reading the code, and the builder ran the <code>Buffer.compare</code>
+mutant to show that it survives. The code did not change.</li>
+</ul>
+<p>Commit <code>0c875e5</code>.</p>
+<h3 id="step-8a-rewrite-backend3-from-a-learning-hsdd-phase-plan"><a class="anchor" href="#step-8a-rewrite-backend3-from-a-learning-hsdd-phase-plan" aria-hidden="true" tabindex="-1">#</a>Step 8a: Rewrite backend.3 from a Learning (hsdd-phase-plan)</h3>
+<p><strong>Prompt:</strong> &quot;Rewrite the unshipped phase simple-login.backend.3 so that it
+covers the accepted Learning of simple-login.backend.2 about the session
+lifetime at the HTTP boundary. Change nothing else in the plan.&quot;</p>
+<p>The launch prompt told the planner that the owner accepts the Learning.
+The owner&#39;s twelve answers do not cover it, so this log marks the
+acceptance <strong>[owner proxy]</strong>.</p>
+<p>backend.3 was below the task limit of one phase, so it gained a Scope item
+and its size went from ~350 lines and ≤7 tasks to ~390 lines and ≤8 tasks:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">  - Add two tests of G3 at the HTTP boundary on the injected clock: the `expiresAt` of a `POST /api/login` answer equals the clock&#39;s time plus 30 minutes, and `GET /api/me` with that token still answers 200 at 30 minutes minus 1 ms. The fixture replay cannot catch a shorter lifetime, because it checks `expiresAt` against the schema only and `me-expired-token` catches only a longer one.</code></pre></div>
+<p>The first Scope item now says that <code>POST /api/login</code> starts each session
+with <code>sessionExpiry(clock.now())</code>. The Verification line gained a check on
+the running service. The emission line names the verification doc whose
+Learning asked for the rewrite. Commit <code>49376cd</code> turned the planner&#39;s
+three readings into skill text: the form of the emission line, its reason,
+and which task limit applies.</p>
+<p>Commit <code>da49afa</code> (13:02).</p>
+<h3 id="step-8b-switch-backend3-again-hsdd-config"><a class="anchor" href="#step-8b-switch-backend3-again-hsdd-config" aria-hidden="true" tabindex="-1">#</a>Step 8b: Switch backend.3 again (hsdd-config)</h3>
+<p><strong>Prompt:</strong> &quot;/hsdd-config simple-login.backend.3&quot;</p>
+<p>Both files were rewritten whole. Both dependency phases now had
+verification docs on the main line, so no warning. The derivative&#39;s task
+cap went from 7 to 8. The agent reported that the fixed Discipline text
+&quot;propagates the change into this phase&#39;s branch&quot; names a branch this
+project does not have, because phases are built on the main line; the rule
+forbids rewording template text, so it stayed.</p>
+<p>Commit <code>eff12fa</code> (13:04).</p>
+<h3 id="simple-loginweb3-full-review-1253-to-1309"><a class="anchor" href="#simple-loginweb3-full-review-1253-to-1309" aria-hidden="true" tabindex="-1">#</a>simple-login.web.3 (full-review), 12:53 to 13:09</h3>
+<ul>
+<li><strong>Plan:</strong> 8 tasks. <strong>Gate:</strong> 11 test files, 92 tests after the review
+(91 before), with no <code>act(...)</code> warning.</li>
+<li><strong>Design:</strong> a pure core in <code>web/src/text.ts</code> (the text per code, the date
+format); <code>App</code> owns one <code>View</code> type and is the only writer of
+<code>sessionStorage</code>; late answers are dropped where they arrive (an
+effect-local flag on Home, a ref on Login); <code>useEffectEvent</code> so that
+Home reads the profile once per showing (D4); no <code>StrictMode</code>, which
+would send two profile reads per showing in development.</li>
+<li><strong>Browser check without a backend.</strong> The builder drove the installed
+Chrome headless over the DevTools protocol, with no dependency added.
+Login rendered its heading, fields and a disabled button; Sign in with no
+backend sent one request, answered 502 by Vite&#39;s proxy, and the screen
+did not change. The part that needs the running backend (sign in as
+<code>ayu</code>, Home, reload, Sign out) went under Outstanding.</li>
+<li><strong>What went wrong.</strong> Two planned pieces survived their mutants and were
+removed: a submit guard (HTML already blocks Enter while the default
+button is disabled) and a <code>key</code> on Home (App never goes from Home to
+Home). Three tests passed at red because they assert that nothing
+changes; each was shown to fail against a named mutant.</li>
+<li><strong>Findings about the context.</strong> Four choices the context does not
+settle, each recorded: Login keeps its fields after any failed sign-in;
+Sign in stays enabled while a request is pending; <code>memberSince</code> has no
+leading zero on the day; no <code>StrictMode</code>.</li>
+<li><strong>Review: fix first, no behaviour gap and no bug.</strong> The orchestrator
+asked the reviewer for a view on the four choices; it agreed with each.<ol>
+<li><em>Kind 5, minor.</em> The first Learning&#39;s disposition said
+<code>spec-updated</code> for a spec edit that never happened.</li>
+<li><em>Kind 5, minor.</em> The rationale on a double click claimed App always
+keeps the first token; that holds only if React commits Login&#39;s
+unmount before the second answer.</li>
+<li><em>Kind 3, minor.</em> Only the username side of &quot;exactly as typed&quot; was
+tested; a mutant <code>password.trim()</code> survived.</li>
+</ol>
+</li>
+<li><strong>What was done [owner proxy]</strong>, by the orchestrator&#39;s ruling: the
+Learning states the proposed sentence for D3 and its disposition is
+<code>dropped (pending the reviewer: ...)</code>, because the template has no form
+for an undecided Learning; the rationale was reworded; one test was
+added (&quot;the password is sent exactly as typed, spaces included&quot;), and
+mutant M9 (<code>password.trim()</code>) fails it. A new Learning, from the
+reviewer&#39;s remark on the date fallback: the web.2 client checks
+<code>memberSince</code> only as a string, so the fix belongs in an appended phase
+of the web node.</li>
+</ul>
+<p>Commit <code>3e72c12</code>.</p>
+<h3 id="simple-loginbackend3-full-review-1304-to-1321"><a class="anchor" href="#simple-loginbackend3-full-review-1304-to-1321" aria-hidden="true" tabindex="-1">#</a>simple-login.backend.3 (full-review), 13:04 to 13:21</h3>
+<ul>
+<li><p><strong>Plan:</strong> 7 tasks. <strong>Gate:</strong> 16 test files, 158 tests; the contract
+replay alone, <code>cd backend &amp;&amp; npx vitest run test/contract.test.ts</code>, 21
+tests (a count check and one per fixture, <code>me-expired-token</code> included).</p>
+</li>
+<li><p><strong>The running service.</strong> <code>npm start</code>, then <code>npm run replay</code> against it:
+19 <code>pass</code>, <code>skip me-expired-token</code>, <code>19 passed, 1 skipped, 0 failed</code>. A
+sign-in answered an <code>expiresAt</code> 30 minutes after the request. A wrong
+password and an unknown username got the same 401 body. The service&#39;s 62
+lines of output held no password and no token.</p>
+</li>
+<li><p><strong>The two tests that backend.2 owed</strong> are in <code>app.test.ts</code>. A named
+mutant with a 5-minute lifetime passes the contract replay and fails
+<code>app.test.ts</code>, which shows the Learning was right.</p>
+</li>
+<li><p><strong>Design:</strong> Fastify&#39;s body parsers are removed, and one pure function
+decides cases 1 and 2 of the contract in order; the request log keeps
+only the method and the path; one replay core serves both the in-process
+test and the <code>replay</code> script. The builder chose the host <code>localhost</code>, and
+Fastify bound both <code>127.0.0.1</code> and <code>::1</code>, which covers the proxy target
+<code>http://localhost:3000</code> of web D2.</p>
+</li>
+<li><p><strong>What went wrong.</strong> The plan assumed that Fastify logs its JSON parse
+error with a message that quotes the body. A direct check showed Fastify
+5.12 uses a fixed message. The plan, a comment and one test request were
+corrected; the design stayed.</p>
+</li>
+<li><p><strong>Findings about the context.</strong> It cites RFC §1, §7 and §9 without their
+text, so the builder read &quot;§9&quot; from its own Scope wording. It names no
+listen host. &quot;Every error answer has this body&quot; conflicts with Fastify&#39;s
+own 404, 413 and 500.</p>
+</li>
+<li><p><strong>Review: fix first, the code needs no change.</strong> The orchestrator asked
+the reviewer to probe the live service with requests the fixtures do not
+cover.</p>
+<ol>
+<li><em>Kind 1, must fix, the doc only.</em> The builder had recorded the
+answers in Fastify&#39;s shape as a <code>dropped</code> Learning. The context&#39;s
+Discipline says a contract gap found mid-phase is written under
+Outstanding, in request or amend wording, and never improvised around.</li>
+<li><em>Kind 5, minor.</em> There are more such answers than three: a wrong
+method on a contract path, a malformed URL, a <code>Content-Length</code> longer
+than the body, and a body over 1 MiB with <code>text/plain</code> (413 where case
+1 says 400).</li>
+<li><em>Kind 2, minor.</em> Two <code>Authorization</code> headers: Node keeps the first,
+so a valid token followed by junk answers 200 and the reverse order
+answers 401.</li>
+</ol>
+</li>
+<li><p><strong>What was done [owner proxy]</strong>, by the orchestrator&#39;s ruling: an
+<strong>amend request on <code>login-api@v1</code></strong> under Outstanding, for
+<code>hsdd-contract</code>, listing every class the builder confirmed on the live
+service and three options for the person who signs off:</p>
+<ul>
+<li>(a) state a body limit of 1 MiB and answer 413 in the contract&#39;s body
+with a new code such as <code>PAYLOAD_TOO_LARGE</code>, and scope &quot;every error
+answer&quot; to the two endpoints and their methods;</li>
+<li>(b) scope the contract to well-formed requests within the transport
+limits, with no shape for answers outside them;</li>
+<li>(c) map an oversized body to 400 <code>VALIDATION_FAILED</code> (not
+recommended: its fixed message would be false, and case 3 would be
+contradicted).</li>
+</ul>
+<p>The repeated header became a Learning, <code>contract-bumped (login-api@v1, proposed in the amend request ...)</code>, and one more line of the request.
+The code did not change. The amend request is open for the owner.</p>
+</li>
+</ul>
+<p>Commit <code>775afcb</code>.</p>
+<h3 id="what-the-reviews-of-the-lane-phases-caught"><a class="anchor" href="#what-the-reviews-of-the-lane-phases-caught" aria-hidden="true" tabindex="-1">#</a>What the reviews of the lane phases caught</h3>
+<p>Three lane phases were reviewed (backend.2, web.3, backend.3), and each
+review returned &quot;fix first&quot;. No review led to a change in the source of a
+lane phase; the only change outside the verification docs and plans was
+one test added in web.3. Each verdict rested on a claim in a verification doc or a gap in the
+tests: a Learning dropped for a reason the contract does not support, a
+disposition for a spec edit that did not happen, a rationale that holds
+only in one order of events, a requirement with no test, and a contract gap
+filed as a Learning instead of an amend request. Two findings did name
+behaviour, the lifetime the store does not apply and the repeated
+<code>Authorization</code> header, and both went into text: a design choice and the
+amend request.</p>
+<h3 id="step-8c-switch-integration1-now-that-it-is-runnable-hsdd-config"><a class="anchor" href="#step-8c-switch-integration1-now-that-it-is-runnable-hsdd-config" aria-hidden="true" tabindex="-1">#</a>Step 8c: Switch integration.1 now that it is runnable (hsdd-config)</h3>
+<p><strong>Prompt:</strong> &quot;/hsdd-config simple-login.integration.1&quot;</p>
+<p>All six dependency phases had verification docs on the main line, so the
+four warnings of Step 7 were gone. The diff against the Step 7 context:
+the spec stamp, and web D1 now before web D2 (the fixed rule groups other
+nodes&#39; decisions in number order). Neither rewrite of Step 7a or 8a
+touched anything this context copies.</p>
+<p>The orchestrator also asked what the six verification docs leave open
+that the integration phase should know. The switch carries none of it: a
+context copies only governance files. The agent listed it, and reported
+two gaps in the skill that no fix in this release covers: a verification
+doc with an empty Sign-off counts as shipped for the dependency check, and
+the reconcile check cannot see an amend request that sits in a
+verification doc. Commit <code>ba42499</code> answered a third reading: the edges of
+the dependency check are the ones the parent&#39;s Dependencies section
+declares.</p>
+<p>Commit <code>d0724c9</code> (13:25).</p>
+<h3 id="simple-loginintegration1-full-review-1325-to-1402"><a class="anchor" href="#simple-loginintegration1-full-review-1325-to-1402" aria-hidden="true" tabindex="-1">#</a>simple-login.integration.1 (full-review), 13:25 to 14:02</h3>
+<p>The orchestrator&#39;s launch prompt passed on what the context could not
+carry: the run is the first scripted use of <code>start</code> and <code>replay</code>; web.3&#39;s
+browser check with the backend is still open; backend.3&#39;s amend request
+does not block this phase.</p>
+<ul>
+<li><p><strong>Plan:</strong> 6 tasks. <strong>Gate:</strong> <code>npm run test:e2e</code>, which runs
+<code>node --test e2e/run.test.ts &amp;&amp; node e2e/run.ts</code>. The run starts the
+service, waits for its first answer (at most 10 seconds), runs seven
+steps and stops the service:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">19 passed, 1 skipped, 0 failed
+pass replay
+pass login-ayu then me-ayu
+pass login-budi then me-budi
+pass login-wrong-password
+pass login-unknown-username
+pass me-empty-token
+pass me-unknown-token
+7 passed, 0 failed</code></pre></div>
+</li>
+<li><p><strong>Design:</strong> the run&#39;s rules (refuse a busy port, start, wait, run every
+step, stop in a <code>finally</code>, check the port is free afterwards) are a pure
+function over an injected shell, so each rule is tested with a fake
+clock. The readiness probe sends the request of <code>me-no-header.json</code>,
+whose 401 the contract defines, so the run relies on no answer of the
+amend request. Every request and expected answer comes from a fixture
+(ADR-003).</p>
+</li>
+</ul>
+<p><strong>What the join found when the two halves met.</strong></p>
+<ul>
+<li><p><strong>The two halves fitted.</strong> The run imports <code>web/src/api.ts</code> by path and
+calls the real service; every Scope item was delivered and nothing under
+<code>backend/</code> or <code>web/</code> changed. The sibling need from Step 4 held: Node.js
+24 loaded the web client with no build step. Each sign-in plus profile
+read took 20 to 40 ms against the 3-second limit.</p>
+</li>
+<li><p><strong>web.3&#39;s open browser check was done for real.</strong> With <code>npm run dev</code>,
+headless Chrome signed in as <code>ayu</code> and Home showed &quot;Hello, Ayu Lestari&quot;,
+Username <code>ayu</code>, Email <code>ayu@example.com</code> and Member since <code>14 March 2024</code>.
+A reload kept Home with one <code>GET /api/me 200</code>; Sign out returned an
+empty Login and sent no request. The doc says this can close web.3&#39;s
+item.</p>
+</li>
+<li><p><strong>The tree had gaps that only a fresh clone shows.</strong> No lockfile is
+tracked, so the <code>cd backend &amp;&amp; npm ci</code> setup in the docs of backend.2 and
+backend.3 fails; nothing a newcomer reads first gives the three
+installs; nothing typechecks <code>e2e/</code>.</p>
+</li>
+<li><p><strong>The web app&#39;s dev server has a loose port.</strong> <code>web/vite.config.ts</code> sets
+port 5173 without <code>strictPort</code>, so Vite moves to 5174 when 5173 is
+taken, and it binds <code>[::1]</code> only, so <code>http://127.0.0.1:5173/</code> is
+refused while <code>localhost</code> works.</p>
+</li>
+<li><p><strong>What went wrong.</strong> Nothing in the code before the review. Four problems
+in the checking shell: zsh has no <code>PIPESTATUS</code>; <code>pkill -f</code> was refused;
+the background job could not get its own process group, so Ctrl-C was
+sent as SIGINT to each process by PID; a PID list was not split.</p>
+</li>
+<li><p><strong>Review: fix first.</strong> Every Scope item delivered.</p>
+<ol>
+<li><em>Kind 5, minor.</em> Rationale 7 implied that the chosen spawn survives a
+signal to the run; it does not, since a signal to the run&#39;s pid alone
+never reaches its children.</li>
+<li><em>Kind 2, minor.</em> No signal handler: <code>kill -TERM</code> to the run, which a
+CI cancel sends, left the backend on port 3000, and every later run
+refused the port.</li>
+<li><em>Kind 4.</em> <code>test:e2e</code> runs the unit tests first, which D1 does not
+name.</li>
+<li><em>Kind 5.</em> Three Learnings end <code>dropped (pending the reviewer: ...)</code>.</li>
+<li>Two tree findings: the lockfiles, and Vite&#39;s port.</li>
+</ol>
+</li>
+<li><p><strong>What was done [owner proxy]</strong>, by the orchestrator&#39;s rulings: a signal
+handler for SIGTERM, SIGINT and SIGHUP, test-first. The real check
+exposed a second defect: a signal during the replay step left
+<code>npm run replay</code> writing into a closed pipe (<code>Error: write EPIPE</code> in 7 of
+10 runs). Steps that own a process now have a <code>stop()</code>, and no step
+starts after a signal. The unit tests went from 16 to 21; a signal to the
+run&#39;s pid alone now leaves nothing on port 3000. <code>test:e2e</code> keeps running
+the unit tests, with the three consequences written into the Learning.
+The <code>package-lock.json</code> line stays in <code>.gitignore</code>, for the reason given
+under &quot;How this run was done&quot;. The Vite port and the missing setup became
+Learnings. SIGKILL cannot be caught; the recovery command is under
+Outstanding.</p>
+</li>
+</ul>
+<p>Commit <code>cd1db06</code> (14:02).</p>
+<h2 id="step-9-the-review-gate-signed-by-delegation"><a class="anchor" href="#step-9-the-review-gate-signed-by-delegation" aria-hidden="true" tabindex="-1">#</a>Step 9: The review gate, signed by delegation</h2>
+<p>The owner delegated the review gate to the orchestrator. The gate was run
+by delegation, and every verification doc&#39;s Sign-off names the person it
+answers to. Each delegated sign-off counts as done and waits for the owner
+to ratify it at the next checkpoint.</p>
+<p>An agent (Claude Opus 5.5, high effort) ran the gate with the
+orchestrator&#39;s rulings. It first ran the three gates on the finished tree:
+backend 158 tests, web 92 tests, and <code>npm run test:e2e</code> with the replay at
+<code>19 passed, 1 skipped, 0 failed</code> and the run at <code>7 passed, 0 failed</code>. Then
+it filled each Sign-off:</p>
+<ul>
+<li><strong>Reviewer / date:</strong> <code>Claude for the owner (delegated), 2026-12-08</code> in
+all seven docs.</li>
+<li><strong>Review tier applied:</strong> the phase&#39;s tier. For the four <code>full-review</code>
+phases the line adds that a second agent read the whole diff before the
+commit and that the builder applied its findings.</li>
+<li><strong>One disposition for each Outstanding item and each Learning.</strong> web.1
+and web.2 keep the short form their builders wrote (&quot;dropped (both)&quot;).</li>
+</ul>
+<p>The dispositions that are more than a default <strong>[owner proxy]</strong>:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Phase</th>
+<th>Item</th>
+<th>Disposition</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>backend.2</td>
+<td>Learning: the session lifetime at the HTTP boundary</td>
+<td><code>spec-updated</code>. It became the rewrite of backend.3 (Step 8a), and backend.3 built the two tests in <code>backend/test/app.test.ts</code>.</td>
+</tr>
+<tr>
+<td>backend.2</td>
+<td>Outstanding: the two tests owed by the routes phase</td>
+<td><code>verified</code>, by those two tests.</td>
+</tr>
+<tr>
+<td>backend.2</td>
+<td>Outstanding: <code>timingSafeEqual</code></td>
+<td><code>verified</code> by reading. No test pins it.</td>
+</tr>
+<tr>
+<td>backend.3</td>
+<td>Outstanding: the amend request on <code>login-api@v1</code></td>
+<td><code>waived</code> to the owner. The gate&#39;s words: the choice among the three options &quot;is not taken by delegation&quot;.</td>
+</tr>
+<tr>
+<td>backend.3</td>
+<td>Learning: two <code>Authorization</code> headers</td>
+<td><code>dropped</code>, as part of that amend request.</td>
+</tr>
+<tr>
+<td>web.3</td>
+<td>Outstanding: the browser check with the running backend</td>
+<td><code>verified</code>, by the browser check of integration.1.</td>
+</tr>
+<tr>
+<td>web.3</td>
+<td>Learning: Login keeps its fields after a failed sign-in</td>
+<td><code>spec-updated</code>. The gate added one sentence to D3 of <code>hsdd/spec/simple-login.web.md</code>.</td>
+</tr>
+<tr>
+<td>web.3</td>
+<td>Learning: the client checks <code>memberSince</code> only as a string</td>
+<td><code>dropped</code>, with the follow-up: an appended phase of simple-login.web.</td>
+</tr>
+<tr>
+<td>integration.1</td>
+<td>Outstanding: a SIGKILL of the run, a person at the browser, Ctrl-C from a terminal</td>
+<td><code>waived</code>, each with its reason. The commands are in the doc for a person to repeat.</td>
+</tr>
+<tr>
+<td>integration.1</td>
+<td>Learnings: no typecheck of <code>e2e/</code>, <code>test:e2e</code> runs the unit tests first, no <code>strictPort</code>, no README</td>
+<td><code>dropped</code>, each with its reason or its follow-up.</td>
+</tr>
+</tbody></table></div>
+<p>Every other Outstanding item is <code>verified</code> with the test file or the doc
+section that shows it, or <code>waived</code> as a known limit: equal answer time is
+counted and not measured over HTTP, <code>me-expired-token</code> is not run against
+a live service, and the stop&#39;s SIGKILL fallback was never exercised.</p>
+<p>The gate changed two things in the tree:</p>
+<ul>
+<li><strong>D3 of the web node spec</strong> gained the sentence &quot;After a failed sign-in,
+Login keeps both fields as typed, and its message line changes only when
+a sign-in ends with <code>INVALID_CREDENTIALS</code> or <code>VALIDATION_FAILED</code>.&quot; The
+code and its tests already behaved this way, so no phase changed.</li>
+<li><strong>The setup command</strong> in the docs of backend.2 and backend.3 was
+corrected from <code>cd backend &amp;&amp; npm ci</code> to <code>cd backend &amp;&amp; npm install</code>,
+because no lockfile is tracked.</li>
+</ul>
+<p>Commit <code>d0ec910</code> (14:14).</p>
+<h2 id="decisions-for-the-owner"><a class="anchor" href="#decisions-for-the-owner" aria-hidden="true" tabindex="-1">#</a>Decisions for the owner</h2>
+<h3 id="the-twelve-answers-you-gave-and-where-each-was-used"><a class="anchor" href="#the-twelve-answers-you-gave-and-where-each-was-used" aria-hidden="true" tabindex="-1">#</a>The twelve answers you gave, and where each was used</h3>
+<ol>
+<li><strong>ADRs for what the RFC already decides are accepted.</strong> Step 2 wrote
+ADR-001 to ADR-003 as <code>accepted</code>; Step 1 proposed them as decided.</li>
+<li><strong>The integration node belongs to the frontend developer.</strong> Its Team
+cell in the root&#39;s child-node table.</li>
+<li><strong>The integration node owns the root <code>package.json</code>.</strong> Its Owns line;
+reconcile cited it when it dropped the <code>e2e/</code> note.</li>
+<li><strong>The profile <code>id</code> is a string, <code>u1</code> and <code>u2</code>.</strong> Passed by Step 1 to
+Step 3; the contract&#39;s profile table and backend.2&#39;s Scope.</li>
+<li><strong>The web app shows its own text per <code>code</code>.</strong> Web D3; <code>web/src/text.ts</code>
+in web.3.</li>
+<li><strong>The username is compared exactly.</strong> Contract G1, the fixtures
+<code>login-username-case</code> and <code>login-username-spaces</code>, and web.3&#39;s &quot;sends
+both values exactly as typed&quot;.</li>
+<li><strong>A field that is not a string, or a body that is not JSON, gets 400.</strong>
+Cases 1 and 2 of <code>POST /api/login</code>; backend.3&#39;s parser.</li>
+<li><strong>The integration run may leave out the expired-session case.</strong>
+Integration D2; backend D1 makes <code>replay</code> skip it.</li>
+<li><strong>Home notices expiry at the next profile read, with no timer.</strong> Web
+D4.</li>
+<li><strong>An unreachable backend changes no screen and shows no new text.</strong>
+Web D5; it led to the rewrite of Step 7a.</li>
+<li><strong>npm and the script names.</strong> Backend D1, web D2, integration D1, and
+ADR-002.</li>
+<li><strong>The teams and superpowers.</strong> Step 1 did not stop at &quot;who builds
+what?&quot;; conventions name <code>superpowers</code> and <code>multi-team</code>.</li>
+</ol>
 <h3 id="decisions-taken-on-your-behalf-owner-proxy"><a class="anchor" href="#decisions-taken-on-your-behalf-owner-proxy" aria-hidden="true" tabindex="-1">#</a>Decisions taken on your behalf <strong>[owner proxy]</strong></h3>
-<p>Each is a call HSDD leaves to a person. All are recorded where they were
-made; listed here so you can check them in one place.</p>
+<p>From the agents&#39; reports (&quot;Decisions as owner proxy&quot;):</p>
+<ul>
+<li><strong>Step 1.</strong> The ids (<code>login-api@v1</code>, the three node names, the team
+names); one contract for both endpoints; all three children leaf-parents;
+npm inside ADR-002; two edges from the backend to the integration node;
+the details of backend D1 (port 3000, <code>BASE_URL</code> default), web D1 (the
+client-only code <code>UNAVAILABLE</code>), web D2, web D3&#39;s text &quot;Enter your
+username and password.&quot;, web D4 (the first read after a backend restart
+shows the expired message), web D5 (Home shows only Sign out); the date
+written &quot;14 March 2024&quot;; the 3-second check inside the integration run;
+&quot;exactly&quot; also means no case folding; the 400 code is
+<code>VALIDATION_FAILED</code>.</li>
+<li><strong>Step 2.</strong> The <code>affects</code> lists, the root left out of them; the date
+2026-12-08; the ports left out of ADR-002; no Alternatives section; the
+added consequences, among them ADR-003&#39;s requirement on the contract.</li>
+<li><strong>Step 3.</strong> Provisional phase ids; <code>versioned</code>; two of the three error
+messages; the order of the checks; any other <code>Content-Type</code> gets 400;
+extra request fields ignored; the exact <code>Bearer</code> form; the token&#39;s 43
+characters and the <code>expiresAt</code> format; 401 from <code>expiresAt</code> on; several
+sessions per user; closed answer bodies; draft-07; <code>rawBody</code>,
+<code>{{token}}</code> and the four <code>given</code> values; the extra fixtures
+<code>login-password-case</code>, <code>me-not-bearer</code> and <code>login-form-encoded</code>;
+<code>me-unknown-token</code> as a well-formed token never issued.</li>
+<li><strong>Step 4.</strong> Backend: three phases in a line, their tiers, backend.3 as
+producer, the in-process replay as the gate, the charset amend, Fastify&#39;s
+400 and 415 replaced, the demo values written into the Scope. Web: web.2
+at <code>spot-check</code>, what counts as not described by the contract, narrower
+error types per call, the storage key, Sign in disabled while a field is
+empty, Home showing only Sign out while the read is pending. Integration:
+one phase at <code>full-review</code>, no root typecheck, <code>concurrently --kill-others</code>, no workspaces, a 10-second wait, failing on a busy port,
+an empty token for &quot;no token&quot;, the 3-second check over the API calls
+only.</li>
+<li><strong>Step 5.</strong> The charset amend is not breaking and v1 is kept; no fixture
+for it; the sibling need counts as the same fact.</li>
+<li><strong>Step 6.</strong> Nothing written to record the method.</li>
+<li><strong>Step 7.</strong> The switches went ahead despite the dependency warnings; a
+node named only to say it need not have shipped is not a dependency.</li>
+<li><strong>Step 7a.</strong> D5 merged into two Scope items; size kept; &quot;shows no new
+text&quot; read as &quot;keeps the current message line&quot;.</li>
+<li><strong>Step 8a.</strong> The expiry rule in the first Scope item and the tests in a
+new one; <code>sessionExpiry</code> named; a Verification sentence on the running
+service; size raised to ≤8 tasks.</li>
+<li><strong>Step 8c.</strong> No constraint 11: the installed diagram-styling skill is not
+a language skill.</li>
+<li><strong>Builders.</strong> Each builder&#39;s choices where its context was silent are in
+its verification doc, under Design choices or Design rationale. The
+web.3 choices were also put to its reviewer.</li>
+</ul>
+<p>From the orchestrator&#39;s launch prompts and follow-up messages:</p>
+<ul>
+<li>Discard Step 1&#39;s first result and run it again after fixing the skill.</li>
+<li>Send web.3&#39;s plan gap back to <code>hsdd-phase-plan</code> (Step 7a).</li>
+<li>Accept backend.2&#39;s Learning on the session lifetime and rewrite backend.3
+(Step 8a).</li>
+<li>Lockfiles are not committed.</li>
+<li>The Node 24 reruns of backend.1 and web.1.</li>
+<li>web.3 does the browser check that needs no backend, headless, and leaves
+the rest under Outstanding.</li>
+<li>backend.2: keep backend.1&#39;s <code>start(userId, expiresAt)</code>; add no mock of
+<code>node:crypto</code>; give the lifetime Learning a disposition that names the
+two tests.</li>
+<li>web.3: <code>dropped (pending the reviewer: ...)</code> for an undecided Learning;
+add the password test; record the <code>memberSince</code> Learning and leave
+<code>web/src/api.ts</code> unchanged.</li>
+<li>backend.3: file Fastify&#39;s answers as an amend request with options (a)
+to (c), (c) not recommended; record the repeated header as a Learning.</li>
+<li>integration.1: change nothing under <code>backend/</code> or <code>web/</code>; use the
+installed Chrome; keep the unit tests inside <code>test:e2e</code>; keep the
+lockfile line; record the Vite port and the setup as Learnings; leave the
+other pending Learnings for the sign-off.</li>
+</ul>
+<h2 id="open-for-a-person"><a class="anchor" href="#open-for-a-person" aria-hidden="true" tabindex="-1">#</a>Open for a person</h2>
+<ul>
+<li><strong>Ratify the seven delegated sign-offs</strong> (Step 9).</li>
+<li><strong>The amend request on <code>login-api@v1</code></strong> in
+<code>hsdd/verify/simple-login.backend.3.verification.md</code>: answers outside the
+contract&#39;s error body, options (a), (b) and (c), and the repeated
+<code>Authorization</code> header. It stays open for the owner: the gate waives it
+to the owner and decides nothing about the contract. The request says
+that option (a) needs a new fixture and an error handler in
+<code>backend/src/app.ts</code>.</li>
+</ul>
+<p>What the seven sign-offs decided is in Step 9. When you ratify them, look
+first at the dispositions that name a follow-up: an appended phase of
+simple-login.web for the <code>memberSince</code> check and for <code>strictPort</code>, a
+README or setup script at the root, and a change of integration D1 if the
+root should typecheck <code>e2e/</code>.</p>
+<h2 id="deferred-minors"><a class="anchor" href="#deferred-minors" aria-hidden="true" tabindex="-1">#</a>Deferred minors</h2>
+<ul>
+<li>backend: expired sessions are never removed from the store&#39;s <code>Map</code>;
+<code>scryptSync</code> blocks the event loop for one scrypt per attempt; a
+repeated session token throws; <code>erasableSyntaxOnly</code> is not set in
+<code>backend/tsconfig.json</code>, although <code>npm start</code> relies on type stripping;
+the gate runs <code>contract.test.ts</code> twice.</li>
+<li>web: <code>stubFetch</code> cannot replay <code>expired-session:*</code>; <code>formatMemberSince</code>
+does not range-check the day (<code>2024-03-00</code> prints &quot;0 March 2024&quot;); a
+double click on Sign in starts a second session that is never stored;
+the page title &quot;Simple Login&quot; is a placeholder; web.1 installed dev
+dependencies that the screen phases needed later.</li>
+<li>integration: the stop&#39;s SIGKILL fallback reaches <code>npm start</code> only; a
+spawn error crashes the run with a stack trace; the run&#39;s own TypeScript
+is typechecked only by a one-off command.</li>
+</ul>
+<h2 id="findings-about-hsdd-itself"><a class="anchor" href="#findings-about-hsdd-itself" aria-hidden="true" tabindex="-1">#</a>Findings about HSDD itself</h2>
+<h3 id="fixed-in-v0140"><a class="anchor" href="#fixed-in-v0140" aria-hidden="true" tabindex="-1">#</a>Fixed in v0.14.0</h3>
+<p>Each was reported by an agent of this run, fixed in the skill and the
+specification, and pinned by a test, before or right after the step that
+found it.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Commit</th>
+<th>Skill</th>
+<th>What the run&#39;s agents had to guess</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>54a6883</code></td>
+<td>hsdd-spec</td>
+<td>Where an interface&#39;s answers go before the contract exists; who sets <code>Governed by</code>; how an already decided ADR entry is worded; required rules against the Overview&#39;s word count; the heading form of the conventions template.</td>
+</tr>
+<tr>
+<td><code>d3536ed</code></td>
+<td>hsdd-spec</td>
+<td>A decision with several parts; a stack that a source fixes; a pair of nodes with a contract and a <code>hard</code> dependency.</td>
+</tr>
+<tr>
+<td><code>85fab70</code></td>
+<td>hsdd-contract</td>
+<td>Which part of the schema a real output is checked against; how a request carries a value that exists only at run time.</td>
+</tr>
+<tr>
+<td><code>efb5604</code></td>
+<td>hsdd-phase-plan</td>
+<td>The fixtures-first item for a phase behind a <code>hard</code> edge; the sizing-floor example; where the replay runs; which phase <code>Produces</code>; what a node&#39;s graph draws; direct dependencies only.</td>
+</tr>
+<tr>
+<td><code>a48cede</code></td>
+<td>hsdd-reconcile</td>
+<td>Whether a confirm replaces provisional ids; an amend to a draft; an amend with no fixture; a needs-from fact that follows from what a node states.</td>
+</tr>
+<tr>
+<td><code>021b522</code></td>
+<td>hsdd-config</td>
+<td>An ADR named inside an inlined ADR; the order of other nodes&#39; decisions; gate backticks; <code>{N}</code> is the number of tasks; dependency phases over a <code>hard</code> edge and a node named only to say it need not have shipped.</td>
+</tr>
+<tr>
+<td><code>e4c8882</code></td>
+<td>hsdd-phase-plan, hsdd-config</td>
+<td>Which rules apply to a rewrite; its emission line; the reconcile stamp; a phase at the task limit; a Scope item that cites a decision still says what the phase does; a merged branch when phases are built on the main line; a node not needed for the gate; an emission with no entry.</td>
+</tr>
+<tr>
+<td><code>49376cd</code></td>
+<td>hsdd-phase-plan</td>
+<td>The emission line of a rewrite, its reason, and which task limit applies.</td>
+</tr>
+<tr>
+<td><code>ba42499</code>, <code>fed5be9</code></td>
+<td>hsdd-config</td>
+<td>Where the edges of the dependency check are declared.</td>
+</tr>
+</tbody></table></div>
+<h3 id="not-fixed"><a class="anchor" href="#not-fixed" aria-hidden="true" tabindex="-1">#</a>Not fixed</h3>
+<p>These were left for a later release. The first five change what a gate
+does, not how a document reads.</p>
 <ol>
-<li><strong>The &quot;who builds what?&quot; stop</strong> was not needed: the PRD you asked for
-states the team, and I wrote that line into it. A participant whose PRD
-omits it will be asked.</li>
-<li><strong>ADR-001 accepted</strong> on the strength of the RFC&#39;s accepted status.</li>
-<li><strong>Reconcile collision:</strong> <code>127.0.0.1</code> over <code>localhost</code> for the
-development address; the web and integration plans updated to match.</li>
-<li><strong>Self-contained gate:</strong> web.2 and web.3 contexts gained the contract
-their own contract names, headed <code>· referenced ·</code> (no such word in the
-template).</li>
-<li><strong>superpowers vs the HSDD tier:</strong> no fresh-reviewer final review for
-the gate-only phase; one for every other phase.</li>
-<li><strong>Every Sign-off</strong> (six phases), including re-grading reviewer Minors
-by effect: four Minors became Important and were fixed.</li>
-<li><strong>Gate dispositions that changed the tree:</strong> web D3 (the <code>invalid-input</code>
-message) and D5 (a network failure while checking a stored session) via
-spec edits; auth-api@v1 defines a character as a code point (a
-compatible clarification, still v1), after both lanes met the ambiguity.</li>
-<li><strong>Waived:</strong> two screen-reader passes (no assistive technology here).</li>
-<li><strong>AC-2.3 by backend restart</strong> rather than seeding storage.</li>
+<li><strong>A verification doc with an empty Sign-off counts as shipped</strong> for the
+switch&#39;s dependency check, while the review gate is &quot;not passed while
+an Outstanding item or a Learning lacks a disposition&quot; (Step 8c).</li>
+<li><strong>The switch&#39;s reconcile check cannot see an amend request in a
+verification doc.</strong> It looks only at a node plan&#39;s <code>request</code> entries,
+but the phase Discipline sends a contract gap to the verification doc
+(Step 8c).</li>
+<li><strong>The fixed Discipline text names a phase branch</strong> (&quot;propagates the
+change into this phase&#39;s branch&quot;, and the files table&#39;s &quot;on the phase
+branch&quot;), although a project may build on the main line (Step 8b).</li>
+<li><strong>The verification template has no place for design rationale</strong> at
+<code>full-review</code> depth; four builders each invented a section.</li>
+<li><strong>The test-first constraint does not say that a type-only task fails at
+the typecheck</strong>, not in the test run (backend.1).</li>
+<li><strong>The verification template has no disposition for an undecided
+Learning.</strong> Builders wrote <code>spec-updated (proposed ...)</code>,
+<code>contract-bumped (... proposed ...)</code> and <code>dropped (pending the reviewer: ...)</code>; the integration reviewer called the last form a
+question, not a reason.</li>
+<li><strong>A phase context cites source sections without their text.</strong>
+backend.3&#39;s Scope cites RFC §1, §7 and §9; the builder had only the
+citation.</li>
+<li><strong>The phase plan repeats the Overview.</strong> The rule that a Scope item
+writes out what only the Overview states clashes with &quot;state each fact
+once&quot; (the web and integration planners).</li>
+<li><strong>Two tier rules both fit an HTTP client</strong> of a consumed contract
+(&quot;External integrations ... are full-review&quot; and &quot;spot-check:
+well-constrained phases with clear contracts&quot;); the web planner chose
+<code>spot-check</code>.</li>
+<li><strong><code>hsdd-contract</code> has no form for a request body that is not JSON</strong>;
+the contract defined <code>rawBody</code> itself.</li>
+<li><strong>The registry generator writes outside the contract skill&#39;s area</strong>:
+<code>hsdd-contract</code> owns <code>hsdd/contract/</code> only, but its generator also
+rewrites <code>hsdd/adr/INDEX.md</code>.</li>
+<li><strong>Setup &quot;records the method&quot; with no step that does</strong>, and its
+template copy does not replace a pre-v0.10 template as the switch
+does. Conventions also promise <code>requesting-code-review</code> and
+<code>receiving-code-review</code> at the review gate, which no derivative names.</li>
+<li><strong>The phase plan template&#39;s field lines use an em dash</strong> for a
+one-line reason, and the verification template&#39;s title line has one;
+three verification docs of this run copied it.</li>
 </ol>
-<h3 id="rulings-made-during-execution-from-the-executing-plans-ledgers"><a class="anchor" href="#rulings-made-during-execution-from-the-executing-plans-ledgers" aria-hidden="true" tabindex="-1">#</a>Rulings made during execution (from the executing-plans ledgers)</h3>
-<ul>
-<li>backend.1: lockfiles are git-ignored, because the repository&#39;s local
-pre-commit guard matched a guarded word inside a random integrity hash.
-Cost: installs float within the <code>package.json</code> ranges.</li>
-<li>backend.1: Ajv and ajv-formats are CommonJS; under <code>nodenext</code> their
-classes are taken from <code>.default</code>. Cost: none.</li>
-<li>backend.2: backend.1&#39;s &quot;no routes yet&quot; test asserted a phase-1 fact and
-was replaced by &quot;serves only the two API routes&quot;. Cost: none.</li>
-<li>backend.2 and integration.1: the fresh review ran before the
-verification-doc task, so the doc records the reviewed state. Cost: none.</li>
-<li>integration.1: <code>node --test</code> takes a glob, not a directory, on Node 24.</li>
-<li>integration.1: a runner test that passed before the runner existed was
-strengthened.</li>
-<li>integration.1: AC-2.3 by restart (see the plan&#39;s design rationale).
-Cost: the true 30-minute expiry is covered only by the backend suite,
-through the injected clock.</li>
-<li>integration.1: the config limits Playwright to <code>e2e/</code> and the runner
-stops on SIGHUP. Cost: a hard-killed runner can still orphan its
-servers.</li>
-</ul>
-<h3 id="deferred-minors"><a class="anchor" href="#deferred-minors" aria-hidden="true" tabindex="-1">#</a>Deferred minors</h3>
-<ul>
-<li>backend: expired sessions stay in memory until presented again; a thrown
-5xx escapes the error envelope; the error handler matches <code>/api/login</code>
-by prefix; three test gaps (same-user double sign-in at route level, log
-hygiene on error paths, a chunked over-limit body).</li>
-<li>web (from the web agent&#39;s reviews): an unreadable <code>sessionStorage</code> is
-untested; <code>unavailable</code> fall-through branches have no fixture-backed test;
-the failure-message mapping is not exhaustive; focus after <code>unavailable</code>;
-live-region announcement; stylesheet order; time-zone test restore.</li>
-<li>integration: the AC-1.1 clock starts at the first keystroke; the runner
-is POSIX-only; no spawn error handler; the fixture discards backend logs.</li>
-</ul>
-<h3 id="open-for-a-person"><a class="anchor" href="#open-for-a-person" aria-hidden="true" tabindex="-1">#</a>Open for a person</h3>
-<ul>
-<li>A VoiceOver pass on the Login notice and error messages (web.2, web.3).</li>
-<li>OQ1, deployment beyond a laptop (one origin or CORS), still OPEN.</li>
-</ul>
-<h3 id="findings-about-hsdd-itself"><a class="anchor" href="#findings-about-hsdd-itself" aria-hidden="true" tabindex="-1">#</a>Findings about HSDD itself</h3>
-<p>These came from running the v0.10 skills as written. None blocked the run;
-each needed a judgment the skills do not make.</p>
-<ol>
-<li><strong>Selection misses the Validation section.</strong> hsdd-config injects a
-contract&#39;s Interface and Guarantees only. backend.1 builds the replay
-rig, needs the fixture format and placeholder rules from <code>## Validation</code>,
-and, consuming no contract, got no contract text at all. It had to pull
-through the Links. Fixed in v0.10.1: every contract subsection now
-carries its Validation section, and a phase like backend.1 names the
-contracts in its Scope (<code>auth-api@v1</code>) to receive them as referenced.</li>
-<li><strong>The self-contained gate has no word for &quot;referenced&quot;.</strong> Contracts
-that cite each other make the gate pull in contracts a phase neither
-consumes nor produces. Fixed in v0.10.1: the skill now names that
-direction <code>referenced</code>, the word this run chose.</li>
-<li><strong>Node-local decisions are not injected.</strong> A phase Scope that says &quot;per
-D1&quot; points at text the context does not carry. Here the content survived
-only because reconcile had copied it into a contract. Fixed in v0.10.2:
-the switch injects every node decision the Phase block cites, under
-Decisions.</li>
-<li><strong>No disposition for a compatible contract clarification.</strong> The
-Learning vocabulary has <code>contract-bumped</code>, not &quot;amended, same version&quot;.</li>
-<li><strong>superpowers&#39; final review vs the HSDD tier.</strong> executing-plans requires
-a fresh-reviewer review of every plan; a gate-only tier says the gate is
-enough. The derivative could say which governs.</li>
-<li><strong>Phase Equivalent sizing undershoots test-first phases.</strong> Product diffs
-ran 385 to 604 lines against a ~400 ceiling; tests count, and the plans&#39;
-estimates did not allow for them.</li>
-<li><strong>Worktree base.</strong> The agent harness cut the parallel lane&#39;s worktree
-from <code>main</code>, not from the current branch. HSDD&#39;s execution protocol says
-phase branches come off the node&#39;s integration branch; with agents, the
-brief has to say so.</li>
-<li><strong>Naming.</strong> This tutorial&#39;s <code>hsdd/context/</code> is one character away from
-the generated <code>hsdd-context/</code>. Worth a different input folder name if
-the tutorial is reused.</li>
-</ol>
-<h3 id="the-numbers"><a class="anchor" href="#the-numbers" aria-hidden="true" tabindex="-1">#</a>The numbers</h3>
+<h2 id="the-numbers"><a class="anchor" href="#the-numbers" aria-hidden="true" tabindex="-1">#</a>The numbers</h2>
+<p>Counted from the replayed tree in <code>../execute/</code> as it stands after
+integration.1 (commit <code>cd1db06</code>), with <code>wc -l</code> unless the row says
+otherwise. The verification docs are counted after Step 9 (commit
+<code>d0ec910</code>), which added 37 lines to them.</p>
 <div class="tbl-wrap"><table class="tbl">
 <thead>
 <tr>
@@ -732,41 +1297,70 @@ the tutorial is reused.</li>
 </tr>
 </thead>
 <tbody><tr>
-<td>Source (backend, web, the dev runner, the Playwright config)</td>
-<td align="right">962</td>
+<td>Source: <code>backend/src/</code> 564, <code>web/src/</code> and <code>web/index.html</code> 284, <code>e2e/run.ts</code> 287</td>
+<td align="right">1,135</td>
 </tr>
 <tr>
-<td>Tests (unit, contract replay, browser, runner)</td>
-<td align="right">1,664</td>
+<td>Tests: <code>backend/test/</code> 860, <code>web/test/</code> 935, <code>e2e/run.test.ts</code> 312</td>
+<td align="right">2,107</td>
 </tr>
 <tr>
-<td>Planning artifacts (4 specs, 2 contracts, 2 schemas, 10 fixtures, ADR, conventions, registries)</td>
-<td align="right">1,292</td>
+<td>Config: three <code>package.json</code>, two <code>tsconfig.json</code>, <code>vite.config.ts</code>, <code>.gitignore</code></td>
+<td align="right">111</td>
 </tr>
 <tr>
-<td>Superpowers plans (6)</td>
-<td align="right">1,538</td>
+<td>Planning artifacts: 4 specs (410), 3 ADRs and their registry (117), the contract and its registry (122), the schema (188), conventions (183)</td>
+<td align="right">1,020</td>
 </tr>
 <tr>
-<td>Verification docs (6)</td>
-<td align="right">731</td>
+<td>Fixtures (20 files)</td>
+<td align="right">471</td>
 </tr>
 <tr>
-<td>Generated phase contexts and derivatives (12 files, verbatim selection)</td>
-<td align="right">1,824</td>
+<td>Superpowers plans (7)</td>
+<td align="right">966</td>
+</tr>
+<tr>
+<td>Verification docs (7), with their Sign-offs</td>
+<td align="right">1,087</td>
+</tr>
+<tr>
+<td>Phase contexts (7 generic, 1,786) and derivatives (7, 2,157)</td>
+<td align="right">3,943</td>
 </tr>
 </tbody></table></div>
-<p>Authored process (planning, plans, verification docs): 3,561 lines, about
-3.7 times the source. Add the generated contexts and it is 5,385.</p>
-<p>Agent wall-clock: 23:39 to 01:19 WIB, 1 hour 40 minutes, for the whole run
-including the two parallel lanes and four fresh reviews. Planning, PRD to
-stable contracts: 8 minutes (23:42 to 23:50).</p>
+<ul>
+<li><strong>Tests per package</strong>, from the gates and a fresh run of the three
+suites: backend 158 in 16 files, web 92 in 11 files, the integration run
+21 (<code>node:test</code>). 271 in all.</li>
+<li><strong>Fixtures:</strong> 20, 14 for <code>POST /api/login</code> and 6 for <code>GET /api/me</code>.</li>
+<li><strong>Words</strong> (<code>wc -w</code>), with the phase plans included in the node specs:
+root 439, backend 1,414, web 1,646, integration 841, the contract 960,
+the three ADRs 196, 194 and 218, conventions 1,455.</li>
+<li><strong>Authored process</strong> (planning artifacts without fixtures, plans,
+verification docs): 3,073 lines, about 2.7 times the source. With the
+generated phase contexts, 7,016.</li>
+<li><strong>Not counted:</strong> <code>hsdd/scripts/gen-registry.mjs</code> (107) and
+<code>hsdd/templates/verification.md</code> (52), both copied unchanged from the
+skills, and the inputs under <code>hsdd/context/</code>.</li>
+<li><strong>Wall-clock</strong>, from the launch times in the run&#39;s record and the commit
+times: from the first planning launch (12:14) to the commit of
+integration.1 (14:02), 1 hour 48 minutes. Planning, from 12:14 to the
+Step 7 commit (12:48): 34 minutes, of which PRD to stable contract
+(Step 5, 12:42) took 28; this includes Step 1&#39;s discarded first run and
+the skill fixes between steps. Execution, from the first builder launch
+(12:48) to the commit of integration.1: 1 hour 14 minutes, including the
+rewrites of Step 7a and 8a, the second switches, four reviews and their
+fixes. integration.1 alone took 37 minutes, 17 of them for its review
+fix. Other agents worked on the release in the same session during these
+hours, so the times are not the time of this run alone.</li>
+</ul>
 </article>
     <footer class="doc-foot"><span><a href="../">Back to the simple-login tutorial</a></span><a href="#main">Back to top ↑</a></footer></main>
   </div>
   <footer class="site-foot">
     <div class="foot-inner">
-      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/e842491da7789e8b24c586b0ff41982f01dabed9"><code>mpurbo/hsdd@e842491</code></a>, 2026-11-05.</p>
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/35df2049ac31cccf20a2e1dec0f44095d1f6a0e2"><code>mpurbo/hsdd@35df204</code></a>, 2026-12-08.</p>
       <p class="foot-links"><a href="../../../changelog/">Changelog</a><a href="../../../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../../../">Purbo Mohamad</a></p>
     </div>
   </footer>

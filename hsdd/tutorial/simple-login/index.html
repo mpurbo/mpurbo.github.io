@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="A one-page PRD to running, tested code through every HSDD step: a backend node and a web node joined by two contracts, an integration node, and superpowers as the coding method.">
+  <meta name="description" content="A one-page PRD to running, tested code through every HSDD step: a backend node and a web node joined by one contract with 20 fixtures, an integration node, and superpowers as the coding method.">
   <title>Tutorial: simple-login · HSDD</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 7L7 14M14 7L21 14M7 14L4 21M7 14L10 21M21 14L21 21' fill='none' stroke='%23475569' stroke-width='1.6'/%3E%3Crect x='10' y='3' width='8' height='6' rx='1.5' fill='%23e0e7ff' stroke='%234f46e5'/%3E%3Crect x='3' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='17' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='1' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='8' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='18' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3C/svg%3E">
   <meta property="og:title" content="Tutorial: simple-login · HSDD">
-  <meta property="og:description" content="A one-page PRD to running, tested code through every HSDD step: a backend node and a web node joined by two contracts, an integration node, and superpowers as the coding method.">
+  <meta property="og:description" content="A one-page PRD to running, tested code through every HSDD step: a backend node and a web node joined by one contract with 20 fixtures, an integration node, and superpowers as the coding method.">
   <meta property="og:type" content="website">
   <script>try{var t=JSON.parse(localStorage.getItem("hsdd-guide")||"{}").theme;if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="../../assets/docs.css">
@@ -55,8 +55,10 @@ backend HTTP service with two endpoints (sign in, get my profile) and a web
 app with two screens (Login, Home), all data in memory. It goes from a
 one-page PRD to running, tested code through every HSDD step, with the
 superpowers skills as the coding method.</p>
-<p>Recorded with the HSDD v0.10.0 skills. A run with a later release differs
-where the walkthrough&#39;s hints say so; <a href="../../changelog/"><code>CHANGELOG.md</code></a>
+<p>Recorded with the HSDD v0.14.0 skills. The first recording was made with
+v0.10.0; this one is a new run from the same two inputs, because v0.14.0
+changes how the skills write their documents. A run with a later release
+differs where the walkthrough&#39;s hints say so; <a href="../../changelog/"><code>CHANGELOG.md</code></a>
 lists each change.</p>
 <h2 id="the-three-folders"><a class="anchor" href="#the-three-folders" aria-hidden="true" tabindex="-1">#</a>The three folders</h2>
 <div class="tbl-wrap"><table class="tbl">
@@ -74,7 +76,7 @@ lists each change.</p>
 </tr>
 <tr>
 <td><a href="https://github.com/mpurbo/hsdd/tree/main/docs/tutorial/simple-login/execute" rel="noopener"><code>execute/</code></a></td>
-<td>The repository the recorded run produced: the HSDD tree under <code>hsdd/</code>, the per-phase contexts under <code>hsdd-context/</code>, one superpowers plan per phase under <code>docs/superpowers/plans/</code>, and the code in <code>backend/</code> and <code>web/</code>.</td>
+<td>The repository the recorded run produced, replayed one commit per commit: the HSDD tree under <code>hsdd/</code> (specs, ADRs, the contract, the verification docs), the phase contexts under <code>hsdd-context/</code>, one superpowers plan per phase under <code>docs/superpowers/plans/</code>, the code in <code>backend/</code> and <code>web/</code>, and the integration run in <code>e2e/</code>.</td>
 <td>Compare your run with ours, file by file, or run the finished app.</td>
 </tr>
 <tr>
@@ -86,34 +88,44 @@ lists each change.</p>
 <p>Open <code>walkthrough/index.html</code> in a browser. It works from disk, offline,
 with no build step. Keys: <code>←</code> <code>→</code> step, <code>M</code> switches mode, <code>T</code> the theme.</p>
 <h2 id="run-the-finished-app"><a class="anchor" href="#run-the-finished-app" aria-hidden="true" tabindex="-1">#</a>Run the finished app</h2>
-<p>From <code>execute/</code> (Node.js 24 or later):</p>
-<div class="code"><div class="code-tab"><span>bash</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-bash">npm run install:all
-npm run dev          # backend on 127.0.0.1:3000, web app on localhost:5173</code></pre></div>
+<p>From <code>execute/</code>, with Node.js 24 or later. No lockfile is committed, so
+install in three places:</p>
+<div class="code"><div class="code-tab"><span>bash</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-bash">npm install
+(cd backend &amp;&amp; npm install)
+(cd web &amp;&amp; npm install)
+npm run dev          # backend on localhost:3000, web app on localhost:5173</code></pre></div>
 <p>Open <a href="http://localhost:5173" rel="noopener">http://localhost:5173</a> and sign in as <code>ayu</code> / <code>sunrise-42</code> or <code>budi</code> /
-<code>harbor-17</code>. <code>npm test</code> runs every gate, the contract replay and the browser
-suite (it uses the Chrome installed on your machine).</p>
+<code>harbor-17</code>. Ctrl-C stops both servers. <code>npm run test:e2e</code> runs the
+integration run: its own unit tests, then the real backend, the contract
+replay and the web app&#39;s API client against it. It needs port 3000 free,
+so stop <code>npm run dev</code> first. The gates of the two packages are
+<code>cd backend &amp;&amp; npm run typecheck &amp;&amp; npm test</code> and <code>cd web &amp;&amp; npm run check</code>.</p>
 <h2 id="what-the-run-shows"><a class="anchor" href="#what-the-run-shows" aria-hidden="true" tabindex="-1">#</a>What the run shows</h2>
 <ul>
-<li>The PRD&#39;s &quot;one backend developer, one frontend developer&quot; decides the
-shape of the tree: a backend node and a web node joined by two contracts,
-plus an integration node.</li>
-<li>Two contracts with JSON Schemas and ten replayable fixtures. The backend&#39;s
-gate proves its real responses against them; the web app&#39;s tests use them
-as their only mocks.</li>
-<li>Three phase planners that could not see each other disagreed about where
-the backend listens. Reconcile surfaced it as one collision before any
-code existed.</li>
-<li>The web lane was built by a separate agent in its own git worktree, whose
-only input was its phase context files.</li>
+<li>The documents in the v0.14.0 shape: a root spec with a short Overview, a
+child-node table and a Dependencies section; node specs whose phases
+state their Scope as a list of deliverables; one contract,
+<code>login-api@v1</code>, with a Validation section, a JSON Schema and 20
+replayable fixtures that both sides test against.</li>
+<li>A sibling need handled before code: the integration planner could not
+read the web plan, so it emitted a <code>needs from</code> note, and reconcile
+matched it against the web plan. At integration, Node.js loaded the web
+app&#39;s API client exactly as the note asked.</li>
+<li>Two plan rewrites before code. The context switch found that web.3 tested
+a decision its Scope did not cite; the review of backend.2 found a test
+that backend.3 owed. Each went rewrite, second switch, build.</li>
+<li>What fresh reviewers catch: each review of a lane phase returned &quot;fix
+first&quot; on a claim in a verification doc or a gap in the tests, not on a
+bug in the code. One open amend request on <code>login-api@v1</code> waits for the
+owner, and the integration phase found what only a fresh clone shows.</li>
 </ul>
-<p>The <a href="walkthrough/process-log.html">process log</a> has every step, every
-decision taken on the owner&#39;s behalf (marked <strong>[owner proxy]</strong>), every
-failure and how it was caught, and the findings about HSDD itself.</p>
 <h2 id="next-a-change-to-the-finished-project"><a class="anchor" href="#next-a-change-to-the-finished-project" aria-hidden="true" tabindex="-1">#</a>Next: a change to the finished project</h2>
 <p><a href="../simple-login-update/"><code>../simple-login-update/</code></a> takes this project as
 its starting point and adds one field, the phone number on Home, through
 HSDD&#39;s change flow: intake, a contract version bump, appended phases,
-reconcile, and the checkpoint that closes the change.</p>
+reconcile, and the checkpoint that closes the change. It starts from the
+end state of the first recording, which it keeps in its own <code>template/</code>,
+so its tree differs from the <code>execute/</code> of this folder.</p>
 <h2 id="regenerating-the-walkthroughs-data"><a class="anchor" href="#regenerating-the-walkthroughs-data" aria-hidden="true" tabindex="-1">#</a>Regenerating the walkthrough&#39;s data</h2>
 <p><code>walkthrough/data.js</code> embeds the repository as each stage left it, read
 from git history. After changing the run, update <code>walkthrough/stages.json</code>
@@ -123,7 +135,7 @@ from git history. After changing the run, update <code>walkthrough/stages.json</
   </div>
   <footer class="site-foot">
     <div class="foot-inner">
-      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/e842491da7789e8b24c586b0ff41982f01dabed9"><code>mpurbo/hsdd@e842491</code></a>, 2026-11-05.</p>
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/35df2049ac31cccf20a2e1dec0f44095d1f6a0e2"><code>mpurbo/hsdd@35df204</code></a>, 2026-12-08.</p>
       <p class="foot-links"><a href="../../changelog/">Changelog</a><a href="../../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../../">Purbo Mohamad</a></p>
     </div>
   </footer>
