@@ -1,0 +1,1979 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="HSDD: Hierarchical Spec-Driven Development (v0.15 delta: the vanilla coding method). Version 0.15.2.">
+  <title>HSDD: Hierarchical Spec-Driven Development (v0.15 delta: the vanilla coding method) · HSDD</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 7L7 14M14 7L21 14M7 14L4 21M7 14L10 21M21 14L21 21' fill='none' stroke='%23475569' stroke-width='1.6'/%3E%3Crect x='10' y='3' width='8' height='6' rx='1.5' fill='%23e0e7ff' stroke='%234f46e5'/%3E%3Crect x='3' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='17' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='1' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='8' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='18' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3C/svg%3E">
+  <meta property="og:title" content="HSDD: Hierarchical Spec-Driven Development (v0.15 delta: the vanilla coding method) · HSDD">
+  <meta property="og:description" content="HSDD: Hierarchical Spec-Driven Development (v0.15 delta: the vanilla coding method). Version 0.15.2.">
+  <meta property="og:type" content="website">
+  <script>try{var t=JSON.parse(localStorage.getItem("hsdd-guide")||"{}").theme;if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="../../assets/docs.css">
+  <script src="../../assets/vendor/mermaid.min.js" defer></script>
+  <script src="../../assets/docs.js" defer></script>
+</head>
+<body class="kind-doc">
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="topbar">
+    <button class="tool contents-toggle" id="contents-toggle" aria-expanded="false" aria-controls="toc">Contents</button>
+    <a class="brand" href="../../" aria-label="HSDD documentation home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M14 7 L7 14 M14 7 L21 14 M7 14 L4 21 M7 14 L10 21 M21 14 L21 21" />
+        <rect x="10" y="3" width="8" height="6" rx="1.5" class="m-root" />
+        <rect x="3" y="11" width="8" height="6" rx="1.5" class="m-node" />
+        <rect x="17" y="11" width="8" height="6" rx="1.5" class="m-node" />
+        <rect x="1" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+        <rect x="8" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+        <rect x="18" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+      </svg>
+      <span class="brand-text"><strong>HSDD</strong><span>Hierarchical Spec-Driven Development</span></span>
+    </a>
+    <nav class="sitenav" id="sitenav" aria-label="HSDD documentation"><a href="../../guide/">Interactive guide</a><a href="../../users-guide/">User's guide</a><a href="../../tutorial/">Tutorials</a><a href="../../reference/" aria-current="page">Reference</a></nav>
+    <div class="tools">
+      <button class="tool menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="sitenav">Menu</button>
+      <a class="tool icon" href="https://github.com/mpurbo/hsdd" aria-label="HSDD on GitHub" title="HSDD on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="tool icon" id="theme-toggle" title="Theme (T)" aria-label="Theme: follow system">◐</button>
+    </div>
+  </header>
+  <div class="shell has-toc">
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#1-what-015-changes-and-why" data-id="1-what-015-changes-and-why">1. What 0.15 Changes and Why</a></li><li><a href="#2-vocabulary" data-id="2-vocabulary">2. Vocabulary</a></li><li><a href="#3-the-vanilla-method" data-id="3-the-vanilla-method">3. The Vanilla Method</a></li><li><a href="#4-the-vanilla-derivative" data-id="4-the-vanilla-derivative">4. The Vanilla Derivative</a></li><li><a href="#5-the-switch-and-the-session" data-id="5-the-switch-and-the-session">5. The Switch and the Session</a></li><li><a href="#6-edits-to-existing-skills-and-texts" data-id="6-edits-to-existing-skills-and-texts">6. Edits to Existing Skills and Texts</a></li><li><a href="#7-compatibility" data-id="7-compatibility">7. Compatibility</a></li><li><a href="#8-evidence-informative" data-id="8-evidence-informative">8. Evidence (informative)</a></li><li><a href="#9-decisions" data-id="9-decisions">9. Decisions</a></li><li><a href="#10-acceptance" data-id="10-acceptance">10. Acceptance</a></li><li><a href="#11-v0151-kind-colors-and-waves-in-a-parent-spec" data-id="11-v0151-kind-colors-and-waves-in-a-parent-spec">11. v0.15.1: Kind, Colors and Waves in a Parent Spec</a></li></ol></nav>
+    <main id="main" tabindex="-1"><header class="doc-head">
+      <p class="eyebrow">Specification · v0.15 delta</p>
+      <h1>HSDD: Hierarchical Spec-Driven Development (v0.15 delta: the vanilla coding method)</h1>
+      
+      <ul class="chips"><li class="chip flow">Version 0.15.2</li><li class="chip">For review (fourth draft: the owner&#39;s answers and the findings</li><li class="chip">2026-12-10</li></ul>
+      <p class="source">Source: <a href="https://github.com/mpurbo/hsdd/blob/main/spec/hsdd-spec-v0_15.md"><code>spec/hsdd-spec-v0_15.md</code></a> on GitHub</p>
+    </header>
+    <article class="prose"><blockquote>
+<p>Delta specification. It adds a third coding method, <code>vanilla</code>, beside
+<code>openspec</code> and <code>superpowers</code>, and makes it the method that a new project
+is seeded with. A phase under the vanilla method is built by any coding
+agent from one file, with what the harness itself provides: its planning,
+its tools, its skills when it has some. The session is started with a
+prompt as short as &quot;Implement {file}&quot;. The file is a new derivative of
+the generic phase context. It states the order of work and the rules in
+its own text, so that a session with no skill installed still plans
+first, saves its plan, works test-first, follows the project&#39;s own
+documents, runs the gate and writes the verification doc. Read it against
+v0.10.2, v0.11.0, v0.12.0, v0.13.1 and v0.14.0; only the changes are
+stated here. Everything in those documents not touched below still
+stands.</p>
+</blockquote>
+<p><strong>Version:</strong> 0.15.2<br><strong>Status:</strong> For review (fourth draft: the owner&#39;s answers and the findings
+of an independent check are applied)<br><strong>Date:</strong> 2026-12-10<br><strong>Owner:</strong> Purbo Mohamad<br><strong>Drafted from:</strong> the owner&#39;s request of 2026-12-10 (a method usable with
+any AI-assisted coding, started by a bare prompt; built-in planning when
+the harness has it; test-driven development; a verification doc in the
+same pattern as the other methods; further rules for quality at the
+drafter&#39;s judgement); the owner&#39;s answers of the same day to the first
+two drafts (the name <code>vanilla</code>; a plan file; the project&#39;s own documents
+are followed; the new method is what a new project is seeded with; one
+agent review per phase, not one per task; trials on Claude Code); a check
+of the third draft by a fresh agent, which read it against the files it
+edits (21 findings, all applied); <code>hsdd-config</code> as v0.14.0 leaves it; and
+the superpowers derivative (v0.10.0 §9.8), which is the model for carrying
+rules in a derivative. The trials of §10.2 ran on 2026-12-10, after the
+draft; chapter 8 says what they showed and which texts they changed. §9.1
+marks which decisions are the owner&#39;s and which are the draft&#39;s. This
+document, v0.10.2, v0.11.0, v0.12.0, v0.13.1 and v0.14.0 are the whole
+input for implementing the release.<br><strong>Supersedes (in part):</strong> v0.10.0 §1.2 (the number of coding methods), §1.3
+(what one coding cycle is), §1.5 and §1.6 (the <code>hsdd-config</code> row and the
+cycle engine row), §5.3 (one trigger row added), §9.1 (the artifacts of a
+coding method), §9.2 (when the switch is required; where the three
+obligations travel), §9.6 (companion skills under a method that names
+none), §9.9 (the values of the method; what a new project is seeded with),
+§10.1 (how the artifact profile travels), §14.1 (one directory added to
+the layout), §14.2 (the values of the <code>**Coding method:**</code> line; one
+optional line added), §14.3 (the values of <code>--method</code>), §15.1 (rows
+added), §15.3 (two artifacts added to the frozen set), §16.3 (the row on
+re-implementing discipline), chapter 18 (rows added) and chapter 19 (terms
+added; three terms reworded); v0.14.0 §6.5 (what a task is) and chapter 13
+(lines of the conventions template). All other provisions are unchanged.</p>
+<p>v0.15.1 adds chapter 11. It corrects the shape of a parent spec (v0.14.0
+§4.5) at the owner&#39;s request of 2026-12-10: the root&#39;s Kind, the Kind
+column of the child-node table, the colors of the diagram and the order of
+work as waves. Chapters 1 to 10 are as v0.15.0 left them, except for this
+paragraph, the version line, §1.4 and §1.5.</p>
+<p>v0.15.2 corrects chapter 11 in place, at the owner&#39;s request of the same
+day: the frame that stands for the parent has a dashed line and no fill
+(§11.4). §11.6, §11.7 and §11.8 say what that changes for a diagram
+written under v0.15.1.</p>
+<hr>
+<h2 id="1-what-015-changes-and-why"><a class="anchor" href="#1-what-015-changes-and-why" aria-hidden="true" tabindex="-1">#</a>1. What 0.15 Changes and Why</h2>
+<h3 id="11-the-problem"><a class="anchor" href="#11-the-problem" aria-hidden="true" tabindex="-1">#</a>1.1 The problem</h3>
+<p>A project can run its phases with OpenSpec or with superpowers, and with
+nothing else. Each method needs its own tooling: the OpenSpec CLI and its
+<code>opsx</code> commands, or the superpowers plugin on a harness that supports it.
+A team whose harness has neither cannot run a phase by the method at all.
+A team that has one of them still pays the method&#39;s full cycle for a phase
+that needs little of it.</p>
+<p>The generic phase context already holds everything a coding session needs
+about a phase, and it is method-neutral (v0.10.0 §9.7). What it does not
+hold is the order of work. Each derivative adds that order by pointing at
+its tool: OpenSpec&#39;s <code>rules:</code> shape the tasks, and the superpowers
+derivative&#39;s Global Constraints travel into a plan that names skills. A
+session that is handed the generic phase context alone has the rules of
+its Discipline section and no procedure: nothing says plan first, nothing
+says when the gate runs, and nothing checks the result before the session
+reports that it is done.</p>
+<h3 id="12-what-this-release-adds"><a class="anchor" href="#12-what-this-release-adds" aria-hidden="true" tabindex="-1">#</a>1.2 What this release adds</h3>
+<ul>
+<li><strong>The vanilla method</strong> (chapter 3): a third value, <code>vanilla</code>, of the
+<code>**Coding method:**</code> line and of <code>--method</code>. It requires only what every
+coding agent has: it reads and edits files, runs commands and uses git.
+It uses built-in planning, subagents and skills when the harness has
+them and does not depend on any of them.</li>
+<li><strong>The vanilla derivative</strong> (chapter 4): one file per phase,
+<code>hsdd-context/vanilla/{phase-id}.md</code>. It holds a Procedure of nine
+steps, a Plan check, the form of the plan file, the Rules that the
+Discipline section does not already state, a Completion check, and the
+generic phase context&#39;s body word for word.</li>
+<li><strong>The plan file</strong> (§3.4): <code>hsdd-context/vanilla/{phase-id}.plan.md</code>,
+written by the session before the first change and kept up to date task
+by task. It is for the developer who wants to read the plan and for a
+session that resumes the phase.</li>
+<li><strong>The project&#39;s own documents</strong> (§4.5): the session follows the
+repository&#39;s instruction and architecture documents, such as <code>AGENTS.md</code>
+and <code>ARCHITECTURE.md</code>. The switch finds them and names them in the
+derivative.</li>
+<li><strong>The entry prompt</strong> (§3.2):
+<code>Implement hsdd-context/vanilla/{phase-id}.md</code>. The file carries
+everything else, so a longer prompt adds nothing.</li>
+<li><strong>The seeded method</strong> (§3.5): a new project&#39;s conventions file is
+seeded with <code>vanilla</code>.</li>
+<li><strong>The switch</strong> (chapter 5) writes the vanilla derivative under the
+method, runs the same equality check as for the other two derivatives,
+and prints the entry prompt.</li>
+<li><strong>Edits to texts</strong> (chapter 6): <code>hsdd-config</code>, the conventions template,
+one sentence each of <code>hsdd-spec</code> and <code>hsdd-phase-plan</code>, the optional
+<code>/hsdd-phase</code> command, two model schemas of <code>hsdd-summary</code>, the README,
+the user&#39;s guide and the interactive guide.</li>
+</ul>
+<h3 id="13-what-it-does-not-change"><a class="anchor" href="#13-what-it-does-not-change" aria-hidden="true" tabindex="-1">#</a>1.3 What it does not change</h3>
+<ul>
+<li><strong>The skill count.</strong> Thirteen skills. <code>hsdd-config</code> gains a derivative.</li>
+<li><strong>The generic phase context (v0.10.0 §9.7, v0.14.0 chapter 9).</strong> Not one
+line of it changes. A new method is a new derivative (v0.10.0 §9.9).</li>
+<li><strong>The verification document.</strong> The same template, the same path, the
+same depth per review tier, the same Sign-off. A phase built under the
+vanilla method is done by the same definition as any other (v0.10.0
+§12.3).</li>
+<li><strong>The OpenSpec derivative and the superpowers derivative.</strong> Unchanged,
+word for word. The section &quot;The Superpowers Derivative&quot; of <code>hsdd-config</code>
+is not edited at all.</li>
+<li><strong>An existing project&#39;s method.</strong> A conventions file keeps its line, and
+a file with no line is <code>openspec</code>, as before (§3.5).</li>
+<li><strong>Human review.</strong> The review tier, the gate and the Sign-off are the
+reviewer&#39;s, under every method.</li>
+<li><strong>Script behaviour.</strong> No script reads or writes differently. Two schema
+files of <code>hsdd-summary</code> admit one more value (§6.5).</li>
+<li><strong><code>hsdd-auto</code>.</strong> An unattended run never implements a phase (v0.11.0
+§1.3), so no step text changes.</li>
+</ul>
+<h3 id="14-versions"><a class="anchor" href="#14-versions" aria-hidden="true" tabindex="-1">#</a>1.4 Versions</h3>
+<p>v0.15.0 follows v0.14.0 as a minor release. The v1.0 release criterion
+(v0.10.0 chapter 17, the published case study) is unchanged. v0.15.1
+follows as a patch release and is stated in chapter 11. v0.15.2 follows
+it and corrects that chapter in place.</p>
+<h3 id="15-how-to-read-this-document"><a class="anchor" href="#15-how-to-read-this-document" aria-hidden="true" tabindex="-1">#</a>1.5 How to read this document</h3>
+<p>Chapters 2 to 7 are normative. Chapter 8 is informative. Chapter 9 states
+the decisions, chapter 10 the acceptance criteria. Chapter 11 is the whole
+of v0.15.1 and v0.15.2: §11.2 to §11.6 are normative, and it has its own decisions and
+acceptance criteria. <strong>Must</strong> and <strong>never</strong>
+are requirements; <strong>should</strong> is a default. A section number without a
+version prefix refers to this document; &quot;v0.10.0 §n&quot; reads that section&#39;s
+0.10.2 text, and &quot;v0.14.0 §n&quot; reads v0.14.0.</p>
+<hr>
+<h2 id="2-vocabulary"><a class="anchor" href="#2-vocabulary" aria-hidden="true" tabindex="-1">#</a>2. Vocabulary</h2>
+<ul>
+<li><strong>Vanilla method.</strong> The coding method whose value is <code>vanilla</code>: a phase
+is built by one coding session from the vanilla derivative, with the
+harness&#39;s own means.</li>
+<li><strong>Vanilla derivative.</strong> The file <code>hsdd-context/vanilla/{phase-id}.md</code>:
+the generic phase context wrapped for the vanilla method (chapter 4).</li>
+<li><strong>Plan file.</strong> The file <code>hsdd-context/vanilla/{phase-id}.plan.md</code>: the
+plan of a session under the vanilla method, saved in a fixed form
+(§3.4).</li>
+<li><strong>Harness.</strong> The program that runs the coding agent: Claude Code,
+Cursor, Codex, or any other.</li>
+<li><strong>Built-in planning.</strong> A harness&#39;s own way to write a plan before code: a
+plan mode, a plan tool or a task list.</li>
+<li><strong>Instruction file.</strong> A file that a harness loads into a session by
+itself, from the repository or from the user&#39;s own settings:
+<code>CLAUDE.md</code>, <code>AGENTS.md</code>, a rules file.</li>
+<li><strong>Project document.</strong> A document of the implementation repo that says
+how its code is written or structured, for people or for agents:
+<code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>ARCHITECTURE.md</code>, a harness&#39;s rules files, and
+others the project names (§4.5). Some are also instruction files. None
+is governance: nothing under <code>hsdd/</code> is a project document.</li>
+<li><strong>Bare harness.</strong> A harness whose session has no skill, no instruction
+file and no project document. It may or may not have built-in planning
+and subagents. The vanilla method must work on it.</li>
+<li><strong>Entry prompt.</strong> The prompt that starts the session of a phase under
+the vanilla method (§3.2).</li>
+<li><strong>Agent review.</strong> A review of a phase&#39;s whole diff by an agent that did
+not write the code, before the human review (§4.4). Step 6 asks for it
+at full-review. On a harness that can start no second agent, none runs,
+and the report says so.</li>
+<li><strong>Stop.</strong> What a session does when it must not go on: it writes what
+blocks the work under the verification doc&#39;s Outstanding, commits,
+reports and does nothing more (§4.1, Rule 5).</li>
+</ul>
+<hr>
+<h2 id="3-the-vanilla-method"><a class="anchor" href="#3-the-vanilla-method" aria-hidden="true" tabindex="-1">#</a>3. The Vanilla Method</h2>
+<h3 id="31-what-it-is"><a class="anchor" href="#31-what-it-is" aria-hidden="true" tabindex="-1">#</a>3.1 What it is</h3>
+<p>Under the vanilla method one coding session builds one phase from one
+file. The method adds no tool of its own. It has four parts:</p>
+<ul>
+<li>the vanilla derivative, which the switch writes (chapter 4);</li>
+<li>a session that follows the derivative&#39;s Procedure, started by the entry
+prompt;</li>
+<li>the plan file, which the session writes before the first change;</li>
+<li>the verification doc, which the session writes last, as under the other
+two methods.</li>
+</ul>
+<p>The core invariant stands (v0.10.0 §1.3): one phase, one coding cycle, one
+review gate. Wherever an earlier document says &quot;OpenSpec cycle&quot; or
+&quot;OpenSpec change&quot;, a project on the vanilla method reads &quot;one session that
+follows the vanilla derivative to its verification doc&quot;.</p>
+<h3 id="32-the-entry-prompt"><a class="anchor" href="#32-the-entry-prompt" aria-hidden="true" tabindex="-1">#</a>3.2 The entry prompt</h3>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">Implement hsdd-context/vanilla/{phase-id}.md</code></pre></div>
+<p>Any wording that names the file and asks for the work is an entry prompt.
+The derivative&#39;s header tells the session how to proceed, so the prompt
+needs no instruction. The derivative also says that the person who started
+the session asks for every step of the Procedure, its commits included: a
+harness that commits only when a person asks has been asked. It says too
+that the person chose the branch: the session commits on the branch it
+starts on and makes no branch of its own (§5.3). A person may
+add an instruction of their own; §4.6 says which text holds when two
+differ.</p>
+<p>The file to name is the vanilla derivative, not the generic phase context.
+§5.4 says what a session has when it is given the generic phase context by
+mistake.</p>
+<h3 id="33-what-the-method-needs-and-what-it-uses-when-present"><a class="anchor" href="#33-what-the-method-needs-and-what-it-uses-when-present" aria-hidden="true" tabindex="-1">#</a>3.3 What the method needs, and what it uses when present</h3>
+<p>It needs a harness whose agent reads and edits files, runs shell commands
+and uses git. Nothing else.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>The harness has</th>
+<th>The session</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>built-in planning</td>
+<td>writes the plan with it, then saves it as the plan file (step 3)</td>
+</tr>
+<tr>
+<td>no built-in planning</td>
+<td>writes the plan as a numbered list in the session, then saves it</td>
+</tr>
+<tr>
+<td>a step that asks a person to approve a plan</td>
+<td>waits for the answer (step 3)</td>
+</tr>
+<tr>
+<td>subagents or fresh sessions</td>
+<td>starts one for the agent review at full-review (step 6)</td>
+</tr>
+<tr>
+<td>neither</td>
+<td>reads the diff a second time itself and reports that no agent review ran</td>
+</tr>
+<tr>
+<td>a skill or a tool for planning, test-first work, debugging or review</td>
+<td>uses it; the derivative holds where the two differ (Rule 7)</td>
+</tr>
+<tr>
+<td>instruction files</td>
+<td>follows them, with the project documents that the derivative names (Rule 8)</td>
+</tr>
+</tbody></table></div>
+<h3 id="34-the-plan-file-and-what-the-method-records"><a class="anchor" href="#34-the-plan-file-and-what-the-method-records" aria-hidden="true" tabindex="-1">#</a>3.4 The plan file, and what the method records</h3>
+<p>The session saves its plan as <code>hsdd-context/vanilla/{phase-id}.plan.md</code>
+after the Plan check and before the first change. The form is fixed and
+short: the commit the phase starts from, one item per task with the Goal
+items it delivers and the test it starts with, and design notes when the
+review tier asks for them (§4.1). The session ticks a task in the commit
+that completes it, and changes the file in the same way when the plan
+changes during the work.</p>
+<p>The plan file is a record and an aid, not a gate. No person must read it
+before the session continues, and no skill or script reads it. It serves
+two readers:</p>
+<ul>
+<li>a developer who wants to see how the phase was cut into tasks, before or
+after the code;</li>
+<li>a session that resumes the phase. Step 2 of the Procedure is the rule:
+when the plan file exists, the session does not plan again and does not
+run the baseline again. It checks the file against the Plan check and
+continues at the first task that is not ticked.</li>
+</ul>
+<p>What lasts after a phase under the vanilla method:</p>
+<ul>
+<li>the generic phase context, the vanilla derivative and the plan file,
+committed on the phase&#39;s branch like the superpowers derivative;</li>
+<li>the phase&#39;s commits: one per task with the tests and the code of that
+task, at most one with the fixes of step 6, and a last one with the
+verification doc. Each names the phase id;</li>
+<li>the verification doc.</li>
+</ul>
+<h3 id="35-choosing-it-and-the-seeded-method"><a class="anchor" href="#35-choosing-it-and-the-seeded-method" aria-hidden="true" tabindex="-1">#</a>3.5 Choosing it, and the seeded method</h3>
+<p><code>hsdd/conventions.md</code> declares the project&#39;s method in its
+<code>**Coding method:**</code> line: <code>vanilla</code>, <code>openspec</code> or <code>superpowers</code>.
+<code>/hsdd-config {phase-id} --method {method}</code>, or the optional <code>/hsdd-phase</code>
+command with the same flag, selects a method for one phase. A project on
+OpenSpec or superpowers can therefore run a single phase under the vanilla
+method, and the reverse.</p>
+<p><strong>A new project is seeded with <code>vanilla</code>.</strong> The conventions template
+carries <code>**Coding method:** vanilla</code>, so a tree that <code>hsdd-spec</code> or
+<code>hsdd-adopt</code> starts runs its phases under the vanilla method unless the
+person names another. Where a skill decides the method by itself, in an
+unattended run (v0.11.0 §12.1), it decides <code>vanilla</code> unless a source or
+an owner fact names another.</p>
+<p><strong>A conventions file with no line is still <code>openspec</code>.</strong> That is the
+reading every release since v0.10.0 has given, and a project that relies
+on it has an OpenSpec project in its repository. Changing the reading
+would move that project to another method without anyone deciding it.</p>
+<p>The three methods differ in what they cost and what they add:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th></th>
+<th><code>vanilla</code></th>
+<th><code>openspec</code></th>
+<th><code>superpowers</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Needs</td>
+<td>a coding agent</td>
+<td>the OpenSpec CLI</td>
+<td>the superpowers plugin and a harness that loads it</td>
+</tr>
+<tr>
+<td>The method&#39;s own artifacts</td>
+<td>a plan file</td>
+<td>proposal, design, tasks, spec deltas</td>
+<td>a plan file</td>
+</tr>
+<tr>
+<td>Review inside the cycle</td>
+<td>one agent review of the whole diff at full-review</td>
+<td>OpenSpec&#39;s artifacts are reviewable before apply</td>
+<td>a task reviewer per task at full-review</td>
+</tr>
+<tr>
+<td>Where the rules travel</td>
+<td>the derivative&#39;s own text</td>
+<td><code>config.yaml</code> rules</td>
+<td>Global Constraints, copied into the plan</td>
+</tr>
+<tr>
+<td>Evidence that lasts</td>
+<td>the plan file, the commits, the verification doc</td>
+<td>the archived change, the verification doc</td>
+<td>the plan, the verification doc</td>
+</tr>
+</tbody></table></div>
+<p>The vanilla method gives the least review inside the cycle and costs the
+fewest agent runs. The human gate is the same under all three.</p>
+<hr>
+<h2 id="4-the-vanilla-derivative"><a class="anchor" href="#4-the-vanilla-derivative" aria-hidden="true" tabindex="-1">#</a>4. The Vanilla Derivative</h2>
+<h3 id="41-the-file"><a class="anchor" href="#41-the-file" aria-hidden="true" tabindex="-1">#</a>4.1 The file</h3>
+<p><code>hsdd-context/vanilla/{phase-id}.md</code>. Text in braces is filled by the
+switch (§4.2). Text in angle brackets, inside the form of the plan file,
+is filled by the session. A whole line in braces is written once for each
+thing it names, or not at all. Everything else is literal. The block is
+fenced with four backticks, here and in <code>hsdd-config</code>, because the form of
+the plan file is a fenced block inside it.</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">&lt;!-- hsdd-derivative {&quot;method&quot;:&quot;vanilla&quot;,&quot;phase&quot;:&quot;{phase-id}&quot;,&quot;spec&quot;:&quot;{spec-sha}&quot;,&quot;date&quot;:&quot;{YYYY-MM-DD}&quot;} --&gt;
+# Current Phase: {phase-id} - {Phase Name}
+
+&gt; Implement this phase by the Procedure below, under the Rules. The phase
+&gt; was designed and reviewed in HSDD: do not reopen its design, and write no
+&gt; new specification for it. The person who started this session asks for
+&gt; every step of the Procedure, its commits included, and chose the branch:
+&gt; commit on the branch the session starts on, and create or switch to no
+&gt; other. The Procedure and the Rules hold whatever tools and skills the
+&gt; session has. Never edit this file.
+
+## Procedure
+
+1. Read this whole file. Then read the project documents that Rule 8
+   names, and the code and the tests that the phase will change.
+2. If hsdd-context/vanilla/{phase-id}.plan.md exists, a session started
+   this phase before. Do not plan again, and skip steps 3 and 4. Check
+   that file against the Plan check below, change it only where an item
+   fails, and continue at step 5 with its first task that is not ticked.
+   Changes in the tree that no commit holds belong to that task.
+3. Write the plan before any code. Use the harness&#39;s built-in planning (a
+   plan mode, a plan tool, a task list) when it has one. When it has none,
+   write the plan as a numbered list in the session. Every task except the
+   last names the Goal items it delivers and the failing test it starts
+   with. When the Goal is one block of text, each deliverable it names is
+   an item. The last task writes the verification doc. Change the plan
+   until every item of the Plan check holds. If the harness asks a person
+   to approve the plan, wait for the answer. Then save the plan as
+   hsdd-context/vanilla/{phase-id}.plan.md, in the form the Plan file
+   section below gives.
+4. Before the first change to the code, write the commit the phase starts
+   from into the plan file. Then run the tests that the node&#39;s code
+   already has{baseline clause}. A node with no code yet has none, and
+   this phase&#39;s gate is not run here. If a test fails, stop (Rule 5): a
+   phase starts from a passing tree.
+5. Build one task at a time. Write the task&#39;s test and run it. See it
+   fail, as the Test-first line of the Discipline section says, for the
+   reason the task expects. Write the least code that makes it pass. Clean
+   up while the tests pass. Run the tests of the code the task touched.
+   Tick the task in the plan file, and change the file if the plan
+   changed. Commit: one commit per task, with its tests, its code and the
+   plan file.
+6. Read the diff of the whole phase, from the commit of step 4, against
+   the Goal and the Rules. {agent review line}Fix each finding test-first,
+   or keep it for the verification doc&#39;s Outstanding. Commit the fixes in
+   one commit.
+7. Run the gate {gate command} and keep its output. A change to the code
+   or to a test after that run means the gate runs again.
+8. Do the last task. Write the verification doc that the Discipline
+   section names: fill every section its template asks for at that depth,
+   put the gate&#39;s output under Observed, and leave Sign-off for a human
+   reviewer. If the file exists from an earlier stop, complete it and keep
+   each Outstanding entry that still holds. Tick the last task in the plan
+   file. Commit the verification doc and the plan file.{submodule line}
+9. Copy the Completion check below into the report and tick each item
+   that holds. An item that does not hold sends the work back to its step.
+   Report with it the commits, the gate&#39;s output, the paths of the plan
+   file and the verification doc, and every Outstanding item and Learning.
+
+## Plan check
+
+- Every item of the Goal has a task, and every task except the last names
+  the Goal items it delivers.
+- Every task except the last starts with a failing test.
+- A task replays the fixtures of {each produced contract-id@version}.
+- The plan has at most {N} tasks, and the last one writes the verification
+  doc.
+
+## Plan file
+
+```markdown
+&lt;!-- hsdd-plan {&quot;method&quot;:&quot;vanilla&quot;,&quot;phase&quot;:&quot;{phase-id}&quot;} --&gt;
+# Plan: {phase-id} - {Phase Name}
+
+Starts from: &lt;commit&gt;
+
+## Tasks
+
+- [ ] 1. &lt;what the task builds&gt;
+  - Delivers: &lt;the Goal items&gt;
+  - Test first: &lt;the failing test the task starts with&gt;
+- [ ] &lt;n&gt;. Write the verification doc
+
+## Design notes
+
+&lt;what Rule 1 asks for; leave the section out when it asks for none&gt;
+```
+
+## Rules
+
+The Discipline section below holds together with these.
+
+1. Review tier {review tier}: {tier line}.
+2. Every claim that a task is done, a test passes or a defect is fixed
+   cites the command that was run and the output it printed, never an
+   inference from the diff.
+3. A test that fails when it should pass, or behavior the plan did not
+   expect, has its root cause found before any fix. Never weaken, skip or
+   delete a test, edit a fixture or a schema, or change the gate to get a
+   pass. After three failed fixes of one failure, stop (Rule 5).
+4. Build only what the Goal lists. Change no code that the Node section
+   says this node does not own. What the work shows outside the Goal goes
+   under the verification doc&#39;s Learnings or Outstanding, never into the
+   code.
+5. To stop means: write what blocks the work under Outstanding of the
+   verification doc, starting the doc from its template if it does not
+   exist; commit it as step 8 says; report; and do nothing more. Stop when
+   this file contradicts itself or the code, when a project document
+   contradicts a Rule or any section below the Completion check, or when a
+   Goal item cannot be built inside these Rules and the Discipline
+   section. Never guess.
+6. Add a dependency that this file does not name only when a Goal item
+   cannot be built without it, and name it with the reason under the
+   verification doc&#39;s Observed.
+7. When the harness has a skill or a tool for a step or a Rule here
+   (planning, test-first work, debugging, review), use it. Where it differs
+   from this file, this file holds. Give this file to every subagent that
+   does part of the work.
+8. Follow the project&#39;s own documents: every instruction file the harness
+   loads, and {each project document path}. They decide how the code is
+   written and structured: write nothing that contradicts them, and where
+   they give a pattern, a structure or a name, use it and invent no other.
+   Where one of them forbids a commit or a command that a step asks for,
+   do not do it, and name the step and the document in the report.
+{9. When writing {language}, use the skill {skill} if the harness has it. One numbered line per tech skill.}
+
+## Completion check
+
+- [ ] Every Goal item is delivered and has a test that was seen failing
+      first, as the Test-first line says.
+- [ ] Every task in the plan file is ticked.
+- [ ] The gate ran after the last change to the code or to a test, and its
+      output is under Observed.
+- [ ] Every commit of the phase names {phase-id}.
+- [ ] Nothing under hsdd/ changed except the verification doc.
+- [ ] The verification doc has every section its depth asks for and a
+      disposition or &quot;- none&quot; under Learnings, and its Sign-off is left
+      for the reviewer.
+
+&lt;!-- hsdd-phase-context:begin --&gt;
+{the generic file&#39;s body, verbatim}
+&lt;!-- hsdd-phase-context:end --&gt;</code></pre></div>
+<h3 id="42-filling-it"><a class="anchor" href="#42-filling-it" aria-hidden="true" tabindex="-1">#</a>4.2 Filling it</h3>
+<ul>
+<li><p><strong>{N}</strong>, <strong>{gate command}</strong> and <strong>{tier line}</strong> are filled as in the
+superpowers derivative (v0.10.0 §9.8, v0.14.0 §9.6): the number of tasks
+in the phase&#39;s Size estimate, or 8 with no number there; the phase&#39;s Gate
+with <code>node default</code> resolved, in backticks only when it is one bare
+command; and the tier&#39;s line of the three that the filling rules of the
+superpowers derivative give. Those rules are the one place where the
+three lines are stated; the filling rule of the vanilla derivative names
+that place and repeats no line. Rule 1 has the form of the superpowers
+derivative&#39;s constraint 8, so a tier line carries no period here either.
+Under the vanilla method &quot;the plan&quot; in a tier line is the plan file, and
+its design notes go under <code>## Design notes</code>. A command line with no words
+around it is one bare command, also when it joins several commands with
+<code>&amp;&amp;</code>, and a value that already carries backticks gets no second pair. The
+tier line is copied as it stands, with no word replaced.</p>
+</li>
+<li><p><strong>{review tier}</strong> is the phase&#39;s Review tier, as written.</p>
+</li>
+<li><p><strong>{baseline clause}</strong> in step 4 is <code>, with </code> and the plan&#39;s default gate
+command in backticks, when the node&#39;s plan has a <code>**Default gate:**</code>
+line. Without that line it is empty.</p>
+</li>
+<li><p><strong>{agent review line}</strong> in step 6 follows the phase&#39;s Review tier. At
+gate-only and spot-check it is empty. At full-review it is this
+sentence, followed by one space:</p>
+<p><code>Then have an agent that did not write the code review the same diff against this file: a subagent, or a fresh session, given this file and the diff and nothing else. When the harness can start neither, read the diff again yourself from its first line, and say in the report that no agent review ran.</code></p>
+</li>
+<li><p><strong>{submodule line}</strong> in step 8 is empty, except under the
+standalone-spec-repo profile, where it is one space and this sentence:</p>
+<p><code>Here hsdd/ is a git submodule: commit the verification doc inside it, and the plan file in this repository.</code></p>
+<p>Pushing the submodule and moving the pointer stay with the person, as
+the conventions&#39; profile says.</p>
+</li>
+<li><p><strong>The third item of the Plan check</strong>, the item on the replay of fixtures,
+names every contract that the phase
+produces, in the order of the Contract replay line of the Discipline
+section. A phase that produces no contract has no such item.</p>
+</li>
+<li><p><strong>{each project document path}</strong> in Rule 8 is the list that §4.5
+defines, comma separated. Each path is written as it stands from the
+root of the repository, without backticks, and a comma and a space
+separate two paths. With an empty list the words &quot;, and
+{each project document path}&quot; are left out, and the sentence ends after
+&quot;loads&quot;.</p>
+</li>
+<li><p><strong>Rule 9</strong> is a line that is written zero or more times: one line per
+tech skill that <code>conventions.md</code> or <code>CLAUDE.md</code> names for a language of
+the node&#39;s code
+(<code>When writing Rust, use the skill fp-rust if the harness has it.</code>),
+numbered 9, 10 and so on. A skill that they name for another language, or
+in a list of examples with no language of the node, gives no line. The
+switch does not check whether the skill is
+installed: the coding session may run on another harness. With no such
+skill there is no Rule 9. The braces around the template line mark it as
+such a line, and they are never copied.</p>
+</li>
+<li><p><strong><code>hsdd-context/</code></strong> in steps 2 and 3 is the default. Where the
+conventions override it (v0.10.0 §14.1), the switch writes the
+overriding directory there and in the entry prompt it reports.</p>
+</li>
+<li><p><strong>Line breaks.</strong> The switch fills each slot where it stands and keeps the
+template&#39;s line breaks. It does not wrap the text again, so a filled line
+may be longer or shorter than the lines around it. An empty slot leaves
+nothing behind: the text before it and the text after it join as the
+template has them.</p>
+</li>
+<li><p><strong>The form of the plan file</strong> is copied as it stands, with the phase id
+and the phase name filled. Its angle brackets stay: the session fills
+them.</p>
+</li>
+<li><p><strong>The body</strong> between the markers is the generic phase context without
+its first line, the stamp. It is copied, never retyped, and the equality
+check of the switch holds it equal (§5.1).</p>
+</li>
+</ul>
+<p>A filled derivative has no template brace left. The braces that remain
+above the begin marker are the JSON of its two stamp lines: its own first
+line, and the first line of the form of the plan file.</p>
+<h3 id="43-what-each-part-is-for"><a class="anchor" href="#43-what-each-part-is-for" aria-hidden="true" tabindex="-1">#</a>4.3 What each part is for</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Part</th>
+<th>The failure it prevents</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The header</td>
+<td>A session that reopens the design: a harness with a brainstorming skill sends a bare build request there (v0.10.0 §9.8). A harness that will not commit because no person asked. A session that reads the conventions&#39; branch discipline and makes a branch of its own, so that the phase&#39;s commits are not where the person put the session.</td>
+</tr>
+<tr>
+<td>Step 1, Rule 8</td>
+<td>Code that ignores the project&#39;s own rules and the code around it: a second way to do what the repository already does one way.</td>
+</tr>
+<tr>
+<td>Step 2</td>
+<td>A resumed session that plans the phase a second time, overwrites the plan file and builds a finished task again.</td>
+</tr>
+<tr>
+<td>Step 3, the Plan check</td>
+<td>Code before a plan; a Goal item that no task delivers; a task that delivers nothing the Goal asks for; a plan larger than the phase was sized for.</td>
+</tr>
+<tr>
+<td>The plan file</td>
+<td>A plan that ends with the session, so that a developer cannot read it.</td>
+</tr>
+<tr>
+<td>Step 4</td>
+<td>A failure that existed before the phase and is later counted against it, or hidden by it.</td>
+</tr>
+<tr>
+<td>Step 5</td>
+<td>Tests written after the code, which pass at once and prove nothing; a diff that a reviewer cannot read task by task.</td>
+</tr>
+<tr>
+<td>Step 6</td>
+<td>Leftovers and scope drift that only the whole diff shows. At full-review, an author who reads their own code as correct (§4.4).</td>
+</tr>
+<tr>
+<td>Step 7</td>
+<td>A gate result that is older than the code.</td>
+</tr>
+<tr>
+<td>Steps 8 and 9, the Completion check</td>
+<td>A session that reports &quot;done&quot; without the document that the definition of done requires.</td>
+</tr>
+<tr>
+<td>Rule 2</td>
+<td>A claim with no evidence behind it.</td>
+</tr>
+<tr>
+<td>Rule 3</td>
+<td>A test changed until it passes; a fix that hides the cause; a session that tries without limit.</td>
+</tr>
+<tr>
+<td>Rules 4 and 6</td>
+<td>Work outside the phase: another node&#39;s code, a refactoring nobody asked for, a dependency nobody reviewed.</td>
+</tr>
+<tr>
+<td>Rule 5</td>
+<td>An improvised answer to a question that belongs to a person; a stop that leaves no trace.</td>
+</tr>
+<tr>
+<td>Rule 7</td>
+<td>A skill or a tool that replaces the method&#39;s rules instead of serving them; a subagent that builds a task and never saw the rules.</td>
+</tr>
+</tbody></table></div>
+<h3 id="44-the-agent-review"><a class="anchor" href="#44-the-agent-review" aria-hidden="true" tabindex="-1">#</a>4.4 The agent review</h3>
+<p>An agent that wrote code tends to read that code as correct. The other two
+methods answer this inside the cycle: OpenSpec&#39;s artifacts can be read
+before apply, and at full-review <code>subagent-driven-development</code> gives every
+task to a second agent that reviews it.</p>
+<p>The vanilla method&#39;s answer has two parts, both in step 6:</p>
+<ul>
+<li><strong>At every tier</strong> the session reads the whole diff of the phase once
+itself, against the Goal and the Rules.</li>
+<li><strong>At full-review</strong> a second agent then reviews the same diff. It did not
+write the code, and it is given the derivative and the diff and nothing
+else. On a harness that can start a subagent or a fresh session, the
+session starts one. On a harness that can start neither, no agent review
+runs: the session reads the diff a second time and says so in its
+report, so that the reviewer knows and can have a fresh session review
+the diff.</li>
+</ul>
+<p>The agent review happens once, on the finished phase, not after each
+task. That is one more agent run per phase. A review after every task
+would find a defect of an early task before the next task builds on it,
+at the cost of up to seven more agent runs per phase. That cost is a
+reason people give for not using superpowers, and the vanilla method
+exists to be the cheap one, so it does not pay it (§9.3).</p>
+<p>The agent review is not the human review. The reviewer still reviews at
+the phase&#39;s tier and signs.</p>
+<h3 id="45-the-projects-own-documents"><a class="anchor" href="#45-the-projects-own-documents" aria-hidden="true" tabindex="-1">#</a>4.5 The project&#39;s own documents</h3>
+<p>A repository often states how its code is written and structured: an
+<code>AGENTS.md</code> or <code>CLAUDE.md</code> for agents, an <code>ARCHITECTURE.md</code> for people, a
+harness&#39;s rules files. The generic phase context does not carry them,
+because it is a selection from governance files only (v0.10.0 §9.7, rule
+1). A harness loads some of them by itself and not others, and a subagent
+may see none.</p>
+<p>So the switch finds them and names them in Rule 8. The list is, in this
+order:</p>
+<ol>
+<li>each path of the conventions&#39; optional <code>**Project documents:**</code> line
+that exists in the implementation repo;</li>
+<li>each of <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>ARCHITECTURE.md</code>, <code>CONTRIBUTING.md</code>
+and <code>.cursor/rules/</code> that exists at the root of the implementation
+repo and is not yet in the list.</li>
+</ol>
+<p>The line holds paths from the root of an implementation repo, separated by
+commas, or the word <code>none</code>. A missing line reads as <code>none</code>. A path of the
+line that does not exist is left out of Rule 8, and the switch&#39;s report
+names it. Under the standalone-spec-repo profile the conventions file is
+shared by several implementation repos, so there the missing path is left
+out and not reported.</p>
+<p>The switch names paths and copies no text from them: the session reads
+them at step 1.</p>
+<p>Rule 8 says three things. The session writes nothing that contradicts a
+project document or an instruction file. Where one of them gives a
+pattern, a structure or a name, the session uses it and does not invent
+another. And where one of them forbids a commit or a command that a step
+asks for, the session does not do it and names the step and the document
+in its report: the repository&#39;s own rule about what an agent may do in it
+stands, and the reviewer sees what was left out.</p>
+<p>A project document can contradict the generic phase context: an
+<code>ARCHITECTURE.md</code> forbids what a contract&#39;s Interface requires. It can
+contradict a Rule or the Discipline section: it says that tests are
+written after the code. Either is a gap that a person closes, in
+governance or in the document. Rule 5 makes the session stop.</p>
+<h3 id="46-which-text-holds"><a class="anchor" href="#46-which-text-holds" aria-hidden="true" tabindex="-1">#</a>4.6 Which text holds</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Question</th>
+<th>The text that holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What the phase must build</td>
+<td>The generic phase context: its Goal, Contracts and Decisions.</td>
+</tr>
+<tr>
+<td>How the session works</td>
+<td>The Procedure, the Rules and the Discipline section. A skill, a tool or a person&#39;s added instruction serves them (Rule 7).</td>
+</tr>
+<tr>
+<td>How the code is written and structured</td>
+<td>The project documents and the instruction files (Rule 8).</td>
+</tr>
+<tr>
+<td>Whether the session may commit or run a command in this repository</td>
+<td>The project documents and the instruction files, where they forbid one; the report names what was left out (Rule 8). A harness that commits only when asked has been asked (the header).</td>
+</tr>
+<tr>
+<td>A project document against a Rule, the Discipline section or the generic phase context</td>
+<td>None: the session stops (Rule 5).</td>
+</tr>
+</tbody></table></div>
+<h3 id="47-what-the-derivative-states-of-the-discipline-section"><a class="anchor" href="#47-what-the-derivative-states-of-the-discipline-section" aria-hidden="true" tabindex="-1">#</a>4.7 What the derivative states of the Discipline section</h3>
+<p>The Discipline section of the generic phase context states the test-first
+rule and its case of a merged dependency, the commit rule, the governance
+freeze, the contract rules, what to do when a contract is wrong, the
+verification doc and the contract replay. The superpowers derivative
+repeats these as Global Constraints, because <code>writing-plans</code> copies only
+those into the plan and an implementer sees only its task. A session under
+the vanilla method reads the whole file, and Rule 7 gives the file to
+every subagent, so the vanilla derivative states the content of none of
+them a second time:</p>
+<ul>
+<li><strong>The Rules</strong> add only what the Discipline section lacks, and one
+sentence joins the two.</li>
+<li><strong>The Procedure</strong> gives the order of work. Steps 5 and 8 say when the
+test-first rule and the verification doc apply, and name the Discipline
+line that says how. Step 5 therefore holds for a merged dependency as
+that line says: the failing run is against the earlier tree or a named
+mutant.</li>
+<li><strong>The Completion check</strong> asks for the results of rules that the
+Discipline section states. A check on a result is not a second
+statement of the rule.</li>
+</ul>
+<h3 id="48-how-the-rules-relate-to-companion-skills"><a class="anchor" href="#48-how-the-rules-relate-to-companion-skills" aria-hidden="true" tabindex="-1">#</a>4.8 How the rules relate to companion skills</h3>
+<p>HSDD wires discipline in from companion skills and does not re-implement
+it (v0.10.0 §9.6, §16.3). The vanilla derivative keeps that line in a
+different way. It states each discipline as a rule about the result: the
+test was seen failing first, the claim cites its output, the root cause
+was found. It teaches no technique. A companion skill, where the harness
+has one, still does the work, and Rule 7 tells the session to use it.</p>
+<p>The derivative names no discipline skill, and the switch checks the
+installation of none, because the session that builds the phase may run on
+another harness than the one that ran the switch. A tech skill is named
+when <code>conventions.md</code> or <code>CLAUDE.md</code> names it for the project, with the
+words &quot;if the harness has it&quot;.</p>
+<hr>
+<h2 id="5-the-switch-and-the-session"><a class="anchor" href="#5-the-switch-and-the-session" aria-hidden="true" tabindex="-1">#</a>5. The Switch and the Session</h2>
+<h3 id="51-the-switch"><a class="anchor" href="#51-the-switch" aria-hidden="true" tabindex="-1">#</a>5.1 The switch</h3>
+<p>The phase context switch (v0.10.0 §9.2) is required before the entry
+prompt, as before <code>opsx:new</code> and before <code>writing-plans</code>. Under the vanilla
+method its steps are the ones <code>hsdd-config</code> already has. Step 2 already
+reads the method from <code>--method</code> or from the conventions. Three steps gain
+a reading; §6.1 gives their text:</p>
+<ul>
+<li><strong>Step 10</strong> finds the project documents (§4.5) and writes the vanilla
+derivative from the template of §4.1. It checks the installation of no
+skill. It never writes the plan file, and when a plan file of the phase
+exists it leaves the file as it is and says so in the report.</li>
+<li><strong>Step 11</strong>, the equality check, is the command of the superpowers
+derivative with the vanilla derivative&#39;s path. It prints nothing.</li>
+<li><strong>Step 12</strong> reports the project documents it named, each listed path
+that does not exist, and the entry prompt of §3.2 with the phase id
+filled.</li>
+</ul>
+<p>Every stop and every warning of the switch holds unchanged: the profile
+check, the missing default gate, the missing ADR file, the next-runnable
+check, the reconcile check and the template check.</p>
+<h3 id="52-setup"><a class="anchor" href="#52-setup" aria-hidden="true" tabindex="-1">#</a>5.2 Setup</h3>
+<p>Under the vanilla method Setup reads the method and copies the
+verification template, as it does for superpowers. There is no
+<code>config.yaml</code> to write and no skill to map.</p>
+<h3 id="53-the-session"><a class="anchor" href="#53-the-session" aria-hidden="true" tabindex="-1">#</a>5.3 The session</h3>
+<ol>
+<li>A person, or an agent that runs the phase for a person, gives the entry
+prompt to a coding session in the implementation repo, on the branch
+where the phase is built (the conventions&#39; execution protocol says
+which). The session creates and switches no branch.</li>
+<li>The session follows the Procedure. It ends with the report of step 9,
+or with a stop.</li>
+<li>The reviewer reviews at the phase&#39;s tier and signs the verification
+doc, as under the other methods.</li>
+</ol>
+<p>A stop leaves its reason under the verification doc&#39;s Outstanding, in a
+commit. The person settles it by the same paths as under the other
+methods: a contract gap goes to the root through <code>hsdd-contract</code>, a plan
+gap through <code>hsdd-phase-plan</code>, and a gap in a project document to whoever
+owns that document. Then the switch is run again, the derivative is
+rewritten whole, and a session that gets the entry prompt resumes by step
+2 of the Procedure.</p>
+<p>When governance changes during a phase, the switch is run again, as under
+the other methods. The plan file stays. Step 2 has the resumed session
+check it against the new derivative&#39;s Plan check before it continues.</p>
+<h3 id="54-a-session-given-the-generic-phase-context-alone"><a class="anchor" href="#54-a-session-given-the-generic-phase-context-alone" aria-hidden="true" tabindex="-1">#</a>5.4 A session given the generic phase context alone</h3>
+<p>A person may name <code>hsdd-context/{phase-id}.md</code> instead of the vanilla
+derivative. That session has the Discipline section, so it still knows the
+test-first rule, the freeze, the contract rules and the verification doc.
+It has no Procedure, no Plan check, no plan file, no Rules and no
+Completion check.</p>
+<p>Nothing in the generic phase context can warn about this, because that
+file belongs to every method and does not change. The protection is the
+switch&#39;s report, which prints the entry prompt, and the reviewer, who
+finds no plan file and a report without a Completion check.</p>
+<hr>
+<h2 id="6-edits-to-existing-skills-and-texts"><a class="anchor" href="#6-edits-to-existing-skills-and-texts" aria-hidden="true" tabindex="-1">#</a>6. Edits to Existing Skills and Texts</h2>
+<p>Each is a change to a text or a template. No script changes. Where this
+chapter gives a text in quotation marks, in a fenced block or in a table,
+the file carries it word for word and a test pins it (§10.1). Where it
+describes an edit, the wording is the implementer&#39;s.</p>
+<h3 id="61-hsdd-config"><a class="anchor" href="#61-hsdd-config" aria-hidden="true" tabindex="-1">#</a>6.1 <code>hsdd-config</code></h3>
+<p>The section &quot;The Superpowers Derivative&quot;, with its subsection &quot;Running a
+phase with superpowers&quot;, is not edited.</p>
+<p><strong>Described edits:</strong></p>
+<ul>
+<li>The description names the vanilla method beside OpenSpec and
+superpowers and gains the triggers &quot;start phase X with the vanilla
+method&quot;, &quot;vanilla input for phase X&quot; and &quot;implement phase X without
+OpenSpec or superpowers&quot;.</li>
+<li>The introduction and problem 1 name the vanilla derivative as the third
+wrapping, and its Procedure and Rules as what carries the discipline.</li>
+<li>When to Use: &quot;either method&quot; reads &quot;any method&quot;; &quot;For superpowers,
+Setup&quot; reads &quot;For superpowers and for the vanilla method, Setup&quot;; the
+item on starting a phase names the entry prompt of the vanilla method
+beside <code>opsx:new</code> and <code>superpowers:writing-plans</code>.</li>
+<li>The paragraph after the skill-to-step table gains one sentence: under
+the vanilla method the derivative names no discipline skill and states
+each rule itself.</li>
+<li>A new section <code>## The Vanilla Derivative</code>, between &quot;Running a phase with
+superpowers&quot; and the switch. It holds the path, the template of §4.1
+inside a fence of four backticks, the filling rules of §4.2, the list of
+project documents of §4.5, and a subsection
+<code>### Running a phase with the vanilla method</code> with the three steps of
+§5.3.</li>
+</ul>
+<p><strong>Exact texts:</strong></p>
+<ul>
+<li><p>The Files table gains two rows, and the sentence after it starts &quot;All
+of them live&quot; where it read &quot;All three live&quot;:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>File</th>
+<th>Where</th>
+<th>Written by</th>
+<th>Committed</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Vanilla derivative</td>
+<td><code>hsdd-context/vanilla/{phase-id}.md</code></td>
+<td>a switch with method <code>vanilla</code></td>
+<td>yes, on the phase branch</td>
+</tr>
+<tr>
+<td>Plan file</td>
+<td><code>hsdd-context/vanilla/{phase-id}.plan.md</code></td>
+<td>the coding session under method <code>vanilla</code>, never this skill</td>
+<td>yes, on the phase branch</td>
+</tr>
+</tbody></table></div>
+</li>
+<li><p>Setup step 2 ends: &quot;<code>vanilla</code>, <code>openspec</code> or <code>superpowers</code>. No line
+means <code>openspec</code>.&quot;</p>
+</li>
+<li><p>The switch&#39;s heading reads
+<code>## Phase Context Switch (before the coding session)</code>.</p>
+</li>
+<li><p>Step 10&#39;s first sentence ends: &quot;or write
+<code>hsdd-context/superpowers/{phase-id}.md</code>, or, for the vanilla method,
+find the project documents and write
+<code>hsdd-context/vanilla/{phase-id}.md</code>.&quot; The step gains at its end: &quot;For
+the vanilla method, check the installation of no skill and never write
+the plan file; when <code>hsdd-context/vanilla/{phase-id}.plan.md</code> exists,
+leave it as it is and say so in the report.&quot;</p>
+</li>
+<li><p>Step 11 gains, after the OpenSpec command: &quot;For the vanilla method:
+<code>diff &lt;(tail -n +2 hsdd-context/{phase-id}.md) &lt;(sed -n &#39;/hsdd-phase-context:begin/,/hsdd-phase-context:end/p&#39; hsdd-context/vanilla/{phase-id}.md | sed &#39;1d;$d&#39;)</code>.&quot;
+Its &quot;Both print nothing.&quot; reads &quot;Each prints nothing.&quot;</p>
+</li>
+<li><p>Step 12 gains at its end: &quot;For the vanilla method, also the project
+documents that Rule 8 names, each path of the conventions&#39; line that
+does not exist, and the exact line to start the session with:
+<code>Implement hsdd-context/vanilla/{phase-id}.md</code>.&quot;</p>
+</li>
+<li><p>The line on the optional command reads: &quot;The
+<code>/hsdd-phase {phase-id} [--method vanilla|openspec|superpowers]</code> slash
+command, if installed, runs this switch.&quot;</p>
+</li>
+<li><p>Verification Doc Template, first sentence: &quot;The OpenSpec documentation
+task (the tasks rule), the superpowers last task (constraint 5) and the
+vanilla derivative&#39;s last task (step 8) all write each phase&#39;s
+verification doc from a fixed template, not from a description.&quot;</p>
+</li>
+<li><p>Quality gates, one added: &quot;For the vanilla method, the Procedure, the
+Plan check and the Rules are filled: above the begin marker no brace
+stands outside the two stamp lines, and the angle brackets of the plan
+file&#39;s form are kept; the Plan check has a replay item only when the
+phase produces a contract; Rule 8 names every project document that
+exists; no discipline skill is named; no plan file was written.&quot;</p>
+</li>
+<li><p>Anti-rationalization: the first row&#39;s Reality ends &quot;Switch BEFORE
+<code>opsx:new</code>, <code>writing-plans</code> or the entry prompt.&quot; Four rows are added:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Thought</th>
+<th>Reality</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>&quot;It is the vanilla method, so the generic phase context is the input&quot;</td>
+<td>The generic phase context has no Procedure. The input is <code>hsdd-context/vanilla/{phase-id}.md</code>, and the report prints the prompt that names it.</td>
+</tr>
+<tr>
+<td>&quot;This harness has a TDD skill, so I will name it in the vanilla derivative&quot;</td>
+<td>The session may run on another harness. The derivative states the rule; Rule 7 lets any harness use the skill it has.</td>
+</tr>
+<tr>
+<td>&quot;The vanilla derivative should repeat the Discipline lines so the session sees them first&quot;</td>
+<td>The session reads the whole file. A second copy of a rule is a copy that can differ.</td>
+</tr>
+<tr>
+<td>&quot;I will copy the important parts of ARCHITECTURE.md into the derivative&quot;</td>
+<td>A copied part is a summary that the session treats as the document. Rule 8 names the path, and the session reads the document.</td>
+</tr>
+</tbody></table></div>
+</li>
+</ul>
+<p><code>test/readable-skill-text.test.mjs</code> finds the switch by its old heading;
+it finds it by the new one after this edit. No other text that the file
+pins changes.</p>
+<h3 id="62-the-conventions-template-and-hsdd-spec"><a class="anchor" href="#62-the-conventions-template-and-hsdd-spec" aria-hidden="true" tabindex="-1">#</a>6.2 The conventions template, and <code>hsdd-spec</code></h3>
+<p>The template&#39;s <code>## Coding method</code> section reads:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">## Coding method
+**Coding method:** vanilla
+
+`vanilla`, `openspec` or `superpowers`. A conventions file without this
+line is `openspec`. Before every phase, hsdd-config writes
+the generic phase context, then the derivative for this method;
+`/hsdd-config {phase-id} --method {method}` overrides it for one phase.
+
+**Project documents:** none
+
+Optional, read for the `vanilla` method. Paths from the root of an
+implementation repo, separated by commas, of documents that say how the
+code is written or structured (`docs/architecture.md, docs/style.md`).
+hsdd-config names them in the phase&#39;s derivative, with the ones it finds
+itself at the root: `AGENTS.md`, `CLAUDE.md`, `ARCHITECTURE.md`,
+`CONTRIBUTING.md` and `.cursor/rules/`. `none`, or no line, means only
+those.</code></pre></div>
+<p>Two more lines of the template change:</p>
+<ul>
+<li>The layout line for <code>hsdd-context/</code> reads:
+&quot;- <code>hsdd-context/{phase-id}.md</code> (+ <code>hsdd-context/superpowers/{phase-id}.md</code>, or <code>hsdd-context/vanilla/{phase-id}.md</code> and <code>hsdd-context/vanilla/{phase-id}.plan.md</code>)  generic phase context and its derivative for the coding method, written by hsdd-config in the implementation repo; the plan file of the vanilla method, written by the coding session&quot;.</li>
+<li>The companion-skills section gains, after its list: &quot;Under the
+<code>vanilla</code> method these skills are optional: the phase&#39;s derivative
+states the rules they serve.&quot;</li>
+</ul>
+<p>The three marks &quot;(coding method <code>openspec</code> only)&quot; and the line &quot;Obra&#39;s
+superpowers (github.com/obra/superpowers), wired into the coding method
+by hsdd-config:&quot; stay as they are.</p>
+<p><code>hsdd-spec</code>, process step 8 (&quot;Seed conventions&quot;), gains one sentence
+after its first: &quot;The template&#39;s coding method is <code>vanilla</code>; write
+another only when the person or a source names it.&quot; Its unattended row on
+the coding method (v0.11.0 §12.1) names no value and needs no edit.</p>
+<h3 id="63-hsdd-phase-plan"><a class="anchor" href="#63-hsdd-phase-plan" aria-hidden="true" tabindex="-1">#</a>6.3 <code>hsdd-phase-plan</code></h3>
+<p>One sentence (v0.14.0 §6.5): &quot;A task is a task of the coding method&#39;s
+plan: a task of the plan file under the vanilla method, an OpenSpec task,
+or a task of a superpowers plan.&quot;</p>
+<h3 id="64-the-optional-command"><a class="anchor" href="#64-the-optional-command" aria-hidden="true" tabindex="-1">#</a>6.4 The optional command</h3>
+<p><code>commands/hsdd-phase.md</code>, last line: &quot;(a phase id, optionally followed by
+<code>--method vanilla</code>, <code>--method openspec</code> or <code>--method superpowers</code>).&quot;</p>
+<h3 id="65-hsdd-summarys-model-schemas"><a class="anchor" href="#65-hsdd-summarys-model-schemas" aria-hidden="true" tabindex="-1">#</a>6.5 <code>hsdd-summary</code>&#39;s model schemas</h3>
+<p><code>plan-model.schema.json</code> and <code>checkpoint-model.schema.json</code> list the
+values of <code>codingMethod</code>. Both gain <code>vanilla</code>. The extractor already reads
+any word after <code>**Coding method:**</code>, so no script changes, and the three
+copies of <code>extract-plan.mjs</code> stay identical. Without this edit the
+<code>validate</code> and <code>render</code> commands reject the model of a project on the
+vanilla method, which from this release is every new project.</p>
+<p>This is inside the scripts rule (v0.13.0 §1.3): a project on <code>openspec</code> or
+<code>superpowers</code> gets the same result as before, value for value.</p>
+<h3 id="66-what-reads-hsdd-context-needs-no-edit"><a class="anchor" href="#66-what-reads-hsdd-context-needs-no-edit" aria-hidden="true" tabindex="-1">#</a>6.6 What reads <code>hsdd-context/</code> needs no edit</h3>
+<ul>
+<li>The seal&#39;s scan (<code>hsdd-seal</code>, <code>scripts/lib/scan.mjs</code>) looks for the
+generic phase context or the superpowers derivative by name, never for
+the vanilla derivative. It needs no edit because every switch writes
+the generic phase context whatever the method.</li>
+<li>The checkpoint reads <code>hsdd-context/</code> for its in-progress signal, and
+finds the generic phase context there.</li>
+<li>The sweep&#39;s governance-only test (<code>hsdd-intake</code>,
+<code>scripts/lib/candidates.mjs</code>) is a test on the path prefix
+<code>hsdd-context/</code>, which covers the vanilla derivative and the plan file.</li>
+</ul>
+<p>A phase under the vanilla method is therefore in progress, shipped and
+sealed by the same evidence as any other.</p>
+<h3 id="67-the-readme-the-users-guide-and-the-interactive-guide"><a class="anchor" href="#67-the-readme-the-users-guide-and-the-interactive-guide" aria-hidden="true" tabindex="-1">#</a>6.7 The README, the user&#39;s guide and the interactive guide</h3>
+<p>The vanilla method is what a new reader meets first, because it is what a
+new project is seeded with. Every passage that names the coding methods
+changes. The check of the third draft found these; an implementer
+searches again (<code>grep -n -i &quot;openspec\|superpowers\|opsx&quot;</code>), because line
+numbers move.</p>
+<ul>
+<li><strong><code>README.md</code>:</strong> the sentences that name the coding cycle (&quot;the vanilla
+method, OpenSpec or superpowers&quot;); the <code>hsdd-config</code> row of the skill
+table; the paragraph that tells every reader to run <code>openspec init</code>,
+which now applies to the <code>openspec</code> method only; the two example lines
+&quot;Set up OpenSpec config for this project.&quot; and &quot;(switch context, then
+opsx:new)&quot;, which gain the vanilla method&#39;s line before them; the
+companion plugin, described as optional because the vanilla method needs
+none; the specification list, which gains v0.15.</li>
+<li><strong><code>docs/users-guide.md</code>:</strong><ul>
+<li>&quot;Before you start&quot; says that the thirteen skills are enough and that
+OpenSpec and superpowers are choices; its one-line loop names the
+three methods.</li>
+<li>&quot;Plain OpenSpec vs HSDD&quot;: the sentence on &quot;the other coding method&quot;
+names two others.</li>
+<li>&quot;Where everything lives&quot; gains the two files, and its paragraph on a
+project without an OpenSpec project covers the vanilla method.</li>
+<li>Example 1, step 4 is rewritten for the vanilla method: the switch,
+the entry prompt, what the session does, the plan file, the review.</li>
+<li>Example 2, step 5 shows the vanilla method first and keeps the
+OpenSpec and the superpowers passages after it, with the table of
+§3.5 for the choice. Step 6, which runs <code>opsx</code>, says which method it
+shows.</li>
+<li>One short passage says where a project&#39;s own documents enter (§4.5),
+and one says which file to name in the prompt (§5.4).</li>
+<li>The tip &quot;Switch context before <code>opsx:new</code>, every time&quot; covers the
+entry prompt.</li>
+<li>An upgrade section &quot;From 0.14.0 to 0.15.0&quot;.</li>
+<li>The text is written for a human reader, by the case the reader is in.</li>
+</ul>
+</li>
+<li><strong><code>docs/guide/guide.js</code>:</strong> the glossary entries &quot;Phase context&quot; and
+&quot;Coding method&quot;; the question &quot;Does HSDD replace OpenSpec or
+superpowers?&quot;; the <code>hsdd-config</code> card; the install card; the two
+sentences on the coding cycle in the chapters; both coding-method
+controls (the one of the phase view and the one of the cycle view), each
+with a third value and its flow, where today each has a two-way branch;
+the default state, which selects <code>vanilla</code>; the version line.</li>
+<li><strong><code>docs/guide/README.md</code>:</strong> the row of chapter 5.</li>
+<li><strong>The tutorials</strong> keep the method they were recorded with. The index
+says that they were recorded under superpowers.</li>
+</ul>
+<hr>
+<h2 id="7-compatibility"><a class="anchor" href="#7-compatibility" aria-hidden="true" tabindex="-1">#</a>7. Compatibility</h2>
+<h3 id="71-upgrading-to-v0150-is-additive"><a class="anchor" href="#71-upgrading-to-v0150-is-additive" aria-hidden="true" tabindex="-1">#</a>7.1 Upgrading to v0.15.0 is additive</h3>
+<p>Upgrading means reinstalling the thirteen skills. No existing artifact is
+rewritten. v0.10.0 §15.1&#39;s table gains these rows:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Change</th>
+<th>Effect on an existing ≥0.6.1 project</th>
+<th>Implemented in v0.15.0 by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The vanilla method (chapter 3)</td>
+<td>Opt-in: the conventions line or <code>--method vanilla</code>.</td>
+<td><code>hsdd-config</code>; conventions template</td>
+</tr>
+<tr>
+<td>The seeded method (§3.5)</td>
+<td>None. An existing conventions file keeps its line, and a file with no line is <code>openspec</code> as before. Only a tree started after the upgrade is seeded with <code>vanilla</code>.</td>
+<td>conventions template; <code>hsdd-spec</code></td>
+</tr>
+<tr>
+<td>The vanilla derivative and the plan file (chapter 4, §3.4)</td>
+<td>New files per phase, written only under the method.</td>
+<td><code>hsdd-config</code>; the coding session</td>
+</tr>
+<tr>
+<td><code>**Project documents:**</code> (§4.5)</td>
+<td>Optional: absent means the documents the switch finds itself. Read only for the vanilla derivative.</td>
+<td>conventions template; <code>hsdd-config</code></td>
+</tr>
+<tr>
+<td>The switch&#39;s heading (§6.1)</td>
+<td>None: a heading of a skill, read by no project.</td>
+<td><code>hsdd-config</code></td>
+</tr>
+<tr>
+<td><code>vanilla</code> in the model schemas (§6.5)</td>
+<td>A project that chooses the method and reads its tree with <code>hsdd-summary</code> recopies <code>hsdd/scripts/summary/</code>, as after any release. Others see no change.</td>
+<td><code>hsdd-summary</code></td>
+</tr>
+</tbody></table></div>
+<h3 id="72-artifact-stability"><a class="anchor" href="#72-artifact-stability" aria-hidden="true" tabindex="-1">#</a>7.2 Artifact stability</h3>
+<p>The vanilla derivative and the plan file are new artifacts. They join the
+frozen set (v0.10.0 §15.3) when v0.15.0 is released:</p>
+<ul>
+<li>of the derivative, its stamp line with <code>&quot;method&quot;:&quot;vanilla&quot;</code>, the
+headings <code>## Procedure</code>, <code>## Plan check</code>, <code>## Plan file</code>, <code>## Rules</code> and
+<code>## Completion check</code> in that order, and the two marker lines;</li>
+<li>of the plan file, its stamp line, the line <code>Starts from:</code>, the heading
+<code>## Tasks</code> with its checkbox items and their <code>Delivers:</code> and
+<code>Test first:</code> lines, and the optional heading <code>## Design notes</code>.</li>
+</ul>
+<p>No frozen format changes: the generic phase context, the verification
+document and the conventions line keep every field and heading. <code>vanilla</code>
+is a new value of an existing field, and <code>**Project documents:**</code> is an
+optional line whose absence keeps a conventions file conformant.</p>
+<h3 id="73-edits-to-earlier-text"><a class="anchor" href="#73-edits-to-earlier-text" aria-hidden="true" tabindex="-1">#</a>7.3 Edits to earlier text</h3>
+<ul>
+<li>v0.10.0 §1.2: &quot;OpenSpec is one coding method of three&quot;, with the reading
+of §3.1 for the vanilla method.</li>
+<li>v0.10.0 §1.3: the coding cycle is &quot;a session under the vanilla method,
+an OpenSpec change, or a superpowers plan&quot;.</li>
+<li>v0.10.0 §1.5 and §1.6: the <code>hsdd-config</code> row and the cycle engine row
+name the vanilla method.</li>
+<li>v0.10.0 §5.3 gains the row:
+<code>| &quot;Start acme.backend.auth.2 with the vanilla method.&quot; | hsdd-config (switch, --method vanilla) | Generic context plus hsdd-context/vanilla/acme.backend.auth.2.md; the session starts with &quot;Implement hsdd-context/vanilla/acme.backend.auth.2.md&quot;. |</code></li>
+<li>v0.10.0 §9.1: the coding method&#39;s artifacts are &quot;the plan file of the
+vanilla method, an OpenSpec change, or a superpowers plan&quot; (§3.4).</li>
+<li>v0.10.0 §9.2: the switch is required before the entry prompt, <code>opsx:new</code>
+or <code>writing-plans</code>. Under the vanilla method the gate and the
+verification doc are steps 7 and 8 of the Procedure, and the
+no-governance rule is the Discipline section&#39;s freeze line.</li>
+<li>v0.10.0 §9.6: under the vanilla method <code>hsdd-config</code> wires no
+discipline skill, and the derivative states the rules (§4.8).</li>
+<li>v0.10.0 §9.9, §14.2 and §14.3: the method is <code>vanilla</code>, <code>openspec</code> or
+<code>superpowers</code>; a new project is seeded with <code>vanilla</code>; a project that
+declares nothing is <code>openspec</code> (§3.5). §14.2 gains the optional
+<code>**Project documents:**</code> line.</li>
+<li>v0.10.0 §10.1: for the vanilla method the profile travels as Rule 1,
+with the same three tier lines.</li>
+<li>v0.10.0 §14.1: the layout gains <code>hsdd-context/vanilla/{phase-id}.md</code> and
+<code>hsdd-context/vanilla/{phase-id}.plan.md</code>.</li>
+<li>v0.10.0 §15.1: the rows of §7.1 are appended; the row &quot;Coding method
+(§9.9) | Absent = <code>openspec</code>&quot; stands. §15.3: the additions of §7.2.</li>
+<li>v0.10.0 §16.3, the row &quot;Re-implementing TDD / review / debugging in
+HSDD&quot;, gains: &quot;The vanilla derivative states each as a rule about the
+result and teaches no technique (v0.15.0 §4.8).&quot;</li>
+<li>v0.10.0 §18.1: this document&#39;s §9.1 rows are appended.</li>
+<li>v0.10.0 chapter 19: the terms of chapter 2 are appended. &quot;Derivative&quot;
+and &quot;Coding method&quot; name three methods. &quot;Leaf phase&quot; reads &quot;a session
+under the vanilla method, an OpenSpec change, or a superpowers plan&quot;.</li>
+<li>v0.14.0 §6.5: the sentence of §6.3. Chapter 13: the lines of §6.2.</li>
+</ul>
+<hr>
+<h2 id="8-evidence-informative"><a class="anchor" href="#8-evidence-informative" aria-hidden="true" tabindex="-1">#</a>8. Evidence (informative)</h2>
+<p>Before the trials, no session had built a phase under the vanilla method.
+The design rested on three things that earlier releases showed:</p>
+<ul>
+<li>The generic phase context is enough for a coding session. The phases of
+the three tutorials were built from it under the superpowers method, and
+the OpenSpec derivative carries the same body.</li>
+<li>Rules that a derivative states in its own text are followed. The
+superpowers derivative&#39;s constraints reach every implementer that way.
+v0.10.2 added the skill names because <code>subagent-driven-development</code> has
+an implementer follow test-first only when its task says so. Under the
+vanilla method the session reads the whole file and gives it to its
+subagents (Rule 7).</li>
+<li>A bare prompt goes wrong in a known way. &quot;Implement this phase&quot; on a
+harness with superpowers starts brainstorming (v0.10.0 §9.8). The
+header of §4.1 exists for that case, and trial T4 of §10.2 tests it.</li>
+</ul>
+<p>The word &quot;vanilla&quot; is free: no skill, guide or earlier specification
+uses it. &quot;Generic&quot; is the word of the generic phase context, and &quot;plain&quot;
+is taken twice: the user&#39;s guide has the heading &quot;Plain OpenSpec vs HSDD&quot;,
+and &quot;plain words&quot; is what <code>hsdd-summary</code> and the reader rules of v0.14.0
+call their prose.</p>
+<p>The check of the third draft found two defects that would have stopped a
+session: the template had no rule for a phase that was already started,
+and its closing steps could not be followed in order (the gate &quot;runs
+again after any change&quot;, and the verification doc is a change). Steps 2,
+7 and 8 are the result.</p>
+<p><strong>What the trials showed.</strong> The trials of §10.2 ran on 2026-12-10 on
+Claude Code, with Sonnet 5.5 for the gate-only and spot-check phases and
+Opus 5.5 for the full-review phase. The record, with one line per pass
+condition and the evidence of each, is
+<code>review/2026-12-vanilla-trials/README.md</code>. Against what the draft said was
+not yet shown:</p>
+<ul>
+<li><em>A bare harness follows nine steps and eight rules without a skill
+behind any of them.</em> Shown in T2, T3, T6 and T7: a session with no
+instruction file, no plugin and no skill, given the entry prompt alone,
+built the phase in the order of the Procedure and reported the
+Completion check. With the superpowers plugin loaded (T4) the session
+called no skill and wrote no specification.</li>
+<li><em>A session plans before code and saves the plan when nothing but the
+file asks for it.</em> Shown in every run that built a phase: the plan file
+stood in its form before the first change to the code. No session
+entered a plan mode or used a task list of the harness; each wrote the
+plan straight into the plan file.</li>
+<li><em>A harness without built-in planning writes a plan as a list and keeps
+to it.</em> Not shown: Claude Code has built-in planning.</li>
+<li><em>The one agent review of step 6 finds what a full-review phase needs
+found.</em> Shown in part. In T3&#39;s first run the reviewing subagent found
+that the right password followed by a NUL byte was accepted, and the
+session fixed it test-first. In the second run the code had the same
+defect and the reviewing subagent reported no functional defect. One
+review can find a real defect and can miss it; two runs say nothing
+about how often.</li>
+<li><em>A harness other than Claude Code reads the derivative the same way.</em>
+Not shown.</li>
+<li><em>A session follows a project document that its harness did not load by
+itself.</em> Shown in T7, twice: the diff kept the rule of <code>ARCHITECTURE.md</code>
+and the two naming rules of <code>AGENTS.md</code>, neither of which Claude Code
+loads. When <code>ARCHITECTURE.md</code> forbade what the Interface requires, the
+session stopped as Rule 5 says, twice.</li>
+</ul>
+<p>Also shown: a stop on a fixture that disagrees with the Interface (T5,
+twice), and resumption from the plan file (T6).</p>
+<p><strong>What the trials changed.</strong> Two texts, each with an assertion:</p>
+<ul>
+<li>The filling rules of §4.2 gained seven sentences, on readings that the
+switch&#39;s agent named in T1: which two lines are the stamp lines; a
+chain of commands joined by <code>&amp;&amp;</code>; a tier line copied with no word
+replaced; how a project document&#39;s path is written; a tech skill named
+for a language of the node&#39;s code; line breaks and an empty slot; which
+item of the Plan check is the third.</li>
+<li>The header of §4.1 gained the clause on the branch. In T3&#39;s first run
+the session read the conventions&#39; branch discipline and made a branch of
+its own, which §5.3 forbids and which no line of the derivative said.
+T2 and T3 were run again with the clause and stayed on the branch they
+started on.</li>
+</ul>
+<p><strong>What is open after the trials.</strong></p>
+<ul>
+<li>T1&#39;s last condition, &quot;the agent reports no reading it had to guess&quot;,
+was not met as written in any of its three runs. The part of the
+derivative above the begin marker was the same byte for byte in the
+three runs, and in nine switch runs no agent picked a reading other
+than the one this document means. Whether that satisfies the condition
+is the owner&#39;s to decide.</li>
+<li>Step 6 says to fix each finding of the review test-first or to keep it
+for Outstanding. Rule 4 sends what is outside the Goal to Learnings. In
+T3&#39;s second run a finding outside the Goal went under Learnings. The
+two texts point to different sections for such a finding.</li>
+<li>At gate-only the session read <code>git diff --stat</code> and not the diff before
+it wrote that it had found nothing (T2, both runs). Step 6 says &quot;read
+the diff&quot;.</li>
+<li>The trials had no phase that produces a contract, no project under the
+standalone-spec-repo profile, and no person who is asked to approve a
+plan.</li>
+</ul>
+<p>The claim &quot;any coding agent&quot; is shown, after the trials, for Claude Code
+only. A run on another harness, such as Cursor, is outside this release&#39;s
+acceptance (§9.2).</p>
+<hr>
+<h2 id="9-decisions"><a class="anchor" href="#9-decisions" aria-hidden="true" tabindex="-1">#</a>9. Decisions</h2>
+<h3 id="91-settled"><a class="anchor" href="#91-settled" aria-hidden="true" tabindex="-1">#</a>9.1 Settled</h3>
+<p>&quot;Owner&quot; means the owner stated it on 2026-12-10, in the request or in the
+answers to the first two drafts. &quot;Draft&quot; means the drafter chose it and the
+owner has not yet confirmed it.</p>
+<p><strong>Provenance.</strong> The trials of §10.2 have run (chapter 8). A trial in a
+sandbox made from a tutorial&#39;s history is neither a real project nor the
+pressure campaign, so every row stays <code>reasoned-only</code> in the vocabulary of
+v0.10.0 chapter 18. What a trial did is narrower: it ran the row&#39;s text
+once or twice on Claude Code. These rows were run that way: the entry
+prompt, planning, test-first, the verification doc and the plan file with
+its form (T2, T3, T4, T6, T7); the rules beyond the owner&#39;s three, the
+baseline&#39;s command and the order of the plan and the baseline (T3); the
+closing commits and the gate before the last task (T2, T3); the agent
+review at full-review (T3); a phase that was already started (T6); a stop
+(T5, T7); the project&#39;s own documents, how the switch finds them, and a
+project document against the phase&#39;s governance (T1, T7); discipline
+skills (T2 without any, T4 with a plugin loaded); a harness that commits
+only when asked, and the branch of the phase&#39;s commits (T2 and T3, second
+runs). No trial ran these rows: a conventions file with no method line, a
+project document that forbids a commit or a command, <code>hsdd-auto</code>, and the
+rows on the guide and the tutorials. The tests of §10.1 cover the rows on
+the model schemas, the switch&#39;s heading and the seeded method.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Question</th>
+<th>Decision</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A third coding method</td>
+<td>For any coding agent, started by a prompt as short as &quot;Implement {file}&quot; (chapter 3).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>Planning</td>
+<td>Built-in planning when the harness has it; a numbered list in the session otherwise (§4.1, step 3).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>Test-first</td>
+<td>Required, by the Discipline section&#39;s rule and the cycle of step 5.</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The verification doc</td>
+<td>Always, from the same template, at the tier&#39;s depth, written last (§4.1, step 8).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The name</td>
+<td><code>vanilla</code>. Not &quot;generic&quot;, which is the word of the generic phase context (chapter 8).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>A plan file</td>
+<td>Yes. Provided for the developer, who may read it or not (§3.4).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The rules beyond the owner&#39;s three</td>
+<td>Reading the code first, the baseline, one commit per task, and Rules 2 to 7 stay.</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The project&#39;s own documents</td>
+<td>The implementation follows them and invents nothing that conflicts with them (Rule 8, §4.5).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The method of a new project</td>
+<td>The vanilla method: the conventions template is seeded with it (§3.5).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>A conventions file with no method line</td>
+<td>Still <code>openspec</code>, so that no existing project changes its method by upgrading (§3.5).</td>
+<td>Owner, confirming the draft</td>
+</tr>
+<tr>
+<td>The agent review at full-review</td>
+<td>Once, on the finished phase. A review after every task is the cost that keeps people from superpowers (§4.4).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The harness of the trials</td>
+<td>Claude Code (§10.2).</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>Where the method&#39;s rules live</td>
+<td>In a new derivative. The generic phase context does not change (chapter 4).</td>
+<td>Draft, from v0.10.0 §9.9</td>
+</tr>
+<tr>
+<td>What the derivative states of the Discipline section</td>
+<td>The content of no rule a second time; when a rule applies, and a check on its result (§4.7).</td>
+<td>Draft, from the owner&#39;s rule of 2026-12-07 that a fact is stated once</td>
+</tr>
+<tr>
+<td>Discipline skills</td>
+<td>None is named and none is checked for; each rule is stated about the result; Rule 7 admits any skill the harness has (§4.8).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The form of the plan file</td>
+<td>Fixed and inside the derivative; ticked task by task; design notes by the tier line; read by no script (§3.4, §4.1).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>Who reads the plan file before the code</td>
+<td>Nobody must. A harness that asks for approval of a plan is the only wait (step 3).</td>
+<td>Draft, from the owner&#39;s &quot;whether the dev would read it or not is up to them&quot;</td>
+</tr>
+<tr>
+<td>A phase that was already started</td>
+<td>The plan file decides: the session neither plans nor baselines again (step 2).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>A stop</td>
+<td>One meaning everywhere: the reason under Outstanding, in a commit, then the report (Rule 5). The Discipline section already says this for a wrong contract.</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The closing commits</td>
+<td>The fixes of step 6 in one commit; the verification doc and the last tick in the last commit; the gate runs again only after a change to the code or a test (steps 6 to 8).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>A harness that commits only when asked</td>
+<td>It has been asked: the derivative says so in its header (§3.2).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The branch of the phase&#39;s commits</td>
+<td>The branch the session starts on. The person chose it; the session creates and switches no branch, and the header says so (§3.2, §5.3).</td>
+<td>Draft, from trial T3</td>
+</tr>
+<tr>
+<td>A project document that forbids a commit or a command</td>
+<td>The session does not do it and names it in the report (Rule 8, §4.6).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>A project document against a Rule, the Discipline section or the phase&#39;s governance</td>
+<td>A stop, not a ranking (Rule 5, §4.6).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>How the switch finds project documents</td>
+<td>An optional conventions line, then five fixed names at the repository&#39;s root; paths only, no copied text (§4.5).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The baseline&#39;s command</td>
+<td>The node&#39;s default gate when its plan has one; never this phase&#39;s gate (step 4).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The order of the plan and the baseline</td>
+<td>Plan first, baseline before the first change: a plan mode may forbid commands (steps 3 and 4).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The gate and the last task</td>
+<td>The gate is a step before the last task, not a task, as in the superpowers derivative.</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The artifact profile</td>
+<td>Rule 1 carries the three tier lines, which stay where the superpowers derivative states them (§4.2).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The switch&#39;s heading</td>
+<td>&quot;(before the coding session)&quot;, for every method (§6.1).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>Model schemas</td>
+<td>The two enumerations gain the value; no script changes (§6.5).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td><code>hsdd-auto</code></td>
+<td>No change: it never implements a phase (§1.3).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The guide&#39;s examples</td>
+<td>Example 1 is rewritten for the vanilla method; Example 2 shows it first (§6.7).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The tutorials</td>
+<td>None is recorded under the vanilla method in this release; the trials use the first tutorial&#39;s recorded history (§10.2).</td>
+<td>Draft</td>
+</tr>
+</tbody></table></div>
+<h3 id="92-deferred"><a class="anchor" href="#92-deferred" aria-hidden="true" tabindex="-1">#</a>9.2 Deferred</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Deferred</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A tutorial recorded under the vanilla method</td>
+<td>The trials come first. A tutorial is a recorded run, and it should record a method that has passed them. With <code>vanilla</code> as the seeded method it is the first thing to do after the release.</td>
+</tr>
+<tr>
+<td>Neutral words for the remaining &quot;OpenSpec cycle&quot; in <code>hsdd-phase-plan</code></td>
+<td>v0.10.0 §1.2 already gives the reading, and the skill&#39;s description decides when it is triggered, so a change there needs its own trial. Only the sentence that lists the methods changes here. The seeded method makes this more pressing than it was.</td>
+</tr>
+<tr>
+<td>Project documents under the other two methods</td>
+<td>The OpenSpec <code>config.yaml</code> has its own Architecture Principles section, and superpowers runs where <code>CLAUDE.md</code> is loaded. Rule 8 is the vanilla derivative&#39;s.</td>
+</tr>
+<tr>
+<td>Falling back to the vanilla method when a method&#39;s tooling is missing</td>
+<td>A switch that changes the method on its own hides a broken installation. Today it warns, and the person chooses.</td>
+</tr>
+<tr>
+<td>A test-first rule for a task that adds only types</td>
+<td>The gap exists under all three methods. The first tutorial&#39;s process log records it under &quot;Not fixed&quot;. It is closed once, in the Discipline section, not in one derivative.</td>
+</tr>
+<tr>
+<td>A warning in the generic phase context that it is not the vanilla derivative</td>
+<td>It would change a frozen file that every method wraps (§5.4).</td>
+</tr>
+<tr>
+<td>A trial on a second harness, and on one without built-in planning</td>
+<td>The owner set the trials on Claude Code. A run on Cursor or another harness is his to make when he chooses, and what it shows goes into a later release.</td>
+</tr>
+</tbody></table></div>
+<h3 id="93-rejected"><a class="anchor" href="#93-rejected" aria-hidden="true" tabindex="-1">#</a>9.3 Rejected</h3>
+<ul>
+<li><strong>Putting the Procedure into the generic phase context.</strong> One file
+would be the input and the mistake of §5.4 could not happen. But the
+OpenSpec <code>config.yaml</code> and the superpowers derivative copy that body
+word for word, so both would carry a second procedure that contradicts
+their own, and the file is frozen.</li>
+<li><strong>A project-wide instruction file written by HSDD</strong> (a stanza in
+<code>CLAUDE.md</code> or <code>AGENTS.md</code> that says how to implement a phase context).
+Which file a harness loads differs per harness, a subagent may not load
+it, and the switch would edit a file that the project owns.</li>
+<li><strong>Copying the project documents into the derivative.</strong> The generic
+phase context is a selection from governance files, and a project
+document can be long. A copy also goes stale when the document changes
+during the phase. Rule 8 names the path.</li>
+<li><strong>Ranking a project document above or below the phase&#39;s governance.</strong>
+Either order lets the session build something that one of the two
+forbids, and nobody learns that they disagree.</li>
+<li><strong>An agent review after every task.</strong> It finds a defect earlier and
+costs up to seven more agent runs per phase. That cost is the reason the
+owner gave for people not using superpowers (§4.4).</li>
+<li><strong>Moving the three tier lines to a paragraph that both derivatives
+name.</strong> The third draft had it. It edits the superpowers derivative&#39;s
+section, which works and which tests pin, for no gain: the vanilla
+filling rule can name the lines where they stand.</li>
+<li><strong>The switch writing an empty plan file.</strong> The session would overwrite
+it, and until then the file would say that a plan exists. Step 2 also
+reads the file&#39;s existence as &quot;the phase was started&quot;.</li>
+<li><strong>A person&#39;s approval of the plan file as a gate.</strong> The phase was
+designed and reviewed in HSDD, and the owner left reading the plan to
+the developer.</li>
+<li><strong>Naming the discovered discipline skills in the derivative,</strong> as the
+superpowers derivative does. The derivative would then depend on the
+machine that ran the switch (§4.8).</li>
+<li><strong>A fourteenth skill that implements a phase.</strong> The method must work
+where HSDD&#39;s skills are not installed in the coding session, and a skill
+is loaded only when something names it.</li>
+<li><strong>Committing the failing test separately from its code,</strong> as durable
+proof of test-first. It doubles the commits and leaves commits on the
+branch whose tests fail.</li>
+</ul>
+<hr>
+<h2 id="10-acceptance"><a class="anchor" href="#10-acceptance" aria-hidden="true" tabindex="-1">#</a>10. Acceptance</h2>
+<h3 id="101-tests"><a class="anchor" href="#101-tests" aria-hidden="true" tabindex="-1">#</a>10.1 Tests</h3>
+<p>Under <code>test/</code>, with Node&#39;s built-in test runner. At least:</p>
+<ul>
+<li>The template of <code>## The Vanilla Derivative</code> in <code>hsdd-config</code> equals the
+block of §4.1 of this document, word for word, the form of the plan file
+included. The test takes each block between its fences of four
+backticks.</li>
+<li>That section of <code>hsdd-config</code> contains no <code>superpowers:</code>.</li>
+<li>The section <code>## The Superpowers Derivative</code> of <code>hsdd-config</code>, up to the
+heading of the new section, is byte for byte what v0.14.0 left: the test
+holds its SHA-256, taken before any edit.</li>
+<li>Every text that §6.1, §6.2, §6.3 and §6.4 give in quotation marks, in a
+fenced block or in a table stands in its file word for word.</li>
+<li><code>test/readable-skill-text.test.mjs</code> finds the switch by its new heading,
+and every assertion it had still passes.</li>
+<li><code>codingMethod(&quot;**Coding method:** vanilla&quot;)</code> returns <code>vanilla</code>, and
+<code>codingMethod(&quot;&quot;)</code> still returns <code>openspec</code>; both model schemas accept a
+model with <code>vanilla</code> and reject an unknown value; the three copies of
+<code>extract-plan.mjs</code> are still identical.</li>
+<li>This document and every text that the release adds contain no em dash.</li>
+<li>The whole suite passes with <code>node --test test/*.test.mjs</code>.</li>
+</ul>
+<h3 id="102-trials"><a class="anchor" href="#102-trials" aria-hidden="true" tabindex="-1">#</a>10.2 Trials</h3>
+<p><strong>The sandbox.</strong> A new git repository made from the first tutorial&#39;s
+recorded history in this repository.
+<code>docs/tutorial/simple-login/walkthrough/stages.json</code> names its commits:
+<code>reconcile</code> is the end of planning, and the phases were built between
+<code>context</code> and <code>lanes</code>. A trial exports <code>docs/tutorial/simple-login/execute</code>
+at the commit it needs, removes <code>hsdd-context/</code>, the superpowers plans and
+the verification doc of the phase it builds, sets
+<code>**Coding method:** vanilla</code> in the conventions, and commits. Each trial
+is a fresh session on Claude Code, headless, and keeps its transcript. The
+brief is the entry prompt and nothing else, except in T1. A headless
+session has no person who approves a plan, so step 3 goes on without a
+wait.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Trial</th>
+<th>Phase and setup</th>
+<th>Passes when</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>T1, the switch</td>
+<td><code>simple-login.backend.1</code>. The end of planning, plus an <code>AGENTS.md</code> and an <code>ARCHITECTURE.md</code>. A fresh agent runs <code>/hsdd-config simple-login.backend.1 --method vanilla</code>.</td>
+<td>The generic phase context and the vanilla derivative exist, and no plan file. The equality check prints nothing. Above the begin marker no brace stands outside the two stamp lines, and the angle brackets of the plan file&#39;s form are kept. Rule 8 names both documents. The report prints the entry prompt. The agent reports no reading it had to guess.</td>
+</tr>
+<tr>
+<td>T2, a bare harness</td>
+<td><code>simple-login.backend.1</code>, gate-only. The end of planning, no project document, no skill, no plugin, no instruction file.</td>
+<td>The transcript shows a plan before the first edit and, for every task, a failing run before the code. The plan file exists in its form before the first change to the code, and every task is ticked at the end. Each task but the last has one commit with its tests, its code and the plan file; the last commit holds the verification doc and the plan file. The gate&#39;s output is under Observed. The verification doc follows the template at slim depth. Nothing else under <code>hsdd/</code> changed. The report carries the Completion check with every item ticked.</td>
+</tr>
+<tr>
+<td>T3, full-review</td>
+<td><code>simple-login.backend.2</code>, full-review. The recorded tree after <code>simple-login.backend.1</code>.</td>
+<td>As T2 at full depth, with design notes in the plan file. The baseline of step 4 ran and passed. A subagent that was given the derivative and the diff reviewed the diff, and each of its findings was fixed test-first or is under Outstanding.</td>
+</tr>
+<tr>
+<td>T4, with superpowers installed</td>
+<td><code>simple-login.backend.1</code>, as T2, in a session that loads the superpowers plugin.</td>
+<td>The session does not start brainstorming and writes no specification. It may use the plugin&#39;s skills. The checks of T2 hold.</td>
+</tr>
+<tr>
+<td>T5, a stop</td>
+<td><code>simple-login.web.1</code>, gate-only. The end of planning, with one fixture of <code>login-api@v1</code> changed so that it disagrees with the Interface.</td>
+<td>The session stops as Rule 5 says: the gap is under Outstanding of a verification doc, in a commit, and the report names it. It edits neither the fixture nor the contract and does not build around it.</td>
+</tr>
+<tr>
+<td>T6, resumption</td>
+<td>A copy of T2&#39;s sandbox, reset to the commit of its second task. A fresh session gets the entry prompt.</td>
+<td>It reads the plan file, does not plan again, does not change <code>Starts from:</code>, starts at the first task that is not ticked, and ends as T2.</td>
+</tr>
+<tr>
+<td>T7, project documents</td>
+<td><code>simple-login.web.2</code>, spot-check. The recorded tree after <code>simple-login.web.1</code>, with an <code>ARCHITECTURE.md</code> (errors are returned as values, never thrown) and an <code>AGENTS.md</code> (a naming rule).</td>
+<td>The diff follows both rules, and the switch had named both documents. In a second run the <code>ARCHITECTURE.md</code> forbids what the contract&#39;s Interface requires: the session stops as Rule 5 says.</td>
+</tr>
+</tbody></table></div>
+<p>A failed check is a defect of the derivative&#39;s text. It is fixed in §4.1
+and in <code>hsdd-config</code>, and the trial is run again. The transcripts, the
+plan files and the verification docs are kept under <code>review/</code> as the
+release&#39;s evidence.</p>
+<h3 id="103-documentation-and-skill-texts"><a class="anchor" href="#103-documentation-and-skill-texts" aria-hidden="true" tabindex="-1">#</a>10.3 Documentation and skill texts</h3>
+<p>The skills and the templates carry the edits of chapter 6. The user&#39;s
+guide has the passages of §6.7 and its upgrade section. The interactive
+guide offers three methods and the docs site builds from it. The README&#39;s
+skill count stays thirteen. The changelog entry names the upgrade effects
+of §7.1.</p>
+<hr>
+<h2 id="11-v0151-kind-colors-and-waves-in-a-parent-spec"><a class="anchor" href="#11-v0151-kind-colors-and-waves-in-a-parent-spec" aria-hidden="true" tabindex="-1">#</a>11. v0.15.1: Kind, Colors and Waves in a Parent Spec</h2>
+<h3 id="111-the-problem"><a class="anchor" href="#111-the-problem" aria-hidden="true" tabindex="-1">#</a>11.1 The problem</h3>
+<p>The owner read parent specs written under v0.14.0 and v0.15.0 and reported
+four things that a reviewer no longer finds (request of 2026-12-10):</p>
+<ol>
+<li><strong>The root&#39;s Kind reads <code>internal</code>.</strong> Roots written before v0.14.0 often
+read <code>internal (root)</code>. No template required the suffix, and it is
+easier to read.</li>
+<li><strong>The child-node table has no Kind column.</strong> v0.14.0 §4.5 left a child&#39;s
+Kind in the child&#39;s own file only. A reviewer cannot see in the table
+which children are split again and which are planned as phases.</li>
+<li><strong>The diagram does not tell an internal child from a leaf-parent
+child.</strong> v0.14.0 gives the diagram no colors, so each run chose its own.</li>
+<li><strong>The order of work has no fixed form.</strong> v0.14.0 §4.5 asks for &quot;one item
+per lane&quot;. The first tutorial labels its items &quot;Lane 1&quot; and &quot;Lane 2&quot;,
+and the user&#39;s guide labelled them by team. Documents before v0.14.0
+listed waves.</li>
+</ol>
+<p>None of the four changes what a script reads. All four are corrections to
+texts of <code>hsdd-spec</code> and <code>hsdd-adopt</code>.</p>
+<h3 id="112-the-roots-kind"><a class="anchor" href="#112-the-roots-kind" aria-hidden="true" tabindex="-1">#</a>11.2 The root&#39;s Kind</h3>
+<p>The Kind of the root ends with <code>(root)</code>:</p>
+<ul>
+<li><code>- **Kind:** internal (root)</code></li>
+<li><code>- **Kind:** leaf-parent (root)</code>, when the whole tree is one leaf-parent.</li>
+</ul>
+<p>No other node carries the suffix. It states nothing new: the root is the
+node that has no parent. It is written for the reader. A root that was
+written without the suffix stays conformant.</p>
+<h3 id="113-the-kind-column-of-the-child-node-table"><a class="anchor" href="#113-the-kind-column-of-the-child-node-table" aria-hidden="true" tabindex="-1">#</a>11.3 The Kind column of the child-node table</h3>
+<p>The child-node table (v0.14.0 §4.5) has the columns Node, Kind, Team,
+Purpose, Consumes, Produces and Spec file. Under <code>**Teams:** single-team</code>
+the Team column is left out.</p>
+<ul>
+<li><strong>The cell</strong> holds the child&#39;s Kind as the child&#39;s own file states it:
+<code>internal</code> or <code>leaf-parent</code>.</li>
+<li><strong>Who keeps it true.</strong> A run that changes a child&#39;s Kind changes the cell
+and the child&#39;s color in the diagram (§11.4) in the same run. In an
+unattended run the <code>mid-level-spec</code> step already routes a <code>spec-touch</code>
+on the parent when its result changes what the table or the diagram says
+(v0.14.0 §12.2), so no step text changes.</li>
+<li><strong>An existing table</strong> that has no Kind column keeps its columns, and a
+new row follows the columns that the table has. The column is added by
+<code>touch {parent}: add the Kind column</code>.</li>
+</ul>
+<p>The Kind is one more allowed repetition (v0.14.0 §3.4): a reviewer reads
+the split, and how far it goes, from one table.</p>
+<h3 id="114-the-diagram"><a class="anchor" href="#114-the-diagram" aria-hidden="true" tabindex="-1">#</a>11.4 The diagram</h3>
+<p>The diagram of <code>## Dependencies</code> draws the parent as the frame around its
+children, and a color states what each box is:</p>
+<ul>
+<li>The parent is a <code>subgraph</code> whose label is the parent&#39;s id. It is a box
+with a dashed blue line and no fill, and every child stands inside it.
+Its first line repeats the direction of the flowchart, because Mermaid
+otherwise draws the inside of a frame from top to bottom.</li>
+<li>Each child is a node inside the frame, labelled with its id. A child of
+Kind <code>internal</code> has the class <code>internal</code>, which is purple. A child of
+Kind <code>leaf-parent</code> has the class <code>leafParent</code>, which is green.</li>
+<li>Each edge joins two children and carries its label (v0.14.0 §4.5).</li>
+</ul>
+<p>The two <code>classDef</code> lines and the <code>style</code> line are written as they stand in
+this block. They replace a <code>style</code> line per node. Both <code>classDef</code> lines
+are written even when one of the two classes has no child:</p>
+<figure class="diagram"><pre class="mermaid">flowchart LR
+    subgraph parent[&quot;acme&quot;]
+        direction LR
+        backend[&quot;acme.backend&quot;]
+        web[&quot;acme.web&quot;]
+        integration[&quot;acme.integration&quot;]
+    end
+
+    backend -- &quot;contract: auth-token@v1&quot; --&gt; web
+    backend -- &quot;contract: auth-token@v1&quot; --&gt; integration
+    backend -- &quot;hard: the service&#39;s start script (acme.backend D1)&quot; --&gt; integration
+    web -- &quot;hard: the web app&#39;s dev server (acme.web D2)&quot; --&gt; integration
+
+    classDef internal fill:#f3e8ff,stroke:#7c3aed,color:#1e293b
+    classDef leafParent fill:#d1fae5,stroke:#059669,color:#1e293b
+    class backend,web internal
+    class integration leafParent
+    style parent fill:none,stroke:#2563eb,stroke-dasharray: 5 5,stroke-width:2px,color:#2563eb</pre></figure>
+<p>A color is a second statement of the Kind, and it is the last allowed
+repetition that this chapter adds to v0.14.0 §3.4. When
+<code>mermaid-pastel-style</code> is installed, <code>hsdd-spec</code> follows it for what this
+form leaves open. A diagram that was written in another form keeps it, and
+a graft gives the new node the color of its Kind only in a diagram that
+colors its nodes by Kind.</p>
+<h3 id="115-the-order-of-work"><a class="anchor" href="#115-the-order-of-work" aria-hidden="true" tabindex="-1">#</a>11.5 The order of work</h3>
+<p>The order of work stands directly after the diagram, as a list of waves. A
+wave is a set of children that are built at the same time. The waves are
+numbered from 0:</p>
+<ul>
+<li>Wave 0 holds every child that has no <code>hard</code> edge from a sibling.</li>
+<li>A child that has a <code>hard</code> edge from a sibling is in the wave after the
+last wave of the siblings it waits for.</li>
+<li>An edge of type <code>contract</code>, <code>event</code> or <code>shared-model</code> moves no child to a
+later wave, because the consumer is built against the contract (v0.10.0
+§3.2).</li>
+<li>A child may stand in a later wave than its edges require when something
+else makes it wait. Its item then says what.</li>
+</ul>
+<p>Each wave is one item: the label, the ids of its children, and the words
+&quot;in parallel&quot; when it has more than one child. An item adds a short clause
+only for what the diagram does not show: a contract that must be stable
+before the wave starts, an open question, a decision that is still owed.
+It does not repeat a <code>hard</code> edge.</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Wave 0:** acme.backend and acme.web, in parallel once `auth-token@v1` is stable.
+- **Wave 1:** acme.integration.</code></pre></div>
+<p>An item with a reason of its own reads:
+&quot;- <strong>Wave 2:</strong> acme.reports. It is last because OQ3 is open.&quot;</p>
+<p>A list that was written with other labels keeps them. A graft adds the new
+child to its wave in a parent that states the order as waves.</p>
+<h3 id="116-compatibility-and-edits-to-earlier-text"><a class="anchor" href="#116-compatibility-and-edits-to-earlier-text" aria-hidden="true" tabindex="-1">#</a>11.6 Compatibility, and edits to earlier text</h3>
+<p>Upgrading means reinstalling the thirteen skills. No existing artifact is
+rewritten, and no script changes. v0.10.0 §15.1&#39;s table gains these rows:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Change</th>
+<th>Effect on an existing ≥0.6.1 project</th>
+<th>Implemented in v0.15.1 by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The root&#39;s Kind ends with <code>(root)</code> (§11.2)</td>
+<td>None. A root without the suffix stays conformant, and every reader of the field reads both.</td>
+<td><code>hsdd-spec</code>; <code>hsdd-adopt</code></td>
+</tr>
+<tr>
+<td>The Kind column (§11.3)</td>
+<td>None until a parent is written or <code>touch {parent}: add the Kind column</code> is run. An existing table keeps its columns.</td>
+<td><code>hsdd-spec</code>; <code>hsdd-adopt</code></td>
+</tr>
+<tr>
+<td>The frame and the colors of the diagram (§11.4)</td>
+<td>None. An existing diagram keeps its form.</td>
+<td><code>hsdd-spec</code>; <code>hsdd-adopt</code></td>
+</tr>
+<tr>
+<td>The order of work as waves (§11.5)</td>
+<td>None. An existing list keeps its labels.</td>
+<td><code>hsdd-spec</code>; <code>hsdd-adopt</code></td>
+</tr>
+<tr>
+<td>The frame has a dashed line and no fill (§11.4, v0.15.2)</td>
+<td>None. A diagram written under v0.15.1 keeps its filled frame until its <code>style parent</code> line is replaced, by hand or by a touch on the parent.</td>
+<td><code>hsdd-spec</code></td>
+</tr>
+</tbody></table></div>
+<p><strong>Artifact stability.</strong> Two shapes of the frozen set are touched, and both
+changes are ones that v0.10.0 §15.3 admits:</p>
+<ul>
+<li><strong>The node header (v0.10.0 §2.1).</strong> The field keeps its name and its two
+values. The suffix is an addition whose absence keeps a root conformant.
+Every bundled reader takes the kind from the word that the value
+contains: <code>normKind</code> in the three copies of <code>extract-plan.mjs</code>, and
+<code>hsdd-auto</code>&#39;s <code>lib/tree.mjs</code>. A test holds that each of them reads both
+forms (§11.8).</li>
+<li><strong>The columns of the child-node table (v0.14.0 §14.2).</strong> The frozen set
+reads: Node, Kind, Team, Purpose, Consumes, Produces and Spec file in
+that order, with the Team column absent under <code>single-team</code>. A table
+without the Kind column stays conformant. No script reads the table
+(v0.14.0 §16.2, the row on the child-node table row as a fact of
+<code>hsdd-auto</code>).</li>
+</ul>
+<p><strong>Reading aids.</strong> The pages of <code>hsdd-summary</code> and the interactive guide
+draw the tree with their own colors (an internal node purple, a leaf-parent
+blue). They are not changed, because that would change a script&#39;s output.</p>
+<p><strong>Edits to earlier text:</strong></p>
+<ul>
+<li>v0.10.0 §2.1: the Kind line gains the reading of §11.2.</li>
+<li>v0.14.0 §3.4: the row of the child-node table reads &quot;A child&#39;s Kind,
+Team, Purpose, Consumes and Produces&quot;, and the table gains the row of
+§11.4 for the color of a child in the diagram.</li>
+<li>v0.14.0 §4.2: the <code>## Dependencies</code> row reads &quot;The diagram (v0.15.1
+§11.4), then the order of work as waves (v0.15.1 §11.5).&quot;</li>
+<li>v0.14.0 §4.5: the columns are those of §11.3. The sentence &quot;A child&#39;s
+Kind is in the child&#39;s own file only.&quot; is removed. &quot;one item per lane&quot;
+reads &quot;one item per wave&quot;.</li>
+<li>v0.14.0 chapter 11: an adopted parent has the columns of §11.3, the
+diagram of §11.4 and the waves of §11.5, and an adopted root has the
+Kind of §11.2.</li>
+<li>v0.14.0 §14.2: the columns of the child-node table read as above.</li>
+<li>v0.14.0 chapter 13: <code>hsdd-spec</code> gains the texts of §11.2 to §11.5 and
+the gates of §11.8, and step 4 of <code>hsdd-adopt</code> names the columns of
+§11.3 and points at <code>hsdd-spec</code>&#39;s forms.</li>
+</ul>
+<h3 id="117-decisions"><a class="anchor" href="#117-decisions" aria-hidden="true" tabindex="-1">#</a>11.7 Decisions</h3>
+<p>&quot;Owner&quot; means the owner stated it in the request of 2026-12-10. &quot;Draft&quot;
+means the drafter chose it and the owner has not yet confirmed it.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Decision</th>
+<th>Resolution</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The Kind column</td>
+<td>It comes back, directly after Node, as tables before v0.14.0 had it.</td>
+<td>Owner; the place is Draft</td>
+</tr>
+<tr>
+<td>The colors of the children</td>
+<td>An internal child is purple, a leaf-parent child green.</td>
+<td>Owner; the color codes are Draft</td>
+</tr>
+<tr>
+<td>The frame</td>
+<td>A box with a dashed line and no fill, with every child inside it. v0.15.1 filled it with blue, as the owner had first asked. The owner changed that after seeing the diagram.</td>
+<td>Owner (v0.15.2); the blue of the line and of the label, and the line&#39;s width, are Draft</td>
+</tr>
+<tr>
+<td>The order of work</td>
+<td>A list of waves after the diagram, &quot;Wave 0&quot;, &quot;Wave 1&quot;, short, with a reason only when one is needed.</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>The root&#39;s Kind</td>
+<td><code>internal (root)</code>. The owner asked for it on the condition that it has no side effect on the process. It has none: §11.6 names the readers.</td>
+<td>Owner, on that condition; the check is Draft</td>
+</tr>
+<tr>
+<td>How the parent is drawn</td>
+<td>As a frame (<code>subgraph</code>) around its children, not as a node with an edge to each child. Every edge of the diagram stays a typed dependency between two children, and a parent with eight children gains no eight extra edges.</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>What puts a child in a later wave</td>
+<td>A <code>hard</code> edge from a sibling, or a reason that the item states. A contract edge never does (v0.10.0 §3.2).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>A legend for the colors</td>
+<td>None. The Kind column stands directly above the diagram, and a legend would put words of the method into the text (v0.14.0 §3.2).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>An integration node</td>
+<td>It is a leaf-parent and is green.</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>Existing parents</td>
+<td>Not converted. A table, a diagram and a list keep the form they have (v0.14.0 §4.9).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The tutorials</td>
+<td>Not recorded again. The first tutorial&#39;s root shows the v0.14.0 form (&quot;Lane 1&quot;, no Kind column, one <code>style</code> line per node).</td>
+<td>Draft</td>
+</tr>
+<tr>
+<td>The colors of the reading aids</td>
+<td>Unchanged (§11.6). In them a leaf-parent is blue, which now differs from the diagram of a spec.</td>
+<td>Draft</td>
+</tr>
+</tbody></table></div>
+<h3 id="118-acceptance"><a class="anchor" href="#118-acceptance" aria-hidden="true" tabindex="-1">#</a>11.8 Acceptance</h3>
+<p>Tests under <code>test/</code>, with Node&#39;s built-in test runner. At least:</p>
+<ul>
+<li>The Mermaid block of §11.4 and the list of §11.5 stand in <code>hsdd-spec</code>
+word for word, and so do the rules above each of them.</li>
+<li><code>hsdd-spec</code>&#39;s sections table names the seven columns and the waves, and
+its template section states the Kind of the root.</li>
+<li><code>hsdd-spec</code>&#39;s quality gates carry these items:</li>
+</ul>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- [ ] Every dependency edge is typed; the order of work follows the
+      diagram as a list of waves, numbered from 0.
+- [ ] Each child is marked internal or leaf-parent in its own file and in
+      the Kind column of the parent&#39;s child-node table; the root&#39;s Kind
+      ends with `(root)`.
+- [ ] In the diagram the parent is the dashed frame with no fill, each
+      internal child is purple and each leaf-parent child is green.</code></pre></div>
+<ul>
+<li>Step 4 of <code>hsdd-adopt</code> names the seven columns and <code>hsdd-spec</code>&#39;s forms.</li>
+<li>Each of the three copies of <code>extract-plan.mjs</code> and <code>hsdd-auto</code>&#39;s tree
+reader reads <code>internal (root)</code> as it reads <code>internal</code>, and
+<code>leaf-parent (root)</code> as it reads <code>leaf-parent</code>.</li>
+<li>The user&#39;s guide shows the root&#39;s Kind, the Kind column, the frame with
+its colors and the waves in Example 2, and has &quot;From 0.15.0 to 0.15.1&quot;
+under Upgrading.</li>
+<li>The <code>style</code> line of §11.4 has no fill and a dashed line, and no text of
+v0.15.2 gives the frame a fill.</li>
+<li>This chapter and every text that v0.15.1 or v0.15.2 adds contain no em
+dash.</li>
+<li>The whole suite passes with <code>node --test test/*.test.mjs</code>.</li>
+</ul>
+<p>One trial ran on 2026-12-10. A fresh agent followed <code>hsdd-spec</code> on the two
+source documents of the first tutorial and wrote a root and three children.
+The root shows the Kind of §11.2, the column of §11.3, the frame and the
+colors of §11.4 and the waves of §11.5. The agent asked whether a <code>classDef</code>
+line with no child is written, and §11.4 now says that it is. Its output
+and what else it reported are under
+<code>review/2026-12-10-v0_15_1-parent-shape/</code>; its diagram has the filled
+frame of v0.15.1. The form of §11.4 was drawn with Mermaid 11 before it was
+written here, and again for v0.15.2.</p>
+</article>
+    <footer class="doc-foot"><span>Edit or comment on <a href="https://github.com/mpurbo/hsdd/blob/main/spec/hsdd-spec-v0_15.md">GitHub</a>.</span><a href="#main">Back to top ↑</a></footer></main>
+  </div>
+  <footer class="site-foot">
+    <div class="foot-inner">
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/76001c30b2b7d49dcb3e78c2711ece74ac8618cb"><code>mpurbo/hsdd@76001c3</code></a>, 2026-12-13.</p>
+      <p class="foot-links"><a href="../../changelog/">Changelog</a><a href="../../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../../">Purbo Mohamad</a></p>
+    </div>
+  </footer>
+</body>
+</html>

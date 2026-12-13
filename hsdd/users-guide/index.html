@@ -38,7 +38,7 @@
     </div>
   </header>
   <div class="shell has-toc">
-    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe-before-the-first-spec" data-id="estimating-in-pe-before-the-first-spec">Estimating in PE before the first spec</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
     <main id="main" tabindex="-1"><header class="doc-head">
       <p class="eyebrow">User's guide</p>
       <h1>HSDD User&#39;s Guide</h1>
@@ -92,14 +92,20 @@ a real repository.</p>
 </tr>
 </tbody></table></div>
 <h2 id="before-you-start"><a class="anchor" href="#before-you-start" aria-hidden="true" tabindex="-1">#</a>Before you start</h2>
-<p>Install the thirteen skills (see the <a href="../">README</a>) and, ideally,
-<a href="https://github.com/obra/superpowers" rel="noopener">Obra&#39;s superpowers</a> plugin. HSDD
+<p>Install the thirteen skills (see the <a href="../">README</a>). They are all
+you need. A new project builds each phase with the vanilla method, which
+needs only a coding agent that can read and edit files, run commands and
+use git. OpenSpec and superpowers are two other coding methods that you can
+choose instead. OpenSpec needs the OpenSpec CLI. Superpowers needs
+<a href="https://github.com/obra/superpowers" rel="noopener">Obra&#39;s superpowers</a> plugin; HSDD
 composes with its test-driven development, verification and code-review
-skills instead of re-implementing them. The HSDD loop, in one line:</p>
+skills instead of re-implementing them.
+<a href="#step-5-configure-and-switch-phase-context">Example 2, Step 5</a> compares
+the three. The HSDD loop, in one line:</p>
 <blockquote>
 <p>decompose -&gt; contract -&gt; phase-plan (parallel across leaf-parents) -&gt;
-reconcile -&gt; configure -&gt; one coding cycle per phase (OpenSpec or
-superpowers) -&gt; human review -&gt; repeat.</p>
+reconcile -&gt; configure -&gt; one coding cycle per phase (the vanilla method,
+OpenSpec or superpowers) -&gt; human review -&gt; repeat.</p>
 </blockquote>
 <p>One principle is worth taking in early: <strong>depth and ceremony are costs.</strong>
 Use exactly as many levels and artifacts as the system needs, and no more.
@@ -145,9 +151,12 @@ flowchart TB
     style h_cyc fill:#dbeafe,stroke:#2563eb,color:#1e293b
     style h_sys fill:#d1fae5,stroke:#059669,color:#1e293b</pre></figure>
 <p>The OpenSpec cycle itself is unchanged. HSDD only decides what each cycle sees and
-in what order cycles run. The same holds for superpowers, the other coding method:
-HSDD writes the phase context, and the method&#39;s own skills plan and build the phase
-(Example 2, Step 5).</p>
+in what order cycles run. The same holds for the two other coding methods, the
+vanilla method and superpowers: HSDD writes the phase context, and the method plans
+and builds the phase. Under the vanilla method one coding session does it from one
+file that HSDD writes (<a href="#step-4-configure-run-review">Example 1, Step 4</a>); under
+superpowers the method&#39;s own skills do it
+(<a href="#step-5-configure-and-switch-phase-context">Example 2, Step 5</a>).</p>
 <h3 id="the-hsdd-workflow"><a class="anchor" href="#the-hsdd-workflow" aria-hidden="true" tabindex="-1">#</a>The HSDD workflow</h3>
 <p>The one-line loop above, drawn out. Planning is done once per node and rarely
 rewritten. Execution repeats once per phase: switch the context, run the cycle,
@@ -172,7 +181,7 @@ flowchart TD
     subgraph exec [&quot;Execute (mechanism): one loop per phase&quot;]
         direction TB
         config[&quot;hsdd-config&lt;br/&gt;inject phase + consumed contracts only&quot;]
-        cycle[&quot;OpenSpec cycle&lt;br/&gt;new -&gt; design -&gt; tasks -&gt; apply -&gt; archive&quot;]
+        cycle[&quot;Coding cycle&lt;br/&gt;vanilla, OpenSpec or superpowers&quot;]
         verify[&quot;Verification doc&lt;br/&gt;hsdd/verify/{phase-id}.verification.md&quot;]
         gate{&quot;Human review&lt;br/&gt;+ manual verify&quot;}
         config --&gt; cycle --&gt; verify --&gt; gate
@@ -237,9 +246,10 @@ tier interacts with the review sitting and the sizing floor, and chapter 10
 for the tier-scaled artifact profile.</p>
 <h3 id="where-everything-lives"><a class="anchor" href="#where-everything-lives" aria-hidden="true" tabindex="-1">#</a>Where everything lives</h3>
 <p>Every HSDD artifact lives under one root directory, <code>hsdd/</code>, with singular
-directory names; only OpenSpec&#39;s own files and the per-phase contexts stay
-outside it. This is the default layout the skills emit (override it in
-<code>hsdd/conventions.md</code>; spec §14.1 has the full tree):</p>
+directory names; only OpenSpec&#39;s own files, the per-phase contexts and the
+plan files of the vanilla method stay outside it. This is the default
+layout the skills emit (override it in <code>hsdd/conventions.md</code>; spec §14.1
+has the full tree):</p>
 <div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">hsdd/conventions.md                        naming, layout, and process conventions
 hsdd/spec/{node-id}.md                     node specs and phase plans
 hsdd/verify/{phase-id}.verification.md     per-phase verification docs
@@ -257,18 +267,25 @@ hsdd/summary/                              optional reading aids (hsdd-summary):
 hsdd/auto/, hsdd/judgement/                an unattended run&#39;s records and its decision ledger (hsdd-auto)
 openspec/                                  config.yaml + one change per phase (OpenSpec method)
 hsdd-context/{phase-id}.md                 generic phase context, written by /hsdd-phase before each phase
+hsdd-context/vanilla/{phase-id}.md         the same context with the Procedure and the Rules, for one coding session (vanilla method)
+hsdd-context/vanilla/{phase-id}.plan.md    the plan file, written by the coding session and ticked task by task (vanilla method)
 hsdd-context/superpowers/{phase-id}.md     the same context as a spec for superpowers&#39; writing-plans (superpowers method)</code></pre></div>
-<p><strong>Where to run <code>openspec init</code>:</strong> once, at the repo root (the directory that
-holds <code>hsdd/</code>). One HSDD tree has one OpenSpec project. Every phase, across
-every node, is a change under that single <code>openspec/changes/</code>; phases are
-kept apart by the per-phase context switch (<code>hsdd-config</code>), not by separate
-projects. A project on the superpowers method has no OpenSpec project to
-initialize.</p>
+<p>The files under <code>hsdd-context/</code> live in the implementation repo and are
+committed on the phase&#39;s branch. The plan file is the only one that the
+coding session writes; the phase switch never writes it.</p>
+<p><strong>Where to run <code>openspec init</code>:</strong> only a project on the OpenSpec method runs
+it, once, at the repo root (the directory that holds <code>hsdd/</code>). One HSDD tree
+has one OpenSpec project. Every phase, across every node, is a change under
+that single <code>openspec/changes/</code>; phases are kept apart by the per-phase
+context switch (<code>hsdd-config</code>), not by separate projects. A project on the
+vanilla method or the superpowers method has no OpenSpec project to
+initialize: the vanilla method needs only a coding agent, and superpowers
+needs its plugin.</p>
 <p>When the code lives in several repositories, the tree still has one home.
 The standalone-spec-repo profile keeps one HSDD tree in its own repo,
-mounted at <code>hsdd/</code> in each implementation repo, and <code>openspec init</code> runs
-once per implementation repo. Never give a second repo its own
-<code>hsdd/spec/</code>; one project has one tree (see
+mounted at <code>hsdd/</code> in each implementation repo. On the OpenSpec method,
+<code>openspec init</code> runs once per implementation repo. Never give a second
+repo its own <code>hsdd/spec/</code>; one project has one tree (see
 <a href="#multi-repo-projects">Multi-repo projects</a>).</p>
 <hr>
 <h2 id="example-1-a-simple-project-single-level"><a class="anchor" href="#example-1-a-simple-project-single-level" aria-hidden="true" tabindex="-1">#</a>Example 1: A simple project (single level)</h2>
@@ -292,7 +309,7 @@ and Assumptions, and a label with nothing to say is left out.
 <code>hsdd/spec/linkcheck.md</code>:</p>
 <div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># linkcheck: Broken Link Checker CLI
 
-- **Kind:** leaf-parent
+- **Kind:** leaf-parent (root)
 - **Purpose:** Crawls a site, checks every link it finds, and reports the broken ones.
 - **Owns:** the crawler, the link checker, the report, the command line
 - **Does not own:** fixing broken links
@@ -416,13 +433,308 @@ with a quick reconcile:</p>
 one node this takes a minute; the same step is what makes parallel planning
 safe in Example 2.</p>
 <h3 id="step-4-configure-run-review"><a class="anchor" href="#step-4-configure-run-review" aria-hidden="true" tabindex="-1">#</a>Step 4: Configure, run, review</h3>
-<div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;Set up OpenSpec config for this project.&quot;
-You: &quot;/hsdd-phase linkcheck.1&quot;      (switch context, then run the cycle)
-You: &quot;opsx: new ...&quot;                 (proposal -&gt; design -&gt; tasks -&gt; apply -&gt; archive)</code></pre></div>
-<p>At <code>apply</code>, the agent writes <code>hsdd/verify/linkcheck.1.verification.md</code>. Because
-phase 1 is <code>gate-only</code>, you confirm the gate passed and move on. Phase 3 (the HTTP
-checker) is <code>full-review</code>: you read the diff and run the manual verification
-before approving. Repeat for <code>.2</code>, <code>.3</code>, <code>.4</code>.</p>
+<p>Each phase is built by one coding cycle, and the project&#39;s coding method
+decides what that cycle is. A new project is seeded with the <strong>vanilla
+method</strong>, so this example uses it. Under the vanilla method, one coding
+session builds one phase from one file, with what the coding agent already
+has: its planning, its tools, and its skills when it has some. The method
+adds no tool of its own. It has four parts:</p>
+<ul>
+<li>the <strong>vanilla derivative</strong>, a file that the phase switch writes before
+the phase;</li>
+<li>a coding session that follows the derivative, started by a one-line
+<strong>entry prompt</strong>;</li>
+<li>the <strong>plan file</strong>, which the session writes before it changes any code;</li>
+<li>the <strong>verification doc</strong>, which the session writes last, as under the
+other methods.</li>
+</ul>
+<div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;Set up the vanilla method for this project.&quot;
+You: &quot;/hsdd-phase linkcheck.1&quot;                          (switch context)
+You: &quot;Implement hsdd-context/vanilla/linkcheck.1.md&quot;    (the entry prompt, in a coding session)</code></pre></div>
+<p>Setup runs once per project. Under the vanilla method it records the method
+and copies the verification-doc template; there is no OpenSpec config to
+write. The other two prompts are given once per phase.
+<a href="#step-5-configure-and-switch-phase-context">Example 2, Step 5</a> shows the
+other two methods, OpenSpec and superpowers, and how to choose between the
+three.</p>
+<h4 id="the-switch-writes-the-vanilla-derivative"><a class="anchor" href="#the-switch-writes-the-vanilla-derivative" aria-hidden="true" tabindex="-1">#</a>The switch writes the vanilla derivative</h4>
+<p><code>/hsdd-phase linkcheck.1</code> runs the phase switch of <code>hsdd-config</code>. It writes
+two files in the implementation repo: the generic phase context,
+<code>hsdd-context/linkcheck.1.md</code>, and the vanilla derivative,
+<code>hsdd-context/vanilla/linkcheck.1.md</code>. The derivative is the generic phase
+context, word for word, with the order of work and the rules added before
+it:</p>
+<ul>
+<li>a short header that tells the session how to proceed;</li>
+<li>a <strong>Procedure</strong> of nine steps, the order of work;</li>
+<li>a <strong>Plan check</strong>, which the session&#39;s plan must pass;</li>
+<li>the form of the <strong>plan file</strong>;</li>
+<li>the <strong>Rules</strong> that the phase context&#39;s Discipline section does not
+already state;</li>
+<li>a <strong>Completion check</strong>, which the session copies into its final report.</li>
+</ul>
+<p>The switch checks that the copy of the phase context in the derivative is
+equal to the generic file. Its report lists the files it wrote and prints
+the entry prompt.</p>
+<p>Here is part of a derivative from a real run. It is not from linkcheck: it
+is the first backend phase of the <a href="../tutorial/simple-login/">simple-login</a>
+project, a small login service in TypeScript, built again under the
+vanilla method in a trial on Claude Code. The phase,
+<code>simple-login.backend.1</code>, is <code>gate-only</code>, like <code>linkcheck.1</code>. The lines
+with <code>...</code> are shortened:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">&lt;!-- hsdd-derivative {&quot;method&quot;:&quot;vanilla&quot;,&quot;phase&quot;:&quot;simple-login.backend.1&quot;,&quot;spec&quot;:&quot;74616f0&quot;,&quot;date&quot;:&quot;2026-12-10&quot;} --&gt;
+# Current Phase: simple-login.backend.1 - Package, types and fixture rig
+
+&gt; Implement this phase by the Procedure below, under the Rules. The phase
+&gt; was designed and reviewed in HSDD: do not reopen its design, and write no
+&gt; new specification for it. The person who started this session asks for
+&gt; every step of the Procedure, its commits included, and chose the branch:
+&gt; commit on the branch the session starts on, and create or switch to no
+&gt; other. The Procedure and the Rules hold whatever tools and skills the
+&gt; session has. Never edit this file.
+
+## Procedure
+
+1. Read this whole file. Then read the project documents that Rule 8
+   names, and the code and the tests that the phase will change.
+2. If hsdd-context/vanilla/simple-login.backend.1.plan.md exists, a session started
+   this phase before. Do not plan again, and skip steps 3 and 4. ...
+3. Write the plan before any code. ...
+4. Before the first change to the code, write the commit the phase starts
+   from into the plan file. ...
+5. Build one task at a time. Write the task&#39;s test and run it. ...
+6. Read the diff of the whole phase, from the commit of step 4, against
+   the Goal and the Rules. ...
+7. Run the gate `cd backend &amp;&amp; npm run typecheck &amp;&amp; npm test` and keep its output. ...
+8. Do the last task. Write the verification doc that the Discipline
+   section names: ...
+9. Copy the Completion check below into the report and tick each item
+   that holds. ...
+
+## Plan check
+...
+
+## Plan file
+...
+
+## Rules
+
+The Discipline section below holds together with these.
+
+1. Review tier gate-only: no design discussion in the plan; slim verification doc.
+...
+
+## Completion check
+...
+
+&lt;!-- hsdd-phase-context:begin --&gt;
+# Current Phase: simple-login.backend.1 - Package, types and fixture rig
+...
+&lt;!-- hsdd-phase-context:end --&gt;</code></pre></div>
+<p>The header is what lets the entry prompt be so short. It tells the session
+not to reopen the design, that you ask for every step including the
+commits, and that it commits on the branch it starts on and makes no branch
+of its own.</p>
+<h4 id="start-the-session-with-the-entry-prompt"><a class="anchor" href="#start-the-session-with-the-entry-prompt" aria-hidden="true" tabindex="-1">#</a>Start the session with the entry prompt</h4>
+<p>Start a coding session in the implementation repo, on the branch where the
+phase is built (the conventions&#39; execution protocol says which), and give
+it the entry prompt:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">Implement hsdd-context/vanilla/linkcheck.1.md</code></pre></div>
+<p>Any wording that names the file and asks for the work is an entry prompt.
+The file carries everything else, so a longer prompt adds nothing. You may
+add an instruction of your own. It serves the Procedure and the Rules; it
+does not replace them.</p>
+<p><strong>Name the vanilla derivative, not the generic phase context.</strong> The prompt
+names <code>hsdd-context/vanilla/{phase-id}.md</code>, never <code>hsdd-context/{phase-id}.md</code>.
+A session that is given the generic phase context still has its Discipline
+section, so it knows the test-first rule, the governance freeze, the
+contract rules and the verification doc. But it has no Procedure, no Plan
+check, no plan file, no Rules and no Completion check. Nothing in the
+generic file can warn the session, because that file is the same for every
+method. Two things protect you: the switch&#39;s report prints the right
+prompt, so copy it from there; and at review, a phase with no plan file and
+a report with no Completion check tells you that the session was given the
+wrong file.</p>
+<h4 id="what-the-session-does"><a class="anchor" href="#what-the-session-does" aria-hidden="true" tabindex="-1">#</a>What the session does</h4>
+<p>The session follows the Procedure:</p>
+<ol>
+<li>It reads the whole derivative, then the project documents that Rule 8
+names, and the code and the tests that the phase will change.</li>
+<li>If the plan file already exists, an earlier session started this phase.
+The session does not plan again. It checks the plan file against the
+Plan check and continues at the first task that is not ticked.</li>
+<li>It writes the plan before any code. It uses the harness&#39;s built-in
+planning (a plan mode, a plan tool or a task list) when there is one,
+and changes the plan until the Plan check holds. If the harness asks you
+to approve the plan, the session waits for your answer. Then it saves
+the plan file.</li>
+<li>It writes the commit the phase starts from into the plan file and runs
+the tests that the node&#39;s code already has. If one fails, it stops: a
+phase starts from a passing tree.</li>
+<li>It builds one task at a time. It writes the task&#39;s test, runs it and
+sees it fail, writes the least code that makes it pass, ticks the task
+in the plan file and commits. Each task is one commit.</li>
+<li>It reads the diff of the whole phase against the Goal and the Rules. At
+<code>full-review</code> a second agent then reviews the same diff (the agent
+review, below). The session fixes each finding test-first, or keeps it
+for Outstanding in the verification doc, and commits the fixes in one
+commit.</li>
+<li>It runs the gate and keeps the output.</li>
+<li>It writes the verification doc, with the gate&#39;s output under Observed
+and the Sign-off left for you, and commits it with the plan file.</li>
+<li>It reports. The report has the Completion check with each item ticked,
+the commits, the gate&#39;s output, the paths of the plan file and the
+verification doc, and every Outstanding item and Learning.</li>
+</ol>
+<p>Every commit names the phase id. Every claim that a test passes or a task
+is done cites the command that was run and the output it printed.</p>
+<p>When the session must not go on, it <strong>stops</strong>: it writes what blocks the
+work under Outstanding in the verification doc, commits, reports, and does
+nothing more. It stops when a test fails before the first change, when the
+derivative contradicts itself or the code, when a project document
+contradicts the Rules or the phase context, when a Goal item cannot be
+built inside the Rules, and after three failed fixes of one failure. It
+never guesses. You settle a stop as under any method: a contract gap goes
+to the root through <code>hsdd-contract</code>, a plan gap through <code>hsdd-phase-plan</code>,
+and a gap in a project document to whoever owns that document. Then you
+run the switch again and give the same entry prompt. The new session finds
+the plan file and continues from it.</p>
+<p><strong>The agent review.</strong> At <code>full-review</code>, step 6 asks for an <strong>agent
+review</strong>: a second agent, one that did not write the code, reviews the
+whole diff of the phase once, against the derivative. The session starts
+it as a subagent or as a fresh session, and gives it the derivative and the
+diff and nothing else. An agent that wrote code tends to read that code as
+correct; an agent that did not write it reads it fresh. The agent review
+costs one more agent run per phase. It happens once, on the finished phase,
+and not after every task. A review after every task would find a mistake
+in an early task sooner, but it costs up to seven more agent runs per
+phase. That cost is a reason people give for not using the superpowers
+method, and the vanilla method is meant to be the cheap one. On a harness
+that can start no second agent, no agent review runs: the session reads
+the diff a second time itself and says so in its report, so that you know
+and can have a fresh session review the diff. At <code>gate-only</code> and <code>spot-check</code> there
+is no agent review, and step 6 is the session&#39;s own reading of the diff.
+The agent review is not the human review: you still review the phase at
+its tier and sign the verification doc.</p>
+<p>In the real run, a Claude Code session was given the entry prompt alone,
+with no other instruction. The backend had no code yet, so there were no
+tests to run before the first change. The session wrote the plan file and
+committed it, then built three tasks. Each task&#39;s test failed first because
+the module it tests did not exist yet
+(<code>Cannot find module &#39;../src/fixtures.ts&#39;</code>), and each task ended in its own
+commit. The phase&#39;s commits, newest first:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">119f8f1 simple-login.backend.1: verification doc
+8dfc5fc simple-login.backend.1: types and interfaces
+4bb5ab1 simple-login.backend.1: schema check and fixture root test
+d0a3726 simple-login.backend.1: backend package and fixture loader
+142534e simple-login.backend.1: plan</code></pre></div>
+<h4 id="the-plan-file"><a class="anchor" href="#the-plan-file" aria-hidden="true" tabindex="-1">#</a>The plan file</h4>
+<p>The session saves its plan as <code>hsdd-context/vanilla/{phase-id}.plan.md</code>,
+after the Plan check passes and before the first change to the code. The
+form is fixed and short: the commit the phase starts from, one item per
+task with the Goal items it delivers and the test it starts with, and
+design notes when the review tier asks for them. The session ticks a task
+in the commit that completes it, and changes the file when the plan
+changes during the work.</p>
+<p>The plan file is a record and an aid, not a gate. You do not have to read
+it before the session goes on, and no skill or script reads it. It serves
+two readers: you, when you want to see how the phase was cut into tasks,
+before or after the code; and a session that resumes the phase, which
+continues from it instead of planning again.</p>
+<p>The whole plan file of the real run, at the end of the phase:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">&lt;!-- hsdd-plan {&quot;method&quot;:&quot;vanilla&quot;,&quot;phase&quot;:&quot;simple-login.backend.1&quot;} --&gt;
+# Plan: simple-login.backend.1 - Package, types and fixture rig
+
+Starts from: 7f758da
+
+## Tasks
+
+- [x] 1. Create the `backend/` package (TypeScript, Node 24 type stripping, Fastify 5, Vitest, `typecheck` and `test` scripts) and the fixture loader that reads every case of `hsdd/contract/fixture/login-api/` in place.
+  - Delivers: Goal 1 (package and scripts), Goal 5 (loading the fixture cases)
+  - Test first: `test/fixtures.test.ts` expects `loadFixtures()` to return 20 cases, each with its `case` equal to its file name; fails because `src/fixtures.ts` does not exist.
+- [x] 2. Add the schema check of a body against a named definition, and the root check of each fixture file.
+  - Delivers: Goal 5 (checking a body against a definition), Goal 6 (each fixture matches the schema root)
+  - Test first: `test/schema.test.ts` expects every fixture file to match the schema root, a fixture&#39;s 200 body to match `loginSuccess` / `profile`, and a wrong body to fail; fails because `src/schema.ts` does not exist.
+- [x] 3. Define the answer-body types, `Account`, `Session`, the sign-in outcome union, `Clock`, `RandomSource`, `CredentialCheck` and `SessionStore`.
+  - Delivers: Goal 2, Goal 3, Goal 4
+  - Test first: `test/types.test.ts` uses `expectTypeOf` on the types; `npm run typecheck` fails because `src/types.ts` does not exist.
+- [x] 4. Write the verification doc</code></pre></div>
+<p>It has no <code>## Design notes</code> section, because the phase is <code>gate-only</code> and
+Rule 1 asks for no design discussion. A <code>full-review</code> phase has one;
+Example 2, Step 5 shows two of its notes.</p>
+<h4 id="when-your-repository-has-its-own-rules"><a class="anchor" href="#when-your-repository-has-its-own-rules" aria-hidden="true" tabindex="-1">#</a>When your repository has its own rules</h4>
+<p>Many repositories already say how their code is written and structured:
+an <code>AGENTS.md</code> or a <code>CLAUDE.md</code> for coding agents, an <code>ARCHITECTURE.md</code> or
+a <code>CONTRIBUTING.md</code> for people, a harness&#39;s rules files. HSDD calls these
+<strong>project documents</strong>. The phase context does not carry them, because it
+copies only from the governance files under <code>hsdd/</code>, and a coding agent
+loads some of them by itself and not others. So under the vanilla method
+the switch finds them and names them in Rule 8 of the derivative:</p>
+<ul>
+<li>first, each path in the optional <code>**Project documents:**</code> line of
+<code>hsdd/conventions.md</code> that exists in the implementation repo;</li>
+<li>then each of <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>ARCHITECTURE.md</code>,
+<code>CONTRIBUTING.md</code> and <code>.cursor/rules/</code> that exists at the root of the
+implementation repo.</li>
+</ul>
+<p>Add the line when your documents live somewhere else:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">**Project documents:** docs/architecture.md, docs/style.md</code></pre></div>
+<p><code>none</code>, or no line, means only the documents at the root. A path in the
+line that does not exist is left out, and the switch&#39;s report names it.
+(Under the standalone-spec-repo profile, where one conventions file serves
+several implementation repos, the path is left out without a report.) The
+switch copies no text from the documents: the session reads them at step 1.</p>
+<p>The session follows them. It writes nothing that contradicts them, and
+where they give a pattern, a structure or a name, it uses that and invents
+no other. If one of them forbids a commit or a command that a step asks
+for, the session does not do it, and names the step and the document in
+its report. If a project document contradicts the Rules, the Discipline
+section or the phase context, the session stops. For example, an
+<code>ARCHITECTURE.md</code> forbids what a contract&#39;s Interface requires, or it says
+that tests are written after the code. A person closes that gap, in
+governance or in the document.</p>
+<p>The repository of the real run had no project document, so its Rule 8
+names only &quot;every instruction file the harness loads&quot;: the files, such as
+<code>CLAUDE.md</code>, that a coding agent loads into a session by itself.</p>
+<h4 id="review-the-phase"><a class="anchor" href="#review-the-phase" aria-hidden="true" tabindex="-1">#</a>Review the phase</h4>
+<p>The session&#39;s last commit holds the verification doc,
+<code>hsdd/verify/{phase-id}.verification.md</code>, from the same template and at the
+same depth as under any other method. The first sections of the one from
+the real run (the test runner&#39;s line with a local path is shortened to
+<code>...</code>):</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">## Commands to run
+```sh
+cd backend &amp;&amp; npm install &amp;&amp; npm run typecheck &amp;&amp; npm test
+```
+
+## Expected output
+`typecheck` exits 0 with no diagnostics. `test` runs 3 files and 30 tests, all passing: 1 loads all 20 fixture cases, 25 check the fixture files and bodies against the schema, 4 are type tests.
+
+## Observed
+2026-12-10, gate `cd backend &amp;&amp; npm run typecheck &amp;&amp; npm test` after the last change:
+
+```
+&gt; simple-login-backend@0.1.0 typecheck
+&gt; tsc --noEmit
+
+&gt; simple-login-backend@0.1.0 test
+&gt; vitest run
+
+ ...
+
+ Test Files  3 passed (3)
+      Tests  30 passed (30)
+   Start at  14:05:21
+   Duration  153ms (import 63%, tests 18%, transform 12%, worker 6%)
+```
+
+Each test was seen failing first: `test/fixtures.test.ts` and `test/schema.test.ts` with `Cannot find module &#39;../src/fixtures.ts&#39;` / `&#39;../src/schema.ts&#39;` under `npm test`; `test/types.test.ts` with `error TS2307: Cannot find module &#39;../src/types.ts&#39;` under `npm run typecheck`.
+
+Dependency not named by the phase file: `ajv` 8 (runtime dependency of `backend/`), because the rig must check a body against a draft-07 schema definition and Fastify exposes no supported API for that. Also installed: `typescript`, `vitest`, `@types/node` (dev), which the stack and D1 require.</code></pre></div>
+<p>Because phase 1 is <code>gate-only</code>, you confirm the gate passed and move on.
+Phase 3 (the HTTP checker) is <code>full-review</code>: its session&#39;s agent review has
+read the diff before you, and you still read the diff yourself and run the
+manual verification before approving. Repeat for <code>.2</code>, <code>.3</code>, <code>.4</code>.</p>
 <p><strong>That is the whole project.</strong> No internal nodes, one contract, four phases. The
 methodology stayed out of the way.</p>
 <hr>
@@ -444,9 +756,9 @@ names the contracts between them. It writes the root spec,
 <p>A parent spec states each fact about its children once. After its field
 block and its Overview, it has two sections that a leaf-parent does not
 have. <code>## Child nodes</code> holds the child-node table, with a row per child:
-its team, its purpose, the contracts it consumes and produces, and its
-spec file. <code>## Dependencies</code> draws the edges between the children and then
-gives the order of work. The parent holds no copy of a child&#39;s field block,
+its kind, its team, its purpose, the contracts it consumes and produces,
+and its spec file. <code>## Dependencies</code> draws the edges between the children
+and then gives the order of work. The parent holds no copy of a child&#39;s field block,
 because the child&#39;s own file holds it. It also has no edge table and no
 contract matrix. Parents written before 0.14.0 used those two tables to
 list the edges and the producer and consumers of each contract. Now the
@@ -455,7 +767,7 @@ with its producer and its consumers. The top of
 <code>hsdd/spec/acme.md</code>:</p>
 <div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># acme: Merchant Onboarding Platform
 
-- **Kind:** internal
+- **Kind:** internal (root)
 - **Purpose:** Lets a merchant sign up, submit the business details for review, and follow the review on a phone or in a browser.
 - **Owns:** the split into backend, mobile app and web console
 - **Does not own:** payments, merchant support
@@ -476,39 +788,49 @@ with its producer and its consumers. The top of
 
 ## Child nodes
 
-| Node | Team | Purpose | Consumes | Produces | Spec file |
-|------|------|---------|----------|----------|-----------|
-| acme.backend | backend | Signs merchants in, keeps their profiles, and runs the review. | none | auth-token@v1, merchant-model@v1, onboarding-events@v1 | `hsdd/spec/acme.backend.md` |
-| acme.mobile | mobile | Lets a merchant sign up and follow the review on a phone. | auth-token@v1, onboarding-events@v1 | none | `hsdd/spec/acme.mobile.md` |
-| acme.web | web | Lets a merchant sign up and follow the review in the web console. | auth-token@v1, merchant-model@v1 | none | `hsdd/spec/acme.web.md` |</code></pre></div>
-<p>The root has no <code>Team</code> line, because its children belong to three teams
+| Node | Kind | Team | Purpose | Consumes | Produces | Spec file |
+|------|------|------|---------|----------|----------|-----------|
+| acme.backend | internal | backend | Signs merchants in, keeps their profiles, and runs the review. | none | auth-token@v1, merchant-model@v1, onboarding-events@v1 | `hsdd/spec/acme.backend.md` |
+| acme.mobile | internal | mobile | Lets a merchant sign up and follow the review on a phone. | auth-token@v1, onboarding-events@v1 | none | `hsdd/spec/acme.mobile.md` |
+| acme.web | internal | web | Lets a merchant sign up and follow the review in the web console. | auth-token@v1, merchant-model@v1 | none | `hsdd/spec/acme.web.md` |</code></pre></div>
+<p>The root&#39;s Kind ends with <code>(root)</code>, and no other node has that suffix. The
+Kind column says which children are split again (<code>internal</code>) and which are
+planned as phases (<code>leaf-parent</code>). The root has no <code>Team</code> line, because its children belong to three teams
 and the Team column of the table names them. The split follows those teams,
 so the spec has no <code>## Decomposition strategy</code> section: the table already
 shows the split. A split that does not follow the teams, or a choice
 between two splits, gets that section, with the reason in at most three
 sentences.</p>
-<p><code>## Dependencies</code> labels each edge with its type and what it carries:</p>
+<p><code>## Dependencies</code> labels each edge with its type and what it carries. The
+dashed frame is the parent. A purple box is an internal child, and a green
+box is a leaf-parent child. All three children of <code>acme</code> are internal:</p>
 <figure class="diagram"><pre class="mermaid">%%{init:{&#39;theme&#39;:&#39;base&#39;,&#39;themeVariables&#39;:{&#39;primaryTextColor&#39;:&#39;#1e293b&#39;,&#39;lineColor&#39;:&#39;#475569&#39;,&#39;edgeLabelBackground&#39;:&#39;#ffffff&#39;,&#39;tertiaryTextColor&#39;:&#39;#1e293b&#39;}}}%%
 flowchart LR
-    be[&quot;acme.backend&quot;]
-    mo[&quot;acme.mobile&quot;]
-    we[&quot;acme.web&quot;]
+    subgraph parent[&quot;acme&quot;]
+        direction LR
+        be[&quot;acme.backend&quot;]
+        mo[&quot;acme.mobile&quot;]
+        we[&quot;acme.web&quot;]
+    end
 
     be -- &quot;contract: auth-token@v1&quot; --&gt; mo
     be -- &quot;contract: auth-token@v1&quot; --&gt; we
     be -- &quot;shared-model: merchant-model@v1&quot; --&gt; we
     be -- &quot;event: onboarding-events@v1&quot; --&gt; mo
 
-    style be fill:#dbeafe,stroke:#2563eb,color:#1e293b
-    style mo fill:#f3e8ff,stroke:#7c3aed,color:#1e293b
-    style we fill:#f3e8ff,stroke:#7c3aed,color:#1e293b</pre></figure>
-<p>Then it gives the order of work, one item per lane:</p>
-<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **First:** Write `auth-token@v1`, `merchant-model@v1` and
-  `onboarding-events@v1` with their example payloads. Every lane waits for
-  them.
-- **Backend lane:** acme.backend.
-- **Mobile lane:** acme.mobile. It runs in parallel with the backend lane.
-- **Web lane:** acme.web. It runs in parallel with the backend lane.</code></pre></div>
+    classDef internal fill:#f3e8ff,stroke:#7c3aed,color:#1e293b
+    classDef leafParent fill:#d1fae5,stroke:#059669,color:#1e293b
+    class be,mo,we internal
+    style parent fill:none,stroke:#2563eb,stroke-dasharray: 5 5,stroke-width:2px,color:#2563eb</pre></figure>
+<p>Then it gives the order of work as a list of waves. A wave is a set of
+children that are built at the same time, and the waves are numbered from
+0. A child waits for a later wave only when it has a <code>hard</code> edge from a
+sibling, or when its item gives another reason, such as an open question.
+The three children of <code>acme</code> are joined by contracts only, so they are one
+wave:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Wave 0:** acme.backend, acme.mobile and acme.web, in parallel once
+  `auth-token@v1`, `merchant-model@v1` and `onboarding-events@v1` are
+  stable.</code></pre></div>
 <p>Because the edges are <code>contract</code>, <code>shared-model</code>, and <code>event</code> (not <code>hard</code>), the
 mobile and web teams can build against mocks as soon as the contracts are
 <code>stable</code>. They do not wait for the backend implementation.</p>
@@ -524,6 +846,10 @@ built, it is an ADR. The edge label names it, for example
 <code>hard: the web app&#39;s API client (acme.web D4)</code>. A planner reads the
 contracts of its node&#39;s edges and, over a <code>hard</code> edge, also the decision or
 the ADR that the edge names. It never reads a sibling&#39;s phase plan.</p>
+<p>A parent with an integration node has a second wave, because the <code>hard</code>
+edges make that node wait for its siblings:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Wave 0:** shop.backend and shop.web, in parallel once `order-api@v1` is stable.
+- **Wave 1:** shop.integration.</code></pre></div>
 <p>Because the input is a document, the root spec ends with a <code>## Sources</code>
 section. Each source is a list item with three labelled items: its
 authority, what it governs, and the ids it defines. This section is the one
@@ -687,137 +1013,217 @@ its Depends on cell names only billing&#39;s own earlier phases.</p>
 reconcile before configuring, as in Example 1. The contract can become
 <code>stable</code> there because its schema and fixtures already exist (Step 3).</p>
 <h3 id="step-5-configure-and-switch-phase-context"><a class="anchor" href="#step-5-configure-and-switch-phase-context" aria-hidden="true" tabindex="-1">#</a>Step 5: Configure and switch phase context</h3>
-<div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;Set up OpenSpec config for this project.&quot;
-You: &quot;/hsdd-phase acme.backend.auth.2&quot;</code></pre></div>
-<p>The phase switch injects only what <code>auth.2</code> needs. The OpenSpec session for
-<code>auth.2</code> never sees the billing spec, the web spec, or sibling phases. The
-phase context is configuration for the coding agent, and every line in it
-is copied from a governance file. Each contract, ADR and node decision that
-the phase names is copied in full, so a Scope item can cite <code>D1</code> instead of
-repeating it. A source id such as <code>US-1</code> is not copied: a Source line under
-<code>## Links</code> names the document that defines it.</p>
-<div class="code"><div class="code-tab"><span>yaml</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-yaml">  &lt;!-- hsdd-phase-context:begin --&gt;
-  # Current Phase: acme.backend.auth.2 - Token issuance (provider X)
+<div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;/hsdd-phase acme.backend.auth.2&quot;</code></pre></div>
+<p>Before each phase, the phase switch (<code>hsdd-config</code>) writes what the coding
+session for that phase reads. It injects only what <code>auth.2</code> needs. The
+coding session for <code>auth.2</code> never sees the billing spec, the web spec, or
+sibling phases. The phase context is configuration for the coding agent,
+and every line in it is copied from a governance file. Each contract, ADR
+and node decision that the phase names is copied in full, so a Scope item
+can cite <code>D1</code> instead of repeating it. A source id such as <code>US-1</code> is not
+copied: a Source line under <code>## Links</code> names the document that defines it.</p>
+<p>The switch first writes the generic phase context,
+<code>hsdd-context/acme.backend.auth.2.md</code>, which belongs to no coding method.
+Then it writes the derivative for the project&#39;s coding method. Every
+derivative holds the same text, word for word, between two marker lines,
+and the switch checks that the two copies are equal. This is the text
+between the markers:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">&lt;!-- hsdd-phase-context:begin --&gt;
+# Current Phase: acme.backend.auth.2 - Token issuance (provider X)
 
-  ## Goal
+## Goal
 
+- Issue a JWT on login through provider X.
+- Set the token&#39;s claims as auth-token@v1 defines them, with the lifetime of D1.
+- Return the error of auth-token@v1 when provider X rejects the login (US-1).
+
+## Node
+- Node: acme.backend.auth · Signs merchants in and issues the tokens that other nodes verify.
+- Owns: login, token issuance, sessions
+- Does not own: merchant profiles, billing
+- Isolation strategy: Tests run against provider X&#39;s sandbox and the example payloads of auth-token@v1.
+
+## Phase
+
+- **Consumes:** none
+- **Produces:** [auth-token@v1]
+- **Governed by:** [ADR-001]
+- **Scope:**
   - Issue a JWT on login through provider X.
   - Set the token&#39;s claims as auth-token@v1 defines them, with the lifetime of D1.
   - Return the error of auth-token@v1 when provider X rejects the login (US-1).
+- **Size estimate:** ~6 files (~400 lines), &lt;= 6 tasks
+- **Gate:** `cargo test` plus contract replay for auth-token: `cargo test --test auth_token_contract`
+- **Verification:** A login in provider X&#39;s sandbox returns a token whose
+  claims match auth-token@v1.
+- **Review tier:** full-review
+- **Dependencies:** acme.backend.auth.1 (the auth-token types)
 
-  ## Node
-  - Node: acme.backend.auth · Signs merchants in and issues the tokens that other nodes verify.
-  - Owns: login, token issuance, sessions
-  - Does not own: merchant profiles, billing
-  - Isolation strategy: Tests run against provider X&#39;s sandbox and the example payloads of auth-token@v1.
+## Contracts
+### auth-token@v1 · produces · stable
 
-  ## Phase
+**Interface**
 
-  - **Consumes:** none
-  - **Produces:** [auth-token@v1]
-  - **Governed by:** [ADR-001]
-  - **Scope:**
-    - Issue a JWT on login through provider X.
-    - Set the token&#39;s claims as auth-token@v1 defines them, with the lifetime of D1.
-    - Return the error of auth-token@v1 when provider X rejects the login (US-1).
-  - **Size estimate:** ~6 files (~400 lines), &lt;= 6 tasks
-  - **Gate:** `cargo test` plus contract replay for auth-token: `cargo test --test auth_token_contract`
-  - **Verification:** A login in provider X&#39;s sandbox returns a token whose
-    claims match auth-token@v1.
-  - **Review tier:** full-review
-  - **Dependencies:** acme.backend.auth.1 (the auth-token types)
+- **Endpoint:** `POST /auth/login`, with the body
+  `{ &quot;email&quot;: string, &quot;password&quot;: string }`.
+- **Token:** a signed JWT with the claims `sub`, `exp`, `iat` and `scopes`.
+- If provider X accepts the login, the backend answers 200 with
+  `{ &quot;token&quot;: string }`.
+- If provider X rejects the login, the backend answers 401 with the error
+  code `INVALID_CREDENTIALS`.
 
-  ## Contracts
-  ### auth-token@v1 · produces · stable
+**Guarantees**
 
-  **Interface**
+- G1: `exp` is always greater than `iat`.
+- G2: `sub` never changes for a merchant.
 
-  - **Endpoint:** `POST /auth/login`, with the body
-    `{ &quot;email&quot;: string, &quot;password&quot;: string }`.
-  - **Token:** a signed JWT with the claims `sub`, `exp`, `iat` and `scopes`.
-  - If provider X accepts the login, the backend answers 200 with
-    `{ &quot;token&quot;: string }`.
-  - If provider X rejects the login, the backend answers 401 with the error
-    code `INVALID_CREDENTIALS`.
+**Validation**
 
-  **Guarantees**
+- schema: hsdd/contract/schema/auth-token.schema.json
+- fixture: hsdd/contract/fixture/auth-token/
+- **Schema format:** JSON Schema draft-07. The root describes one example
+  payload.
+- **Example payload:** `case`, `given`, `request` (`method`, `path` and
+  `body`) and `response` (`status` and `body`).
+- **Replay:** A test sends `request` to the backend, which runs against
+  provider X&#39;s sandbox, and compares the answer with `response`. The token
+  differs at every login, so a test checks it against the schema only.
+  `given` is `none` in every case, because a login needs no earlier state.
 
-  - G1: `exp` is always greater than `iat`.
-  - G2: `sub` never changes for a merchant.
+## Decisions
+### ADR-001: Auth provider · accepted
 
-  **Validation**
+**Decision**
 
-  - schema: hsdd/contract/schema/auth-token.schema.json
-  - fixture: hsdd/contract/fixture/auth-token/
-  - **Schema format:** JSON Schema draft-07. The root describes one example
-    payload.
-  - **Example payload:** `case`, `given`, `request` (`method`, `path` and
-    `body`) and `response` (`status` and `body`).
-  - **Replay:** A test sends `request` to the backend, which runs against
-    provider X&#39;s sandbox, and compares the answer with `response`. The token
-    differs at every login, so a test checks it against the schema only.
-    `given` is `none` in every case, because a login needs no earlier state.
+The backend signs merchants in through provider X and signs each token with
+an asymmetric key that rotates.
 
-  ## Decisions
-  ### ADR-001: Auth provider · accepted
+1. Provider X checks the email and the password. The backend never stores
+   a password.
+2. The backend publishes its current public keys at a JWKS endpoint: a URL
+   that lists the keys a verifier accepts.
 
-  **Decision**
+**Consequences**
 
-  The backend signs merchants in through provider X and signs each token with
-  an asymmetric key that rotates.
+- A node that verifies a token reads the public keys from the JWKS endpoint.
+- Key rotation must work before acme.backend.auth.2 can pass its gate.
 
-  1. Provider X checks the email and the password. The backend never stores
-     a password.
-  2. The backend publishes its current public keys at a JWKS endpoint: a URL
-     that lists the keys a verifier accepts.
+### acme.backend.auth D1 · node decision
 
-  **Consequences**
+- **D1: Token lifetime.** A token expires 15 minutes after the backend
+  issues it.
 
-  - A node that verifies a token reads the public keys from the JWKS endpoint.
-  - Key rotation must work before acme.backend.auth.2 can pass its gate.
+## Discipline
+- Test-first: write each behavior&#39;s failing test, and see it fail, before
+  the code that makes it pass. A test of behavior that a merged dependency
+  phase already delivered fails first against the tree before that phase,
+  or against a named mutant; the verification doc&#39;s Observed says which.
+- Commits: every commit of this phase names acme.backend.auth.2 in its
+  message, so the checkpoint and a sweep can attribute it.
+- Governance freeze: change nothing under hsdd/ except this phase&#39;s
+  verification doc; contracts, ADRs, specs and conventions change only
+  through hsdd-contract, hsdd-adr and hsdd-reconcile.
+- Consume contracts only: build against the Interface and Guarantees of
+  each contract above that this phase consumes or produces, test against
+  the fixtures their Validation names, and never build against another
+  node&#39;s internals.
+- Contract wrong mid-phase: pause at a task boundary; write the gap, in
+  request or amend wording, under the verification doc&#39;s Outstanding and
+  stop; the human records it in the node&#39;s plan, renegotiates at the root
+  through hsdd-contract, and propagates the change into this phase&#39;s branch;
+  re-run the phase switch; resume. Never improvise around the contract.
+- Verification doc: hsdd/verify/acme.backend.auth.2.verification.md from
+  hsdd/templates/verification.md at full-review depth. Every Learning
+  carries one disposition before sign-off; &quot;- none&quot; is valid, silence is not.
+- Contract replay: the gate validates this phase&#39;s real output against the
+  schema and reproduces the fixtures of auth-token@v1.
 
-  ### acme.backend.auth D1 · node decision
+## Links (spec 4f2a9c1)
+- Phase section: hsdd/spec/acme.backend.auth.md, heading &quot;### acme.backend.auth.2: Token issuance (provider X)&quot;
+- Node spec: hsdd/spec/acme.backend.auth.md
+- auth-token@v1: hsdd/contract/auth-token.md
+- ADR-001: hsdd/adr/001-auth-provider.md
+- Conventions: hsdd/conventions.md
+- Verification template: hsdd/templates/verification.md
+- Source: docs/onboarding-prd.md, defines US-1 to US-3, AC-1.1 to AC-3.4
+&lt;!-- hsdd-phase-context:end --&gt;</code></pre></div>
+<p>The three coding methods differ in what they add around this text and in
+how the coding session starts. The vanilla method comes first here,
+because a new project is seeded with it.</p>
+<h4 id="under-the-vanilla-method"><a class="anchor" href="#under-the-vanilla-method" aria-hidden="true" tabindex="-1">#</a>Under the vanilla method</h4>
+<p>The conventions file of a new project says <code>**Coding method:** vanilla</code>, so
+the command above writes the vanilla derivative,
+<code>hsdd-context/vanilla/acme.backend.auth.2.md</code>, and the switch&#39;s report
+prints the entry prompt. Start a coding session on the phase&#39;s branch with
+it:</p>
+<div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;Implement hsdd-context/vanilla/acme.backend.auth.2.md&quot;</code></pre></div>
+<p>The session works as <a href="#step-4-configure-run-review">Example 1, Step 4</a>
+describes. This phase is <code>full-review</code>, so its derivative differs from that
+example&#39;s in three places:</p>
+<ul>
+<li>Step 6 of the Procedure asks for the agent review, in this sentence:
+&quot;Then have an agent that did not write the code review the same diff
+against this file: a subagent, or a fresh session, given this file and
+the diff and nothing else. When the harness can start neither, read the
+diff again yourself from its first line, and say in the report that no
+agent review ran.&quot;</li>
+<li>Rule 1 gives the full-review line:
+<code>design rationale for every non-obvious choice; full verification doc</code>.
+The session writes that rationale under <code>## Design notes</code> in the plan
+file.</li>
+<li>The phase produces <code>auth-token@v1</code>, so the Plan check asks for a task
+that replays the fixtures of <code>auth-token@v1</code>.</li>
+</ul>
+<p>What this looks like in a real run: the full-review phase
+<code>simple-login.backend.2</code> (accounts, passwords and sessions), from the same
+trial project as the derivative shown in Example 1. Its plan file has five
+tasks and a <code>## Design notes</code> section. Two of its design notes:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">## Design notes
 
-  - **D1: Token lifetime.** A token expires 15 minutes after the backend
-    issues it.
-
-  ## Discipline
-  - Test-first: write each behavior&#39;s failing test, and see it fail, before
-    the code that makes it pass. A test of behavior that a merged dependency
-    phase already delivered fails first against the tree before that phase,
-    or against a named mutant; the verification doc&#39;s Observed says which.
-  - Commits: every commit of this phase names acme.backend.auth.2 in its
-    message, so the checkpoint and a sweep can attribute it.
-  - Governance freeze: change nothing under hsdd/ except this phase&#39;s
-    verification doc; contracts, ADRs, specs and conventions change only
-    through hsdd-contract, hsdd-adr and hsdd-reconcile.
-  - Consume contracts only: build against the Interface and Guarantees of
-    each contract above that this phase consumes or produces, test against
-    the fixtures their Validation names, and never build against another
-    node&#39;s internals.
-  - Contract wrong mid-phase: pause at a task boundary; write the gap, in
-    request or amend wording, under the verification doc&#39;s Outstanding and
-    stop; the human records it in the node&#39;s plan, renegotiates at the root
-    through hsdd-contract, and propagates the change into this phase&#39;s branch;
-    re-run the phase switch; resume. Never improvise around the contract.
-  - Verification doc: hsdd/verify/acme.backend.auth.2.verification.md from
-    hsdd/templates/verification.md at full-review depth. Every Learning
-    carries one disposition before sign-off; &quot;- none&quot; is valid, silence is not.
-  - Contract replay: the gate validates this phase&#39;s real output against the
-    schema and reproduces the fixtures of auth-token@v1.
-
-  ## Links (spec 4f2a9c1)
-  - Phase section: hsdd/spec/acme.backend.auth.md, heading &quot;### acme.backend.auth.2: Token issuance (provider X)&quot;
-  - Node spec: hsdd/spec/acme.backend.auth.md
-  - auth-token@v1: hsdd/contract/auth-token.md
-  - ADR-001: hsdd/adr/001-auth-provider.md
-  - Conventions: hsdd/conventions.md
-  - Verification template: hsdd/templates/verification.md
-  - Source: docs/onboarding-prd.md, defines US-1 to US-3, AC-1.1 to AC-3.4
-  &lt;!-- hsdd-phase-context:end --&gt;</code></pre></div>
-<p>The same switch writes <code>hsdd-context/acme.backend.auth.2.md</code> first: the
-method-neutral phase context that the <code>config.yaml</code> block above is copied
-from, word for word. A team on superpowers instead of OpenSpec runs:</p>
+...
+- **The expiry is exclusive.** G3 says &quot;from `expiresAt` on&quot;, so a session
+  resolves only while `now &lt; expiresAt`.
+...
+- **A password that ends in NUL never matches.** `scrypt` keys HMAC-SHA256 with
+  the password, and HMAC pads a key of up to 64 bytes with zeros, so a password
+  and the same password with NULs after it share one hash. The check refuses
+  such a password after the comparison has run, so the number of comparisons
+  stays one. Found by the review of step 6.
+...</code></pre></div>
+<p>The second note comes from the agent review. The reviewing agent found that
+the right password followed by NUL bytes was accepted. The session wrote
+tests for that case, saw them fail against the code as it was, fixed the
+check, and committed the fixes in one commit. The phase&#39;s commits, newest
+first:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">87bc0e4 simple-login.backend.2: verification doc
+543b497 simple-login.backend.2: review fixes, a password with NULs after it is wrong
+f5db442 simple-login.backend.2: the session store and the 30-minute expiry
+94dd2dc simple-login.backend.2: a dummy scrypt comparison for an unknown username
+649a94d simple-login.backend.2: salted scrypt hashes and the credential check
+2e5d180 simple-login.backend.2: the demo accounts and the profile of a user id</code></pre></div>
+<p>The verification doc records the review under Observed:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">**Agent review.** A subagent that did not write the code got the phase file and
+the diff. It reported three findings, all fixed in 543b497: the right password
+with NULs after it was accepted (medium, G1); no test caught a trimmed password
+(low); the expiry test never looked up an unused token (nit).</code></pre></div>
+<p>The same phase was built a second time, in a new run. The code of that run
+had the same defect, and its reviewing agent reported no functional
+defect. One agent review can find a real defect, and it can also miss one.
+The agent review does not replace your review: the phase is <code>full-review</code>,
+so you still read the diff and run the manual verification, as Step 6
+describes.</p>
+<h4 id="under-openspec"><a class="anchor" href="#under-openspec" aria-hidden="true" tabindex="-1">#</a>Under OpenSpec</h4>
+<p>A project whose conventions say <code>**Coding method:** openspec</code> runs
+<code>openspec init</code> once (see <a href="#where-everything-lives">Where everything lives</a>)
+and Setup once. Then it switches before each phase:</p>
+<div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;Set up OpenSpec config for this project.&quot;
+You: &quot;/hsdd-phase acme.backend.auth.2&quot;</code></pre></div>
+<p>The switch writes the text above between the same two markers in
+<code>openspec/config.yaml</code>, with every line indented by two spaces. The
+OpenSpec session for <code>auth.2</code> reads it there, and Step 6 runs the OpenSpec
+cycle.</p>
+<h4 id="under-superpowers"><a class="anchor" href="#under-superpowers" aria-hidden="true" tabindex="-1">#</a>Under superpowers</h4>
+<p>A team on superpowers runs:</p>
 <div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;/hsdd-phase acme.backend.auth.2 --method superpowers&quot;</code></pre></div>
 <p>and starts the phase&#39;s session with
 <code>Use superpowers:writing-plans to plan hsdd-context/superpowers/acme.backend.auth.2.md</code>.
@@ -829,7 +1235,65 @@ The file&#39;s header names the execution skill by review tier:
 the plan runs.
 Set <code>**Coding method:** superpowers</code> in <code>hsdd/conventions.md</code> to make it the
 default.</p>
+<h4 id="choosing-a-method"><a class="anchor" href="#choosing-a-method" aria-hidden="true" tabindex="-1">#</a>Choosing a method</h4>
+<p>The <code>**Coding method:**</code> line of <code>hsdd/conventions.md</code> sets the project&#39;s
+method: <code>vanilla</code>, <code>openspec</code> or <code>superpowers</code>. A new project is seeded
+with <code>vanilla</code>. A conventions file with no such line is <code>openspec</code>. To use
+another method for one phase, pass <code>--method</code> to the switch, as the
+superpowers example above does. A project on OpenSpec or superpowers can
+therefore run a single phase under the vanilla method, and the reverse.</p>
+<p>The three methods differ in what they need, what they cost and what they
+add:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th></th>
+<th><code>vanilla</code></th>
+<th><code>openspec</code></th>
+<th><code>superpowers</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Needs</td>
+<td>a coding agent</td>
+<td>the OpenSpec CLI</td>
+<td>the superpowers plugin and a harness that loads it</td>
+</tr>
+<tr>
+<td>The method&#39;s own artifacts</td>
+<td>a plan file</td>
+<td>proposal, design, tasks, spec deltas</td>
+<td>a plan file</td>
+</tr>
+<tr>
+<td>Review inside the cycle</td>
+<td>one agent review of the whole diff at full-review</td>
+<td>OpenSpec&#39;s artifacts are reviewable before apply</td>
+<td>a task reviewer per task at full-review</td>
+</tr>
+<tr>
+<td>Where the rules travel</td>
+<td>the derivative&#39;s own text</td>
+<td><code>config.yaml</code> rules</td>
+<td>Global Constraints, copied into the plan</td>
+</tr>
+<tr>
+<td>Evidence that lasts</td>
+<td>the plan file, the commits, the verification doc</td>
+<td>the archived change, the verification doc</td>
+<td>the plan, the verification doc</td>
+</tr>
+</tbody></table></div>
+<p>The vanilla method gives the least review inside the cycle and costs the
+fewest agent runs. The human gate is the same under all three. The vanilla
+method is written for any coding agent, but so far it has been tried on
+Claude Code only.</p>
 <h3 id="step-6-run-verify-parallelize"><a class="anchor" href="#step-6-run-verify-parallelize" aria-hidden="true" tabindex="-1">#</a>Step 6: Run, verify, parallelize</h3>
+<p>This step shows the OpenSpec method. Under the vanilla method, the session
+that Step 5 started is already running the phase, and it writes the
+verification doc at step 8 of its Procedure. Under superpowers, the last
+task of the plan writes it. From the verification doc on, the review is the
+same under all three methods.</p>
 <div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;opsx: new ...&quot;   (proposal -&gt; design -&gt; tasks -&gt; apply -&gt; archive)</code></pre></div>
 <p><code>apply</code> writes <code>hsdd/verify/acme.backend.auth.2.verification.md</code>. The phase is
 <code>full-review</code>, so you read the diff and run its manual verification before you
@@ -872,13 +1336,13 @@ the sibling&#39;s plan before it drops it.</p>
 <p><code>hsdd-reconcile</code> drains both sections: applies the <code>confirm</code> ids, resolves the
 fixture <code>request</code> with you, flips <code>auth-token@v1</code> to <code>phase_ids: final</code> and
 <code>status: stable</code>, and
-regenerates the registry. Only then do billing&#39;s per-phase OpenSpec cycles start.</p>
+regenerates the registry. Only then do billing&#39;s per-phase coding cycles start.</p>
 <h3 id="step-8-execute-phases-on-branches"><a class="anchor" href="#step-8-execute-phases-on-branches" aria-hidden="true" tabindex="-1">#</a>Step 8: Execute phases on branches</h3>
 <p>Planning worktrees (Step 7) keep governance frozen while node specs are built.
 Execution has its own branch discipline, one level down. Each node gets one
 <strong>integration branch</strong>. The phase branches of <code>acme.backend.auth</code>,
 <code>acme.backend.auth.1</code> through <code>.4</code>, merge into <code>integration/acme.backend.auth</code>
-as each phase&#39;s OpenSpec cycle lands; <code>acme.backend.billing</code>&#39;s phases merge
+as each phase&#39;s coding cycle lands; <code>acme.backend.billing</code>&#39;s phases merge
 into their own <code>integration/acme.backend.billing</code> the same way. Node
 integration branches then merge into the root branch. A node&#39;s plan file
 (<code>hsdd/spec/acme.backend.auth.md</code>) is written on exactly one lineage and is
@@ -891,7 +1355,9 @@ git merge acme.backend.auth.2
 # ... one merge per phase, in dependency order
 git checkout main
 git merge integration/acme.backend.auth</code></pre></div>
-<p><code>openspec/config.yaml</code>&#39;s <code>## Current Phase</code> block is rewritten by every
+<p>The files under <code>hsdd-context/</code> never conflict, because each phase has its
+own. On the OpenSpec method,
+<code>openspec/config.yaml</code>&#39;s <code>## Current Phase</code> block is rewritten by every
 <code>/hsdd-phase</code> switch, so a merge conflict on it carries no information: take
 either side and re-run <code>/hsdd-phase {next-phase}</code> before starting the next
 cycle. If <code>acme.backend.auth.2</code> and <code>acme.backend.auth.3</code> land on
@@ -907,8 +1373,8 @@ summary table from Step 4 shows the column. Colliding phases execute serially
 on the node&#39;s integration branch; spawn a worktree per phase only where the
 table shows no collision between them, the same way Step 7 spawned one
 worktree per non-colliding leaf-parent.</p>
-<p>Finally, name the OpenSpec capability each phase&#39;s proposal targets after a
-stable feature area of the node, such as <code>auth-sessions</code> or
+<p>Finally, on the OpenSpec method, name the OpenSpec capability each phase&#39;s
+proposal targets after a stable feature area of the node, such as <code>auth-sessions</code> or
 <code>auth-token-issuance</code>, not after the phase (<code>acme-backend-auth-3</code>). A phase-named capability has nothing
 left to say once that phase archives; a feature-area name keeps accumulating
 requirements as later phases, or future changes, touch the same area. Accept
@@ -932,8 +1398,12 @@ collide on files usually collide on capability too.</p>
     verification.md
 hsdd-context/
   acme.backend.auth.1.md  ...  acme.backend.auth.4.md
-openspec/
-  config.yaml  changes/...</code></pre></div>
+  vanilla/
+    acme.backend.auth.1.md  acme.backend.auth.1.plan.md  ...</code></pre></div>
+<p>The tree shows a project on the vanilla method. A project on OpenSpec has
+<code>openspec/</code> (<code>config.yaml</code> and one change per phase) in place of
+<code>hsdd-context/vanilla/</code>, and a project on superpowers has
+<code>hsdd-context/superpowers/</code>.</p>
 <hr>
 <h2 id="example-3-a-brownfield-system-adopt-intake-promote"><a class="anchor" href="#example-3-a-brownfield-system-adopt-intake-promote" aria-hidden="true" tabindex="-1">#</a>Example 3: A brownfield system (adopt, intake, promote)</h2>
 <p class="xref"><span class="xref-label">In the interactive guide</span><a href="../guide/#adopt-1">Adopt a codebase</a> <a href="../guide/#change-1">Route every change</a></p>
@@ -1208,7 +1678,7 @@ team one person wears both hats, and the handoffs matter more than the labels:</
 </tr>
 <tr>
 <td><strong>Execute</strong></td>
-<td>owns it: phase context switch, OpenSpec cycle, TDD, gate, verification doc</td>
+<td>owns it: phase context switch, coding cycle (the vanilla method, OpenSpec or superpowers), TDD, gate, verification doc</td>
 <td>reviews at the tier the phase declares; full-review phases get real attention</td>
 </tr>
 <tr>
@@ -1238,7 +1708,7 @@ flowchart TB
     subgraph exec [&quot;2 · Execute · devs build; the lead reviews at tier&quot;]
         direction TB
         cfg[&quot;/hsdd-phase&lt;br/&gt;switch phase context&quot;]
-        cyc[&quot;OpenSpec cycle&lt;br/&gt;TDD · gate command&quot;]
+        cyc[&quot;Coding cycle&lt;br/&gt;TDD · gate command&quot;]
         rev{&quot;Review at the phase&#39;s tier&lt;br/&gt;dev + lead&quot;}
         ver[&quot;verification doc&lt;br/&gt;merged to spec-repo main&quot;]
         cfg --&gt; cyc --&gt; rev --&gt; ver
@@ -1514,7 +1984,32 @@ they are: what changes is the prompt, and in one case a section you add to
 <code>hsdd-intake</code>&#39;s <code>manual</code> class and sweep mode. The fourth has a skill of its
 own, <code>hsdd-seal</code>, because it is clerical work a script does better than a
 model.</p>
-<h3 id="estimating-in-pe-before-the-first-spec"><a class="anchor" href="#estimating-in-pe-before-the-first-spec" aria-hidden="true" tabindex="-1">#</a>Estimating in PE before the first spec</h3>
+<h3 id="estimating-in-pe"><a class="anchor" href="#estimating-in-pe" aria-hidden="true" tabindex="-1">#</a>Estimating in PE</h3>
+<p><strong>After the tree is planned, ask the tree instead.</strong> When every leaf-parent
+has a phase plan, for example after <code>hsdd-auto</code> has finished, the sizes are
+already written down, and a model does not need to guess them again. Run
+<code>/hsdd-summary estimate</code>. A script reads the specs and writes
+<code>hsdd/summary/estimate.md</code>. The file counts the Phase Equivalents by
+leaf-parent, review tier and team, adds up the tasks and lines that the
+phase plans state, and lists the phases that plan eight tasks, the most one
+Phase Equivalent allows, because those are the likeliest to split. It also
+gives the longest chain of phases inside one plan, where each phase waits for
+the one before it. It does not follow a wait between two nodes. A node that
+has no Team line is counted under the team of its nearest parent that has
+one. A phase counts as shipped when its verification doc is in your working
+tree.</p>
+<p>The count is exact only for the nodes that have a plan. A leaf-parent
+without a plan, a child that the child-node table names but that has no spec
+file, and a phase that the summary table names but that has no phase section
+are listed under &quot;Not counted&quot; and are never counted as zero. A heading
+inside a phase plan that has no number, such as &quot;Decisions&quot;, is not a phase.
+The file lists it under &quot;Sections not read as phases&quot; so that you can check
+it. The script cannot see a phase that
+is really bigger than one Phase Equivalent. Mandays appear only when you pass
+<code>--rate</code>, the number of Phase Equivalents your team finishes in a day. The
+calibration in your newest progress report replaces this file once you have
+one. If the tree is not planned yet, use the recipe below.</p>
+<p><strong>Before the first spec, with only a PRD.</strong></p>
 <p>Stakeholders ask for a size before anyone has run <code>hsdd-spec</code>, and the only
 input is the PRD. A plain agent that has heard of HSDD will produce a number.
 What it will not do is condition the number on the assumption that moves it
@@ -2144,12 +2639,16 @@ split it. Too small is also a smell: merge adjacent phases under the sizing
 floor&#39;s conditions (same tier, same consumed contracts, no third phase
 depends on one without the other, still fits the window) rather than paying
 a full cycle for a phase that will not earn it.</li>
-<li><strong>Switch context before <code>opsx:new</code>, every time.</strong> This is the one easy-to-forget
-step. <code>/hsdd-phase {phase-id}</code> exists for exactly this.</li>
-<li><strong>Config conflicts are noise.</strong> A merge conflict on <code>openspec/config.yaml</code>&#39;s
-<code>Current Phase</code> block carries no information, because the block is ephemeral
-per-session working state. Take either side and re-run <code>/hsdd-phase {next-phase}</code> before
-the next cycle.</li>
+<li><strong>Switch context before the entry prompt or <code>opsx:new</code>, every time.</strong> This
+is the one easy-to-forget step. <code>/hsdd-phase {phase-id}</code> exists for
+exactly this. Under the vanilla method, run it before you give a session
+the entry prompt <code>Implement hsdd-context/vanilla/{phase-id}.md</code>: its
+report prints that prompt, so copy it from there. Under superpowers,
+run it before <code>writing-plans</code>.</li>
+<li><strong>Config conflicts are noise.</strong> On the OpenSpec method, a merge conflict on
+<code>openspec/config.yaml</code>&#39;s <code>Current Phase</code> block carries no information,
+because the block is ephemeral per-session working state. Take either
+side and re-run <code>/hsdd-phase {next-phase}</code> before the next cycle.</li>
 <li><strong>Add a level, do not widen.</strong> When a leaf-parent grows past a handful of
 phases, insert an internal node (&quot;feature&quot;) instead of piling on phases.</li>
 <li><strong>Split where ownership splits.</strong> Decompose along team, owner, or
@@ -2183,6 +2682,62 @@ business logic, integrations, and security. Let scaffolding be <code>gate-only</
 rewritten. Each release&#39;s entry in the <a href="../changelog/">changelog</a> has the
 full list of changes. The notes below say what changes for a project in
 flight, newest release first.</p>
+<h3 id="from-0151-to-0152"><a class="anchor" href="#from-0151-to-0152" aria-hidden="true" tabindex="-1">#</a>From 0.15.1 to 0.15.2</h3>
+<p>Reinstall the thirteen skills. No existing document is rewritten. One line
+of the diagram in a parent spec changes: the frame that stands for the
+parent has a dashed line and no fill. Under 0.15.1 the frame was filled
+with blue. A diagram that was written under 0.15.1 keeps its frame. To
+change it, replace its <code>style parent</code> line with this one:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code>style parent fill:none,stroke:#2563eb,stroke-dasharray: 5 5,stroke-width:2px,color:#2563eb</code></pre></div>
+<h3 id="from-0150-to-0151"><a class="anchor" href="#from-0150-to-0151" aria-hidden="true" tabindex="-1">#</a>From 0.15.0 to 0.15.1</h3>
+<p>Reinstall the thirteen skills. No existing document is rewritten. The
+release changes four things in a parent spec that <code>hsdd-spec</code> or
+<code>hsdd-adopt</code> writes from now on:</p>
+<ul>
+<li><strong>The root&#39;s Kind</strong> ends with <code>(root)</code>: <code>- **Kind:** internal (root)</code>.
+A root without the suffix is still valid, and every script reads both.</li>
+<li><strong>The child-node table</strong> has a Kind column directly after Node. A table
+without the column keeps its columns. To add the column, run
+<code>/hsdd-spec touch {parent}: add the Kind column</code>.</li>
+<li><strong>The diagram</strong> draws the parent as a frame around its children. An
+internal child is purple and a leaf-parent child is green. An existing
+diagram keeps its form.</li>
+<li><strong>The order of work</strong> is a list of waves, numbered from 0. An existing
+list with other labels keeps them.</li>
+</ul>
+<p>The <a href="../spec/v0.15/">v0.15 specification</a>, chapter 11, has the
+rules.</p>
+<h3 id="from-0140-to-0150"><a class="anchor" href="#from-0140-to-0150" aria-hidden="true" tabindex="-1">#</a>From 0.14.0 to 0.15.0</h3>
+<p>Reinstall the thirteen skills. No existing artifact is rewritten. This
+release adds a third coding method, the vanilla method, and seeds new
+projects with it. A project sees these changes:</p>
+<ul>
+<li><strong>The vanilla method is opt-in.</strong> A project in flight keeps its method.
+To build with the vanilla method, set <code>**Coding method:** vanilla</code> in
+<code>hsdd/conventions.md</code>, or pass <code>--method vanilla</code> to <code>/hsdd-config</code> or
+<code>/hsdd-phase</code> for one phase.</li>
+<li><strong>The seeded method.</strong> An existing conventions file keeps its
+<code>**Coding method:**</code> line. A conventions file with no such line is still
+<code>openspec</code>, as in every release since 0.10.0. Only a tree started after
+the upgrade, by <code>hsdd-spec</code> or <code>hsdd-adopt</code>, is seeded with <code>vanilla</code>.</li>
+<li><strong>New files per phase.</strong> The vanilla derivative and the plan file are
+written only when a phase runs under the vanilla method. A phase under
+OpenSpec or superpowers gets the same files as before.</li>
+<li><strong>Project documents.</strong> <code>**Project documents:**</code> is a new, optional line of
+the conventions file. Without it, the switch names only the documents it
+finds at the root of the implementation repo. The line is read only for
+the vanilla derivative, and an existing conventions file does not gain it
+by itself.</li>
+<li><strong>Reading aids.</strong> If your project chooses <code>vanilla</code> and you read its tree
+with <code>hsdd-summary</code>, copy <code>hsdd/scripts/summary/</code> again from the skill,
+as after any release. The old copy does not know the value <code>vanilla</code>, so
+its <code>validate</code> and <code>render</code> commands reject the project&#39;s model until
+the copy is renewed. A project that stays on <code>openspec</code> or <code>superpowers</code>
+sees no change.</li>
+<li><strong>The switch&#39;s heading</strong> in <code>hsdd-config</code> changed. No project reads it.</li>
+</ul>
+<p>The <a href="../spec/v0.15/">v0.15 specification</a>, §7.1, has the
+table.</p>
 <h3 id="from-0131-to-0140"><a class="anchor" href="#from-0131-to-0140" aria-hidden="true" tabindex="-1">#</a>From 0.13.1 to 0.14.0</h3>
 <p>Reinstall the thirteen skills. No existing document is rewritten, and no
 skill converts a document from the old shape to the new one. The skills
@@ -2331,7 +2886,7 @@ carries the step forward unchanged.</li>
   </div>
   <footer class="site-foot">
     <div class="foot-inner">
-      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/35df2049ac31cccf20a2e1dec0f44095d1f6a0e2"><code>mpurbo/hsdd@35df204</code></a>, 2026-12-08.</p>
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/76001c30b2b7d49dcb3e78c2711ece74ac8618cb"><code>mpurbo/hsdd@76001c3</code></a>, 2026-12-13.</p>
       <p class="foot-links"><a href="../changelog/">Changelog</a><a href="../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../">Purbo Mohamad</a></p>
     </div>
   </footer>
