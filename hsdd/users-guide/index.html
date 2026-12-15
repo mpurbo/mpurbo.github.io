@@ -38,7 +38,7 @@
     </div>
   </header>
   <div class="shell has-toc">
-    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#starting-a-tree-when-some-code-already-exists" data-id="starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0160-to-0170" data-id="from-0160-to-0170">From 0.16.0 to 0.17.0</a></li><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
     <main id="main" tabindex="-1"><header class="doc-head">
       <p class="eyebrow">User's guide</p>
       <h1>HSDD User&#39;s Guide</h1>
@@ -73,6 +73,10 @@ a real repository.</p>
 <tr>
 <td>are bringing an existing codebase in</td>
 <td><a href="#example-3-a-brownfield-system-adopt-intake-promote">Example 3</a></td>
+</tr>
+<tr>
+<td>are starting a new project that already has a little code</td>
+<td><a href="#starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a></td>
 </tr>
 <tr>
 <td>lead the project once implementation starts</td>
@@ -1417,6 +1421,10 @@ extracts structure by script and reads nothing else.</p>
 <p>This example adopts a whole repository. The same steps, scoped to named
 modules, adopt the code around an already governed tree; see the end of the
 example.</p>
+<p>Adoption is for a system that exists. If your project is almost new and
+only a few merge requests landed before the tree, do not adopt it. Plan it
+as a new project and follow
+<a href="#starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a>.</p>
 <h3 id="step-1-extract-the-seams"><a class="anchor" href="#step-1-extract-the-seams" aria-hidden="true" tabindex="-1">#</a>Step 1: Extract the seams</h3>
 <div class="code is-prompt"><div class="code-tab"><span>prompt</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">You: &quot;Adopt this codebase into HSDD.&quot;</code></pre></div>
 <p><code>hsdd-adopt</code> first copies its scripts verbatim into <code>hsdd/scripts/seams/</code>
@@ -1974,16 +1982,18 @@ added. For the strongest memory isolation, start the session with
 <code>CLAUDE_CONFIG_DIR</code> set to a directory used only for the run.</p>
 <hr>
 <h2 id="outside-the-loop"><a class="anchor" href="#outside-the-loop" aria-hidden="true" tabindex="-1">#</a>Outside the loop</h2>
-<p>Four situations recur on real projects, and the loop above does not name
-them: a stakeholder wants a size before any spec exists; the team keeps a
-knowledge base the spec should draw on; a launched system takes small fixes
-faster than phases can be planned; and a released tree has gone stale and
-nobody will verify it phase by phase. Two of them run on the skills as
+<p>Five situations recur on real projects, and the loop above does not name
+them: a stakeholder wants a size before any spec exists; a project starts
+its tree when a little code is already merged; the team keeps a knowledge
+base the spec should draw on; a launched system takes small fixes faster
+than phases can be planned; and a released tree has gone stale and nobody
+will verify it phase by phase. The first and the third run on the skills as
 they are: what changes is the prompt, and in one case a section you add to
-<code>hsdd/conventions.md</code>, the file every skill reads first. The third is
-<code>hsdd-intake</code>&#39;s <code>manual</code> class and sweep mode. The fourth has a skill of its
-own, <code>hsdd-seal</code>, because it is clerical work a script does better than a
-model.</p>
+<code>hsdd/conventions.md</code>, the file every skill reads first. The second is a
+few sentences in your first prompt, which <code>hsdd-spec</code> and <code>hsdd-phase-plan</code>
+know how to read. The fourth is <code>hsdd-intake</code>&#39;s <code>manual</code> class and sweep
+mode. The fifth has a skill of its own, <code>hsdd-seal</code>, because it is clerical
+work a script does better than a model.</p>
 <h3 id="estimating-in-pe"><a class="anchor" href="#estimating-in-pe" aria-hidden="true" tabindex="-1">#</a>Estimating in PE</h3>
 <p><strong>After the tree is planned, ask the tree instead.</strong> When every leaf-parent
 has a phase plan, for example after <code>hsdd-auto</code> has finished, the sizes are
@@ -2047,6 +2057,256 @@ checkpoint, compare its leaf-parent and phase counts with the progress
 report&#39;s, by hand. That comparison is the only thing a dedicated skill
 would add, and after three projects it is also the only thing that makes
 the fourth estimate better than a guess.</p>
+<h3 id="starting-a-tree-when-some-code-already-exists"><a class="anchor" href="#starting-a-tree-when-some-code-already-exists" aria-hidden="true" tabindex="-1">#</a>Starting a tree when some code already exists</h3>
+<p>Sometimes a project is almost new, but a few merge requests landed before
+anybody ran <code>hsdd-spec</code>. You have a PRD and other documents that describe
+the whole project, and a small part of it is already built. You want to
+keep that code, and you do not want to build it a second time.</p>
+<p>Use this section when all three of these are true:</p>
+<ul>
+<li>The existing code is a small part of the whole project. As a rough
+guide, less than a tenth of it.</li>
+<li>The same documents describe the existing code and the work that is still
+to come.</li>
+<li>The system does not run in production yet.</li>
+</ul>
+<p>If the existing code is a system that runs in production, use
+<a href="#example-3-a-brownfield-system-adopt-intake-promote">Example 3</a> instead.
+Adoption builds the tree around the code. Here it is the other way around:
+you plan the tree from your documents, as for a new project, and the
+existing code is fitted into that tree afterwards.</p>
+<h4 id="how-it-works"><a class="anchor" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>How it works</h4>
+<p>You plan the tree in the normal way, with one difference: your first
+prompt says that some code already exists and that you keep it. The skills
+then record three things.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>What is recorded</th>
+<th>Where</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The tree start</td>
+<td>one line in <code>hsdd/conventions.md</code></td>
+<td>The commit that the repository was at when you started the tree. Everything in that commit is the existing code.</td>
+</tr>
+<tr>
+<td>An <code>Existing code</code> decision</td>
+<td>the <code>## Decisions</code> section of the root, and of every node that owns some of the code</td>
+<td>In the root: which node owns which folder. In a leaf-parent: which folders and merge requests belong to the node, what the code does, and what its interfaces answer today.</td>
+</tr>
+<tr>
+<td>A retro phase</td>
+<td>the first phase of each leaf-parent that owns some of the code</td>
+<td>What the existing code already does.</td>
+</tr>
+</tbody></table></div>
+<p>A <strong>retro phase</strong> is a phase that records code that already exists. Its
+name ends with <code>(retro)</code>. Nobody builds it, and it has no phase context.
+It is done when its tests have been run once and the result is written in
+a verification doc. The phases after it are normal phases, and they plan
+only the work that is still missing.</p>
+<p>Two things do not change:</p>
+<ul>
+<li><strong>The shape of the tree.</strong> The nodes come from your documents and from
+who builds what. The existing code does not decide them. If a folder
+holds code for two nodes, each node takes its own files.</li>
+<li><strong>The contracts.</strong> <code>hsdd-contract</code> writes them from your documents. A
+retro phase never produces a contract. The first normal phase after it
+checks the existing code against the contract, fixes any difference, and
+produces the contract.</li>
+</ul>
+<p><strong>Why the tests are run once more.</strong> The code is merged, so somebody
+reviewed it. But the tree did not exist then. The retro phase now says, in
+its Verification line, what the code does, and a signed verification doc
+means that somebody checked this sentence. One test run per node is a
+small price for that. A doc that is signed without a run can make the tree
+say something that the code does not do, and every later phase would build
+on it.</p>
+<h4 id="step-1-note-the-commit-and-the-folders"><a class="anchor" href="#step-1-note-the-commit-and-the-folders" aria-hidden="true" tabindex="-1">#</a>Step 1: Note the commit and the folders</h4>
+<p>Before you start, write down two things:</p>
+<ol>
+<li><p>The commit that your main branch is at:</p>
+<div class="code"><div class="code-tab"><span>bash</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-bash">git rev-parse --short main</code></pre></div>
+</li>
+<li><p>The folders that hold the existing code, and the merge requests that
+brought them. For example: <code>services/auth/</code> from MR !12 and MR !15,
+<code>web/src/login/</code> from MR !18.</p>
+</li>
+</ol>
+<p>You may skip the second item. The skill then finds the folders itself, and
+you check its result in step 3. Naming them yourself is safer, because you
+know which code belongs together.</p>
+<p>If some of the existing code will be thrown away, say so. Code that you do
+not keep is not existing code, and it gets no phase.</p>
+<h4 id="step-2-plan-the-tree"><a class="anchor" href="#step-2-plan-the-tree" aria-hidden="true" tabindex="-1">#</a>Step 2: Plan the tree</h4>
+<p>Start the tree as you would for a new project, and add the sentences about
+the existing code to your prompt:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-spec Write the root spec for shop from @docs/prd.md and
+@docs/architecture.md. One team builds the API and the web app.
+The repository already holds code that stays. Treat main at 4f2a9c1 as the
+tree start. Existing code: services/auth/ (MR !12, MR !15) and
+web/src/login/ (MR !18). ci/ and README.md belong to no node.</code></pre></div>
+<p>To plan the whole tree without stopping at each question, use <code>/hsdd-auto</code>
+instead (see <a href="#unattended-runs">Unattended runs</a>). The same sentences go
+into the owner facts that it asks for at the first run:</p>
+<div class="code"><div class="code-tab"><span>yaml</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-yaml">owner_facts:
+  - &quot;Who builds what: one team builds the API and the web app.&quot;
+  - &quot;The repository already holds code that stays. Treat shop@4f2a9c1 as the tree start.&quot;
+  - &quot;Existing code: services/auth/ (MR !12, MR !15) and web/src/login/ (MR !18). ci/ and README.md belong to no node.&quot;
+  - &quot;Where the PRD is silent about an interface that the existing code already answers, the contract follows the code.&quot;</code></pre></div>
+<p>The last fact is optional. Without it, a contract may name a field
+differently from the existing code, and a normal phase then changes the
+code. With it, the contract takes the names that the code already uses.
+In a prompt-by-prompt run, say the same sentence to <code>/hsdd-contract</code>.</p>
+<h4 id="step-3-check-where-the-existing-code-went"><a class="anchor" href="#step-3-check-where-the-existing-code-went" aria-hidden="true" tabindex="-1">#</a>Step 3: Check where the existing code went</h4>
+<p>Open <code>hsdd/conventions.md</code>. Under <code>## Phase design</code> you find the tree
+start:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">**Tree start:** shop@4f2a9c1</code></pre></div>
+<p>Then open the root spec, <code>hsdd/spec/shop.md</code>, and read the decision titled
+<code>Existing code</code>:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **D2: Existing code.** At the tree start (`shop@4f2a9c1`):
+  - `services/auth/`: shop.backend.
+  - `web/src/login/`: shop.web.
+  - `ci/`, `README.md`: no node. They belong to the repository, not to a
+    capability.</code></pre></div>
+<p>Check that every folder is listed once, and that each one is under the
+node that should own it. <code>no node</code> is correct for files that belong to the
+repository as a whole. Any phase may still change such a file when its work
+needs it, for example to add a package to a workspace list.</p>
+<p>Each node that owns some of the code has its own <code>Existing code</code> decision.
+A node that has children says which child owns which folder: here
+<code>shop.backend</code> gives <code>services/auth/</code> to <code>shop.backend.auth</code>. A leaf-parent
+names its folders and merge requests. It says what the code does, what its
+interfaces answer today, and which command runs its tests:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **D1: Existing code.** At the tree start (`shop@4f2a9c1`),
+  `services/auth/` holds this node&#39;s code (MR !12, MR !15). It checks a
+  username and a password and stores sessions in memory, with no expiry.
+  - **Answers today:** the login handler answers 200 with `{ token }`, and
+    401 with `{ message }`.
+  - **Tests:** `npm test -w services/auth`.</code></pre></div>
+<p>Read the &quot;Answers today&quot; line with care. The contract is written from your
+PRD, and it may ask for something else: here the PRD wants an error code in
+the 401 answer. That is not a mistake in the tree. A normal phase changes
+the code to match the contract.</p>
+<p>If a folder is under the wrong node, correct it now, before the phase plans
+are written. The folder is named in the parent and in the node itself, so
+correct both. This example moves <code>ci/</code> from <code>no node</code> to the backend:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-spec touch shop: in the Existing code decision, ci/ belongs to
+shop.backend. It holds the backend&#39;s test script.
+/hsdd-spec touch shop.backend: add ci/ to its Existing code decision.</code></pre></div>
+<h4 id="step-4-plan-the-phases"><a class="anchor" href="#step-4-plan-the-phases" aria-hidden="true" tabindex="-1">#</a>Step 4: Plan the phases</h4>
+<p>Plan each leaf-parent as usual. <code>/hsdd-auto</code> has already done this. In a
+prompt-by-prompt run:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-phase-plan shop.backend.auth</code></pre></div>
+<p>A node that owns existing code gets a retro phase as its first phase:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">### shop.backend.auth.1: Login endpoint as merged (retro)
+
+- **Consumes:** none
+- **Produces:** none
+- **Scope:**
+  - Record the `POST /api/login` handler, which answers a session token for a known user and 401 otherwise (MR !12).
+  - Record the in-memory session store and its unit tests (MR !15).
+  - This phase records the code at `shop@4f2a9c1`, the tree start (D1).
+- **Size estimate:** ~9 files (~520 lines)
+- **Gate:** `npm test -w services/auth`
+- **Verification:** A known user receives a session token from `POST /api/login`, and an unknown user receives 401.
+- **Review tier:** gate-only
+- **Dependencies:** none</code></pre></div>
+<p>There is one retro phase per node, even when several merge requests belong
+to the node. It may be larger than a normal phase, because nobody has to
+build or review it again.</p>
+<p>The next phase, <code>shop.backend.auth.2</code>, is a normal phase. If the PRD asks
+for more than the code does, this is where the missing work starts. If the
+node produces a contract, one of the normal phases adds the test that
+checks the existing endpoint against the contract, and that phase produces
+the contract.</p>
+<h4 id="step-5-review-the-retro-phases"><a class="anchor" href="#step-5-review-the-retro-phases" aria-hidden="true" tabindex="-1">#</a>Step 5: Review the retro phases</h4>
+<p>This is the one review that is special to this way of starting. For each
+retro phase, compare its Scope with the merge requests it names:</p>
+<ul>
+<li>Every Scope item describes something that the code really does today.</li>
+<li>No Scope item describes something that the PRD asks for but the code
+does not do yet. That work belongs to a normal phase.</li>
+<li>The Gate is a command that you can run today and that passes.</li>
+</ul>
+<p>Then run <code>/hsdd-reconcile</code> and merge the plan into your main branch, as
+for any tree. After <code>/hsdd-auto</code>, merge the run&#39;s branch.</p>
+<h4 id="step-6-write-the-verification-docs"><a class="anchor" href="#step-6-write-the-verification-docs" aria-hidden="true" tabindex="-1">#</a>Step 6: Write the verification docs</h4>
+<p>When the plan is on your main branch, give your agent this prompt once. It
+covers all the retro phases. <code>hsdd-phase-plan</code> prints the same prompt in
+its report, with your commit filled in:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">For each phase named &quot;(retro)&quot; whose Scope cites the tree start, write
+hsdd/verify/{phase-id}.verification.md from hsdd/templates/verification.md.
+If that template is missing, copy it first from the templates/ directory of
+the hsdd-config skill, without changing it.
+Commands to run: the phase&#39;s Gate. Observed: run it now, dated, and open
+with &quot;Retroactive: written for code at shop@4f2a9c1, the tree start&quot;. Say
+whether the phase&#39;s paths changed since that commit (git diff), and list
+each Scope item that no test of the gate checks as read in the code, not
+tested.
+Outstanding and Learnings per the template. Sign-off: Claude for Dewi
+Lestari (delegated), tier gate-only. Run the commands; do not invent an
+observation. If a gate fails, write no doc for that phase and report its
+output.</code></pre></div>
+<p>The doc records the test run. It also says whether the code changed since
+the tree start, and it lists what the retro phase states but no test
+checks. Read that list: it shows how much of the existing code is really
+covered by tests.</p>
+<p>Put your own name in the sign-off. &quot;Delegated&quot; means that the agent signs
+for you. The next <code>/hsdd-checkpoint</code> lists these sign-offs in one finding
+and asks you to confirm them. You can also sign the docs yourself.</p>
+<p>Commit the docs to your main branch. From now on the retro phases count as
+done.</p>
+<h4 id="step-7-if-a-gate-fails"><a class="anchor" href="#step-7-if-a-gate-fails" aria-hidden="true" tabindex="-1">#</a>Step 7: If a gate fails</h4>
+<p>If the tests of a retro phase fail, the agent writes no doc for it. The
+code is then not finished, so the phase is not a record of working code.
+Turn it into a normal phase that fixes the problem:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-phase-plan shop.backend.auth: rewrite the unshipped phase
+shop.backend.auth.1 as a normal phase, without &quot;(retro)&quot; in its name. Its
+gate failed at the tree start (output below). Keep what the code already
+does, and plan only the fix.</code></pre></div>
+<p>Then run <code>/hsdd-reconcile shop.backend.auth</code>.</p>
+<h4 id="step-8-continue-as-for-a-new-project"><a class="anchor" href="#step-8-continue-as-for-a-new-project" aria-hidden="true" tabindex="-1">#</a>Step 8: Continue as for a new project</h4>
+<p>Run <code>/hsdd-summary estimate</code> to see what is left. The retro phases are
+counted as shipped, so the remaining effort does not include them. Then
+start the first normal phase:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-config shop.backend.auth.2</code></pre></div>
+<p>At your first checkpoint, the retro phases are counted as done, but they
+are left out of the velocity. They were built before the tree, so they say
+nothing about how fast your team finishes a phase.</p>
+<h4 id="cases-you-may-meet"><a class="anchor" href="#cases-you-may-meet" aria-hidden="true" tabindex="-1">#</a>Cases you may meet</h4>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Case</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>One merge request touched two nodes.</td>
+<td>Nothing special. Each node&#39;s retro phase names the merge request for its own files.</td>
+</tr>
+<tr>
+<td>The existing code has no tests and no build command.</td>
+<td>The node gets no retro phase. Its <code>Existing code</code> decision stays as the record, and its first normal phase starts by putting the code under tests.</td>
+</tr>
+<tr>
+<td>The existing code does something that the PRD now describes differently.</td>
+<td>The retro phase records the code as it is. A normal phase after it changes the code.</td>
+</tr>
+<tr>
+<td>A folder with code appears in no <code>Existing code</code> decision.</td>
+<td>The first checkpoint reports it. Add it with <code>/hsdd-spec touch {root}: ...</code>, as in step 3.</td>
+</tr>
+<tr>
+<td>You started the tree some time ago, and it already has phase plans.</td>
+<td>This section does not apply. Code written beside an existing tree is found by <code>/hsdd-checkpoint</code>, and after launch by <code>/hsdd-intake sweep</code>.</td>
+</tr>
+</tbody></table></div>
+<p>The rules are in the <a href="../spec/v0.17/">v0.17 specification</a>.</p>
 <h3 id="a-knowledge-base-beside-the-tree"><a class="anchor" href="#a-knowledge-base-beside-the-tree" aria-hidden="true" tabindex="-1">#</a>A knowledge base beside the tree</h3>
 <p>Karpathy&#39;s <a href="https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f" rel="noopener">LLM Wiki</a>
 is a local git repository with immutable source documents under <code>raw/</code>,
@@ -2682,6 +2942,23 @@ business logic, integrations, and security. Let scaffolding be <code>gate-only</
 rewritten. Each release&#39;s entry in the <a href="../changelog/">changelog</a> has the
 full list of changes. The notes below say what changes for a project in
 flight, newest release first.</p>
+<h3 id="from-0160-to-0170"><a class="anchor" href="#from-0160-to-0170" aria-hidden="true" tabindex="-1">#</a>From 0.16.0 to 0.17.0</h3>
+<p>Reinstall the thirteen skills. No existing document is rewritten, and a
+project that already has a tree sees no change. The release is for a new
+project that starts its tree when a little code is already merged. Its
+first prompt says so, and three things follow:</p>
+<ul>
+<li><code>hsdd-spec</code> writes a <code>**Tree start:**</code> line into <code>hsdd/conventions.md</code>,
+and an <code>Existing code</code> decision into the root and into every node that
+owns some of that code.</li>
+<li><code>hsdd-phase-plan</code> opens the first plan of such a leaf-parent with one
+retro phase that records what the code already does.</li>
+<li><code>hsdd-checkpoint</code> counts those retro phases as done and leaves them out
+of the velocity.</li>
+</ul>
+<p><a href="#starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a>
+has the steps and the prompts. The
+<a href="../spec/v0.17/">v0.17 specification</a> has the rules.</p>
 <h3 id="from-0151-to-0152"><a class="anchor" href="#from-0151-to-0152" aria-hidden="true" tabindex="-1">#</a>From 0.15.1 to 0.15.2</h3>
 <p>Reinstall the thirteen skills. No existing document is rewritten. One line
 of the diagram in a parent spec changes: the frame that stands for the
@@ -2886,7 +3163,7 @@ carries the step forward unchanged.</li>
   </div>
   <footer class="site-foot">
     <div class="foot-inner">
-      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/76001c30b2b7d49dcb3e78c2711ece74ac8618cb"><code>mpurbo/hsdd@76001c3</code></a>, 2026-12-13.</p>
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/3a578b9542e0c73aede026625f6de08f275b81bb"><code>mpurbo/hsdd@3a578b9</code></a>, 2026-12-15.</p>
       <p class="foot-links"><a href="../changelog/">Changelog</a><a href="../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../">Purbo Mohamad</a></p>
     </div>
   </footer>
