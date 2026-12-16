@@ -10,7 +10,7 @@ const SKILL_GROUPS = [
   ["Plan the phases", ["hsdd-phase-plan", "hsdd-reconcile"]],
   ["Execute a phase", ["hsdd-config"]],
   ["Existing systems and change", ["hsdd-adopt", "hsdd-intake", "hsdd-seal"]],
-  ["Run the project", ["hsdd-checkpoint", "hsdd-milestone", "hsdd-summary"]],
+  ["Run the project", ["hsdd-checkpoint", "hsdd-milestone", "hsdd-summary", "hsdd-jira"]],
   ["Unattended", ["hsdd-auto"]],
 ];
 // The interactive guide's chapter for each skill.
@@ -18,7 +18,7 @@ const SKILL_CHAPTER = {
   "hsdd-spec": "tree", "hsdd-contract": "contracts", "hsdd-adr": "contracts", "hsdd-phase-plan": "phases",
   "hsdd-reconcile": "phases", "hsdd-config": "execute", "hsdd-adopt": "adopt", "hsdd-intake": "change",
   "hsdd-checkpoint": "manage", "hsdd-milestone": "manage", "hsdd-summary": "manage", "hsdd-auto": "auto",
-  "hsdd-seal": "change",
+  "hsdd-seal": "change", "hsdd-jira": "manage",
 };
 const groupOf = (name) => SKILL_GROUPS.find(([, names]) => names.includes(name))?.[0] || "";
 const WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen"];
@@ -235,7 +235,7 @@ export function referencePage({ out, shell, tocHtml, build, skills, commands, gu
       <div class="faq">${guide.faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</div>
 
       <h2 id="specification"><a class="anchor" href="#specification" aria-hidden="true" tabindex="-1">#</a>Specification</h2>
-      <p>The specification holds the full model and every settled decision with its provenance. Read v0.10 as the whole method, then the deltas: v0.11 for unattended runs, v0.12 for sealing a released tree, v0.13 for small changes after launch, v0.14 for documents an engineer can read, v0.15 for the vanilla coding method and the shape of a parent spec, and v0.17 for a tree that starts with some code; the <a href="${u("spec/index.html")}">specification index</a> lists each by chapter.</p>
+      <p>The specification holds the full model and every settled decision with its provenance. Read v0.10 as the whole method, then the deltas: v0.11 for unattended runs, v0.12 for sealing a released tree, v0.13 for small changes after launch, v0.14 for documents an engineer can read, v0.15 for the vanilla coding method and the shape of a parent spec, v0.17 for a tree that starts with some code, and v0.18 for publishing the phases to JIRA; the <a href="${u("spec/index.html")}">specification index</a> lists each by chapter.</p>
       <div class="grid two">${specs.map((s) => `<a class="card k-flow" href="${u(`spec/${s.slug}/index.html`)}"><span class="num">Version ${esc(s.info.version)}</span><h3>${esc(s.info.title)}</h3><p>${s.chapters.length} chapters${s.info.status ? ` · ${esc(s.info.status)}` : ""}</p><span class="go">Read →</span></a>`).join("")}</div>
 
       <h2 id="changelog"><a class="anchor" href="#changelog" aria-hidden="true" tabindex="-1">#</a>Changelog</h2>
@@ -303,14 +303,14 @@ export function specIndexPage({ out, shell, build, specs, ghTree }) {
     <header class="doc-head" style="margin-top:40px">
       <p class="eyebrow">Reference</p>
       <h1>Specification</h1>
-      <p class="lede">The full model and every settled decision, with its provenance. v0.10 is the complete current specification; v0.11 is a delta on it that adds <code>hsdd-auto</code>, v0.12 a delta that adds <code>hsdd-seal</code> and the dropped phase status, v0.13 a delta that gives <code>hsdd-intake</code> the <code>manual</code> class and sweep mode, v0.14 a delta that makes the documents readable by an engineer, v0.15 a delta that adds the <code>vanilla</code> coding method, which any coding agent can follow, and the Kind column and waves of a parent spec, and v0.17 a delta for a new project that starts its tree when a little code is already merged. Read them in that order.</p>
+      <p class="lede">The full model and every settled decision, with its provenance. v0.10 is the complete current specification; v0.11 is a delta on it that adds <code>hsdd-auto</code>, v0.12 a delta that adds <code>hsdd-seal</code> and the dropped phase status, v0.13 a delta that gives <code>hsdd-intake</code> the <code>manual</code> class and sweep mode, v0.14 a delta that makes the documents readable by an engineer, v0.15 a delta that adds the <code>vanilla</code> coding method, which any coding agent can follow, and the Kind column and waves of a parent spec, v0.17 a delta for a new project that starts its tree when a little code is already merged, and v0.18 a delta that adds <code>hsdd-jira</code>, which publishes the ready phases to JIRA. Read them in that order.</p>
       <p class="source">The superseded delta series, v0.1 to v0.9, remains in <a href="${ghTree("spec")}"><code>spec/</code></a> on GitHub as history. Nothing requires reading it.</p>
     </header>
     ${specs.map(block).join("")}`;
   return shell({
     out, active: "reference", build, kind: "index",
     title: "Specification · HSDD",
-    description: "The HSDD methodology specification: v0.10, the complete current specification, the v0.11 delta that adds unattended runs, the v0.12 delta that adds sealing a released tree, the v0.13 delta that adds the sweep for small changes after launch, the v0.14 delta that makes the documents readable by an engineer, the v0.15 delta that adds the vanilla coding method and the shape of a parent spec, and the v0.17 delta for a tree that starts with some code.",
+    description: "The HSDD methodology specification: v0.10, the complete current specification, the v0.11 delta that adds unattended runs, the v0.12 delta that adds sealing a released tree, the v0.13 delta that adds the sweep for small changes after launch, the v0.14 delta that makes the documents readable by an engineer, the v0.15 delta that adds the vanilla coding method and the shape of a parent spec, the v0.17 delta for a tree that starts with some code, and the v0.18 delta that adds publishing the phases to JIRA.",
     body,
   });
 }

@@ -38,7 +38,7 @@
     </div>
   </header>
   <div class="shell has-toc">
-    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#starting-a-tree-when-some-code-already-exists" data-id="starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0160-to-0170" data-id="from-0160-to-0170">From 0.16.0 to 0.17.0</a></li><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#publishing-the-phases-to-jira" data-id="publishing-the-phases-to-jira">Publishing the phases to JIRA</a><ol><li><a href="#how-it-works" data-id="how-it-works">How it works</a></li><li><a href="#the-first-publish" data-id="the-first-publish">The first publish</a></li><li><a href="#publishing-again-after-the-phase-plan-changed" data-id="publishing-again-after-the-phase-plan-changed">Publishing again after the phase plan changed</a></li><li><a href="#a-second-epic" data-id="a-second-epic">A second Epic</a></li><li><a href="#when-the-script-stops" data-id="when-the-script-stops">When the script stops</a></li><li><a href="#behind-a-proxy" data-id="behind-a-proxy">Behind a proxy</a></li><li><a href="#upgrading-from-0170" data-id="upgrading-from-0170">Upgrading from 0.17.0</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#starting-a-tree-when-some-code-already-exists" data-id="starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0170-to-0180" data-id="from-0170-to-0180">From 0.17.0 to 0.18.0</a></li><li><a href="#from-0160-to-0170" data-id="from-0160-to-0170">From 0.16.0 to 0.17.0</a></li><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
     <main id="main" tabindex="-1"><header class="doc-head">
       <p class="eyebrow">User's guide</p>
       <h1>HSDD User&#39;s Guide</h1>
@@ -87,6 +87,10 @@ a real repository.</p>
 <td><a href="#unattended-runs">Unattended runs</a></td>
 </tr>
 <tr>
+<td>want the phases as tickets in JIRA</td>
+<td><a href="#publishing-the-phases-to-jira">Publishing the phases to JIRA</a></td>
+</tr>
+<tr>
 <td>have a project that drifted outside the method</td>
 <td><a href="#outside-the-loop">Outside the loop</a></td>
 </tr>
@@ -96,7 +100,7 @@ a real repository.</p>
 </tr>
 </tbody></table></div>
 <h2 id="before-you-start"><a class="anchor" href="#before-you-start" aria-hidden="true" tabindex="-1">#</a>Before you start</h2>
-<p>Install the thirteen skills (see the <a href="../">README</a>). They are all
+<p>Install the fourteen skills (see the <a href="../">README</a>). They are all
 you need. A new project builds each phase with the vanilla method, which
 needs only a coding agent that can read and edit files, run commands and
 use git. OpenSpec and superpowers are two other coding methods that you can
@@ -264,11 +268,13 @@ hsdd/scripts/gen-registry.mjs              registry generator (copied from hsdd-
 hsdd/scripts/seams/                        seam extractor (copied from hsdd-adopt; adopted trees only)
 hsdd/scripts/summary/                      hsdd-summary&#39;s scripts (copied verbatim)
 hsdd/scripts/auto/                         hsdd-auto&#39;s scripts (copied by its first setup step; unattended runs only)
+hsdd/scripts/jira/                         hsdd-jira&#39;s scripts (copied verbatim by the skill)
 hsdd/templates/verification.md             verification-doc template, copied from hsdd-config
 hsdd/management/                           management layer (progress reports, execution plans, milestones, intake records, atlas), written only by hsdd-checkpoint, hsdd-milestone and hsdd-intake (intake records)
 hsdd/management/archive/                   sealed milestone documents (closed campaigns)
 hsdd/summary/                              optional reading aids (hsdd-summary): summary.html, checkpoint.html
 hsdd/auto/, hsdd/judgement/                an unattended run&#39;s records and its decision ledger (hsdd-auto)
+hsdd/jira/                                 the JIRA site and project key (config.json) and the sidecar (tickets.json) of hsdd-jira
 openspec/                                  config.yaml + one change per phase (OpenSpec method)
 hsdd-context/{phase-id}.md                 generic phase context, written by /hsdd-phase before each phase
 hsdd-context/vanilla/{phase-id}.md         the same context with the Procedure and the Rules, for one coding session (vanilla method)
@@ -1981,6 +1987,609 @@ decision. The adapter stays installed after the run:
 added. For the strongest memory isolation, start the session with
 <code>CLAUDE_CONFIG_DIR</code> set to a directory used only for the run.</p>
 <hr>
+<h2 id="publishing-the-phases-to-jira"><a class="anchor" href="#publishing-the-phases-to-jira" aria-hidden="true" tabindex="-1">#</a>Publishing the phases to JIRA</h2>
+<p>If your team tracks its work in JIRA, <code>hsdd-jira</code> writes the tickets for
+you. It reads the phase plans of your tree and publishes each open phase to
+JIRA Cloud as one Story. The Stories of one run go under one Epic. When a
+phase depends on another phase, the two Stories are joined by a Blocks
+link. When the phase&#39;s context file exists, it is attached to the Story.
+In this chapter, a ticket is an Epic or a Story in JIRA.</p>
+<p>A script does all of this, and no model reads or writes the tickets. The
+skill only runs the script, shows you what it printed, and asks you before
+anything is written. It does one more thing, on the first run: it helps
+you set up the connection to JIRA.</p>
+<p>Run it at any time after phase planning, and again whenever the phase
+plan changes. Each run first shows you what it would write, and nothing is
+written in JIRA until you say yes. Running it again never creates a second
+Story for the same phase.</p>
+<p>Nothing is ever read back from JIRA into the tree. Closing a Story does
+not make its phase done, and a done phase does not close its Story. A
+phase is done when its verification doc is signed, as before.</p>
+<h3 id="how-it-works"><a class="anchor" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>How it works</h3>
+<p><strong>The Epic.</strong> One run uses one Epic. On the first run the script creates
+it and names it after your root node, for example &quot;Shop&quot;. Later runs put
+new Stories under the same Epic, which is called the current Epic. To
+start another Epic, see <a href="#a-second-epic">A second Epic</a>. The Epic&#39;s
+description lists its Stories and is updated when that list changes.</p>
+<p><strong>The Story.</strong> Each open phase gets one Story. Its summary is the phase id
+and the phase name, for example <code>shop.api.2: Order endpoints</code>. Its
+description is written from the phase record: the Scope, the
+Verification, the Gate, the review tier and the size, the phases it
+depends on, the contracts it consumes and produces, the ADRs that govern
+it, the open question it waits on, the spec file it comes from, and the
+context file. Every Story and every Epic that the script creates carries
+the labels <code>hsdd</code> and <code>hsdd-{root id}</code>, for example <code>hsdd-shop</code>.</p>
+<p><strong>Which phases get no Story.</strong> A phase gets a Story only when it is open.
+These phases get none, and the plan lists each of them with the reason:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>The phase</th>
+<th>Why it gets no Story</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>is done: its verification doc is signed</td>
+<td>The work is finished.</td>
+</tr>
+<tr>
+<td>is dropped: its record says <code>- **Status:** dropped</code></td>
+<td>The phase will not be built.</td>
+</tr>
+<tr>
+<td>belongs to a retired node</td>
+<td>The node is no longer part of the system.</td>
+</tr>
+<tr>
+<td>is a retro phase: its name ends with <code>(retro)</code></td>
+<td>It records code that already exists. Its only remaining step is one test run and a sign-off, which is not a ticket.</td>
+</tr>
+</tbody></table></div>
+<p>If one of these phases already has a Story, for example from a time when
+it was open, the script leaves the Story alone and warns you with
+<code>closed-phase-ticket</code>, so that you can close the Story in JIRA.</p>
+<p>A phase that is not planned yet has no record under <code>## Phase Plan</code>, so
+the script does not see it.</p>
+<p><strong>The links.</strong> When phase B depends on phase A, the Story of A blocks the
+Story of B. A dependency on a retro phase gets no link, because nothing
+blocks the work. The script never deletes a link. A run against a real
+JIRA site has confirmed this direction.</p>
+<p><strong>The attachment.</strong> A phase&#39;s context file is the file that <code>hsdd-config</code>
+writes when the phase starts. It holds everything the coding session
+needs: <code>hsdd-context/vanilla/{phase-id}.md</code> under the vanilla method,
+<code>hsdd-context/superpowers/{phase-id}.md</code> under superpowers, and otherwise
+the generic <code>hsdd-context/{phase-id}.md</code>, which is the one OpenSpec uses.
+When the file exists, it is attached to the Story under a name such as
+<code>shop.api.1.96dabf69.md</code>. The eight letters and digits after the phase id
+change when the content of the file changes. At the first publish, most
+phases have no context file yet, because <code>hsdd-config</code> writes it only when
+the phase starts. The Story then
+says that the context is not attached yet. Publish again after the phase
+has started, and the file is attached. A file larger than 10 MB is not
+uploaded: you get a warning, and you can attach it by hand. Only a regular
+file inside your repository is attached. A context file that is a symbolic
+link, or that lies outside the repository, is not uploaded, and you get
+the warning <code>context-refused</code>.</p>
+<p><strong>The sidecar.</strong> The script records which Story belongs to which phase,
+and which Epics it uses, in a file of your repository,
+<code>hsdd/jira/tickets.json</code>, which we call the sidecar. <code>apply</code> saves it after
+every call to JIRA, so that an interrupted run continues where it stopped.
+Commit the sidecar, together with <code>hsdd/jira/config.json</code>, which holds the
+address of your JIRA site and the project key. Do not edit the sidecar by
+hand, except in two cases: when a stop tells you what to change in it, and
+when you move a Story to another Epic (see <a href="#a-second-epic">A second
+Epic</a>). If the sidecar is lost, the next run finds the
+tickets again by their label and their summary, and writes it again.</p>
+<p>Finding the tickets by their label has a limit: JIRA&#39;s search can lag
+behind a create. So after an <code>apply</code>, wait a minute before you run the
+script from another clone that does not have the new sidecar yet. A run in that minute may not find
+the new tickets and can create second ones. The next run then finds both
+and stops with <code>duplicate-tickets</code>.</p>
+<p><strong>Plan and apply.</strong> Every publish has two steps. <code>plan</code> is the dry run: it
+reads your tree and JIRA, and prints what it would create, edit, link and
+attach. It writes nothing. <code>apply</code> takes the same flags, computes the plan
+again, and does what it says. <code>apply</code> does not compare its plan with the
+plan that you saw. If the tree, the sidecar or JIRA changed between the two
+commands, <code>apply</code> does what the new plan says, and its output lists every
+write. So run <code>apply</code> right after its <code>plan</code>, with the same flags. After a
+pull, a branch switch or an edit of a spec, run <code>plan</code> again first. The
+skill shows you the plan exactly as the script printed it, and runs
+<code>apply</code> only after you say yes.</p>
+<p><strong>The example.</strong> The examples below use a small tree whose root is
+<code>shop</code>, with two leaf-parents. <code>shop.api</code> has the phases <code>shop.api.1</code> to
+<code>shop.api.4</code>: <code>shop.api.3</code> is dropped, and <code>shop.api.4</code> is done.
+<code>shop.web</code> has <code>shop.web.1</code>, a retro phase, and <code>shop.web.2</code>, which
+depends on <code>shop.api.2</code>. The JIRA project is <code>SHOP</code>. The outputs are the
+script&#39;s own, from a run against the stand-in for JIRA that the tests of
+HSDD use.</p>
+<h3 id="the-first-publish"><a class="anchor" href="#the-first-publish" aria-hidden="true" tabindex="-1">#</a>The first publish</h3>
+<p>You need Node 20 or later. Ask your agent:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-jira publish the open phases to JIRA.</code></pre></div>
+<p>The skill copies its scripts to <code>hsdd/scripts/jira/</code> and runs the plan.
+The first time, the connection to JIRA is not set up, so the script stops
+with exit code 3 and says what is missing:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">error[not-configured]: missing: baseUrl, project, email, token
+  baseUrl: the JIRA site address, such as https://yourcompany.atlassian.net
+  project: the project key, the part of a ticket key before the dash
+  email: the email address of your Atlassian account
+  token: an API token, created in your Atlassian account settings; never pass it as a flag</code></pre></div>
+<p>The skill asks you for the first three values:</p>
+<ul>
+<li><strong>The site address</strong>, up to and including <code>.atlassian.net</code>, for example
+<code>https://yourcompany.atlassian.net</code>.</li>
+<li><strong>The project key</strong>, the letters before the dash of a ticket key: <code>SHOP</code> for
+<code>SHOP-123</code>.</li>
+<li><strong>Your email address</strong>, the one of your Atlassian account.</li>
+</ul>
+<p><strong>The token.</strong> The fourth value is an API token, a password that a script
+uses instead of yours. Create one at
+<code>https://id.atlassian.com/manage-profile/security/api-tokens</code>. Never paste
+the token into the chat. The skill never asks for it. Instead, it runs the
+login with the three values:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">node hsdd/scripts/jira/jira.mjs login --dialog --base-url https://yourcompany.atlassian.net --project SHOP --email dewi@example.com</code></pre></div>
+<p>On macOS, a small window opens on your desktop with the text &quot;Paste the
+JIRA API token. It is stored in your home directory, mode 600.&quot; On Linux,
+the window shows only a field for the token, without that text. Paste the
+token there and choose OK. The token goes from that window to the script. It
+never passes through the chat or the command line.</p>
+<p>The script checks the token with JIRA before it writes anything. If JIRA
+rejects it, nothing is written. If JIRA accepts it, the script prints your
+name and writes two files, in this order:</p>
+<ul>
+<li>The credentials file, <code>~/.config/hsdd/jira-credentials.json</code>, with the
+site address, your email and the token. It is outside the repository and
+is never committed. The token in it is sent only to the site it was
+stored for.</li>
+<li><code>hsdd/jira/config.json</code> in your repository, with the site address and
+the project key. Commit it.</li>
+</ul>
+<p>If the credentials file cannot be written, the script stops before it
+writes <code>hsdd/jira/config.json</code>, so that file stays as it was. The site
+address is stored with its host in lower case, so
+<code>https://YourCompany.atlassian.net</code> and <code>https://yourcompany.atlassian.net</code>
+are the same site.</p>
+<p>If no window can open, for example on Windows or on a Linux machine
+without a display, run the login yourself in your own terminal, from the
+root of the repository that holds <code>hsdd/</code>. It asks for each value it does
+not know yet, and for the token without showing what you type:</p>
+<div class="code"><div class="code-tab"><span>bash</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-bash">node hsdd/scripts/jira/jira.mjs login</code></pre></div>
+<p>Then tell the agent that you are done. If you end a prompt with Ctrl-C or
+Ctrl-D, the login stops and writes nothing. If you pasted a token into the
+chat by mistake, revoke it on the same Atlassian page and create a new
+one.</p>
+<p><strong>The token is asked for every time.</strong> <code>login</code> always asks for the token,
+also when the credentials file already holds a token for the same site.
+The credentials file holds one token. When a second repository publishes
+to the same site, run <code>login</code> in that repository with its project key. The
+script takes the site address and your email from the credentials file,
+and asks for the token again. Type the same token, or create a second
+token; the credentials file then holds the token that you typed last, and
+both repositories use it.</p>
+<p><strong>A second person on the same repository.</strong> When <code>hsdd/jira/config.json</code>
+is already committed, the login of a colleague asks only for the email and
+the token, because the site address and the project key come from that
+file. The token goes to the site that <code>hsdd/jira/config.json</code> names, so
+read that site in the file before you type the token. Pull the latest
+sidecar before you publish. Do not publish at the same time as a
+colleague: two runs at once can each create tickets, and the next run then
+stops with <code>duplicate-tickets</code>.</p>
+<p><strong>Where the credentials file is.</strong> The file is in the <code>.config/hsdd</code>
+directory of your home directory: <code>~/.config/hsdd/jira-credentials.json</code>
+on macOS and Linux, and under your user profile on Windows, for example
+<code>C:\Users\dewi\.config\hsdd\jira-credentials.json</code>. If you set the
+variable <code>XDG_CONFIG_HOME</code>, the file is in the <code>hsdd</code> directory under it
+instead. If the script cannot find your home directory, or
+<code>XDG_CONFIG_HOME</code> is not a full path, it stops with <code>credentials-path</code> and
+writes nothing. On macOS and Linux, the file has mode 600, so that only
+your user can read it. On Windows, the file relies on the protection of
+your user profile.</p>
+<p><strong>The plan.</strong> The skill runs the plan again and shows it to you. For the
+example tree it reads:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">site: https://yourcompany.atlassian.net project SHOP (Dewi Lestari)
+
+Epic: new &quot;Shop&quot;
+
+Stories to create:
+  shop.api.1: Order types and store
+  shop.api.2: Order endpoints
+  shop.web.2: Checkout page
+
+Links:
+  shop.api.1 blocks shop.api.2
+  shop.api.2 blocks shop.web.2
+
+Skipped:
+  shop.api.3: dropped
+  shop.api.4: done
+  shop.web.1: a retro phase, which gets no ticket
+
+nothing was written; run apply with the same flags</code></pre></div>
+<p>The first line names the site, the project and your account. The Epic is
+new and takes the root&#39;s name. Three open phases get a Story, and two
+links join them. No phase has started yet, so nothing is attached. The
+last part lists the phases that get no Story, with the reason. When the
+script has a warning for you, the warning comes before the plan, on a line
+that starts with <code>warning[</code>.</p>
+<p><strong>Apply.</strong> If the plan is what you expect, say yes. The skill runs <code>apply</code>
+with the same flags and shows what it did:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">Epic: SHOP-1 (created)
+
+Done:
+  shop.api.1: SHOP-2 (created)
+  shop.api.2: SHOP-3 (created, blocked by shop.api.1)
+  shop.web.2: SHOP-4 (created, blocked by shop.api.2)
+
+sidecar: hsdd/jira/tickets.json</code></pre></div>
+<p>The first line names the Epic, and <code>(created)</code> says that this run created
+it. Commit <code>hsdd/jira/</code>. Under the standalone-spec-repo profile, <code>hsdd/</code> is
+a submodule: commit inside it, as for any other HSDD file, then update the
+pointer in the implementation repository.</p>
+<h3 id="publishing-again-after-the-phase-plan-changed"><a class="anchor" href="#publishing-again-after-the-phase-plan-changed" aria-hidden="true" tabindex="-1">#</a>Publishing again after the phase plan changed</h3>
+<p>Publish again whenever the phase plan changes, and whenever a phase has
+started and <code>hsdd-config</code> has written its context file. Use the same
+prompt. The script compares the tree with the sidecar and with JIRA, and
+its plan shows only the difference.</p>
+<p>In this example, phase <code>shop.api.1</code> has started, so its context file
+exists, and <code>hsdd-phase-plan</code> has added the phase <code>shop.api.5</code> to the node.
+The plan reads:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">site: https://yourcompany.atlassian.net project SHOP (Dewi Lestari)
+
+Epic: SHOP-1 &quot;Shop&quot; (existing)
+
+Epics to edit:
+  SHOP-1 &quot;Shop&quot;: the description is rewritten
+
+Stories to create:
+  shop.api.5: Order cancellation
+
+Stories to edit:
+  SHOP-2 shop.api.1: Order types and store
+
+Links:
+  shop.api.2 blocks shop.api.5
+
+Attachments:
+  shop.api.1: shop.api.1.96dabf69.md (72 bytes)
+
+Skipped:
+  shop.api.3: dropped
+  shop.api.4: done
+  shop.web.1: a retro phase, which gets no ticket
+
+nothing was written; run apply with the same flags</code></pre></div>
+<p>The new phase goes under the current Epic, <code>SHOP-1</code>, whose description is
+rewritten because its list of Stories changed. Every Epic whose description
+the run rewrites is listed under <code>Epics to edit</code>. The Story of <code>shop.api.1</code>
+is edited because its description now names the attached file. After your
+yes, <code>apply</code> shows:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">Epic: SHOP-1
+
+Done:
+  shop.api.5: SHOP-5 (created, blocked by shop.api.2)
+  shop.api.1: SHOP-2 (attached shop.api.1.96dabf69.md, edited)
+
+Epics edited:
+  SHOP-1: the description is rewritten
+
+sidecar: hsdd/jira/tickets.json</code></pre></div>
+<p>A few things to know when you publish again:</p>
+<ul>
+<li><strong>The summary and the description belong to the script.</strong> If you
+change a summary in JIRA, the next run writes the script&#39;s summary
+again. A description that
+you change is replaced the next time the script edits that Story, for
+example after the phase&#39;s text changed. Write your notes as comments in
+JIRA; the script never touches comments.</li>
+<li><strong>A context file that changed</strong> is attached again under its new name,
+and the description names the new file. The old attachment stays.</li>
+<li><strong>When a phase is done or dropped</strong>, the script leaves its Story alone
+and warns you with <code>closed-phase-ticket</code>, so that you close the Story in
+JIRA.</li>
+<li><strong>When nothing changed</strong>, the plan ends with <code>nothing to publish</code>, and
+<code>apply</code> writes nothing.</li>
+</ul>
+<h3 id="a-second-epic"><a class="anchor" href="#a-second-epic" aria-hidden="true" tabindex="-1">#</a>A second Epic</h3>
+<p>One run uses one Epic, and new Stories go under the current Epic. When a
+later campaign starts, you may want its phases in an Epic of their own. In
+this example, the next campaign has added the phase <code>shop.web.3</code>, an order
+history page. Say in your prompt that you want a new Epic:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">/hsdd-jira publish the new phases in a new Epic called &quot;Order history&quot;.</code></pre></div>
+<p>The skill runs the plan with two flags:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">node hsdd/scripts/jira/jira.mjs plan --epic new --title &quot;Order history&quot;</code></pre></div>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">site: https://yourcompany.atlassian.net project SHOP (Dewi Lestari)
+
+Epic: new &quot;Order history&quot;
+
+Stories to create:
+  shop.web.3: Order history page
+
+Links:
+  shop.web.2 blocks shop.web.3
+
+Skipped:
+  shop.api.3: dropped
+  shop.api.4: done
+  shop.web.1: a retro phase, which gets no ticket
+
+nothing was written; run apply with the same flags</code></pre></div>
+<p>After <code>apply</code>, &quot;Order history&quot; is the current Epic, and later runs without
+a flag put new Stories there. A Story that already exists stays in its
+Epic: the script never moves a published phase to another Epic. To move a
+Story, move it in JIRA, then change the <code>epic</code> of its phase in the sidecar
+by hand.</p>
+<p>Each new Epic needs its own title. When a run asks for a new Epic with the
+title of an Epic that the script already created, it uses that Epic
+instead of creating a second one, and the plan says so. This is what makes
+a second run of an interrupted <code>apply --epic new</code> safe.</p>
+<p><code>--title</code> names a new Epic, and nothing else. The script removes the spaces
+at the start and at the end of the title, and a title that is then empty is
+a usage error. <code>--title</code> without <code>--epic new</code> is a usage error when a
+current Epic exists, because the run would then use the current Epic and
+ignore the title. With <code>--epic</code> and the key of an existing Epic, it is a
+usage error too, because that Epic already exists.</p>
+<p>There are three other ways to choose the Epic and the phases. Say what
+you want in your prompt, and the skill passes the flag:</p>
+<ul>
+<li><p><strong>An Epic that already exists</strong>, created by someone else:
+<code>--epic SHOP-42</code>. The new Stories go under it, and it becomes the
+current Epic. A run with <code>--epic SHOP-42</code> does not change that Epic, and
+the script never changes an Epic that it did not create.</p>
+</li>
+<li><p><strong>Some phases only</strong>: <code>--only shop.api</code> publishes only the phases of
+that node and of the nodes under it. A list of phase ids works too,
+separated by commas.</p>
+</li>
+<li><p><strong>Two Epics on the first publish</strong>: two runs, each with its own plan and
+its own yes from you.</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">node hsdd/scripts/jira/jira.mjs plan --epic new --title &quot;Order API&quot; --only shop.api
+node hsdd/scripts/jira/jira.mjs plan --epic new</code></pre></div>
+<p>The second run needs <code>--epic new</code>. Without it, the remaining phases
+would go under &quot;Order API&quot;, which is then the current Epic. The second
+Epic takes the root&#39;s name.</p>
+</li>
+</ul>
+<h3 id="when-the-script-stops"><a class="anchor" href="#when-the-script-stops" aria-hidden="true" tabindex="-1">#</a>When the script stops</h3>
+<p>A stop means that the script found something only a person can decide.
+An error means that something failed, for example a call to JIRA or the
+writing of a file. In both cases the script prints a line that starts with
+<code>error[</code> and a code. Its exit code is one of these:</p>
+<ul>
+<li><strong>1</strong>: an error or a stop.</li>
+<li><strong>2</strong>: a usage error: the command line was not right.</li>
+<li><strong>3</strong>: the connection to JIRA is not configured yet (<code>not-configured</code>).</li>
+</ul>
+<p>A stop writes nothing. The skill shows you the message as printed and
+waits. It does not fix the cause, and it runs no command again on its own.
+Read the message, fix the cause, then ask for the publish again. For
+example:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">error[ticket-missing]: shop.api.5: its ticket SHOP-5 is no longer in JIRA. Restore the ticket in JIRA, or remove its entry from hsdd/jira/tickets.json.</code></pre></div>
+<p>When a call to JIRA fails in the middle of <code>apply</code>, the script stops at
+that call. The sidecar holds every ticket created until then, so the next
+<code>apply</code> continues from there.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Code</th>
+<th>What it means</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>not-configured</code></td>
+<td>The connection is not set up (exit code 3).</td>
+<td>Follow <a href="#the-first-publish">The first publish</a>. The skill helps you.</td>
+</tr>
+<tr>
+<td><code>credentials-rejected</code></td>
+<td>JIRA does not accept the token, for example because it expired or was revoked. When the message names <code>JIRA_API_TOKEN</code>, the token came from that variable, and a new login does not replace it.</td>
+<td>Create a new token. Then ask the agent to set up the JIRA connection again, or run <code>node hsdd/scripts/jira/jira.mjs login</code> in your own terminal, from the root of the repository. If the message names <code>JIRA_API_TOKEN</code>, set it to the new token in your own terminal before you start the agent, never through the chat, or unset it.</td>
+</tr>
+<tr>
+<td><code>credentials-host-mismatch</code></td>
+<td>The stored token belongs to another JIRA site than the one in <code>hsdd/jira/config.json</code>, or the credentials file names no site.</td>
+<td>Run <code>node hsdd/scripts/jira/jira.mjs login</code> in your own terminal, from the root of the repository. It logs you in to the site of <code>hsdd/jira/config.json</code>. The credentials file holds the token of one site only, so this replaces the token of the other site.</td>
+</tr>
+<tr>
+<td><code>credentials-path</code></td>
+<td>The script found no place for the credentials file: it cannot find your home directory, or <code>XDG_CONFIG_HOME</code> is not a full path. Nothing was written.</td>
+<td>Set <code>HOME</code>, or <code>XDG_CONFIG_HOME</code>, to the full path of a directory, in your own terminal or in the shell that you start the agent from. Then ask for the run again.</td>
+</tr>
+<tr>
+<td><code>missing-value</code></td>
+<td>The login did not get the site address, the project key or your email. The message names the one that is missing.</td>
+<td>Give the value to the agent, or run <code>node hsdd/scripts/jira/jira.mjs login</code> in your own terminal, from the root of the repository. It asks for the value.</td>
+</tr>
+<tr>
+<td><code>token</code></td>
+<td>The login got no token: the window was closed or left empty, no window could open, you closed the terminal prompt without typing a token, or the login could neither open a window nor ask you in a terminal.</td>
+<td>Run <code>node hsdd/scripts/jira/jira.mjs login</code> in your own terminal, from the root of the repository.</td>
+</tr>
+<tr>
+<td><code>config-invalid</code></td>
+<td><code>hsdd/jira/config.json</code> is not valid JSON, has a key that the script does not know, or has a value of the wrong type, such as a number where a name belongs. <code>project</code> must be a JIRA project key: letters, digits and underscore, starting with a letter. <code>contextDir</code> must be a relative path inside the repository, without <code>..</code>.</td>
+<td>Correct the file.</td>
+</tr>
+<tr>
+<td><code>base-url-invalid</code></td>
+<td>The site address is not allowed. It must start with <code>https://</code>, and it must not hold a user name, a password, a query or a fragment. An address that starts with <code>http://</code> is accepted only for a loopback address, such as <code>localhost</code>, which is your own machine.</td>
+<td>Use the <code>https</code> address of your site, up to and including <code>.atlassian.net</code>.</td>
+</tr>
+<tr>
+<td><code>unreachable</code></td>
+<td>The script could not reach JIRA at the host it names, or JIRA did not answer within 60 seconds, or within 300 seconds for an upload. The message names the error code when there is one.</td>
+<td>Check the network. Behind a proxy, see <a href="#behind-a-proxy">Behind a proxy</a>.</td>
+</tr>
+<tr>
+<td><code>forbidden</code></td>
+<td>JIRA refused a call because your account lacks a permission in the project. The message carries JIRA&#39;s own text, which may or may not name the permission.</td>
+<td>Ask your JIRA administrator for the permission.</td>
+</tr>
+<tr>
+<td><code>http</code></td>
+<td>JIRA answered a call with an error that has no code of its own, with a redirect, or with a page that the script cannot read. The message gives JIRA&#39;s status number and JIRA&#39;s own text.</td>
+<td>A number of 500 or more is a problem on JIRA&#39;s side: ask for the run again later. A number from 400 to 499 means that the request was wrong, and the text says what to correct. A number from 300 to 399 is a redirect, which the script does not follow: check the site address in <code>hsdd/jira/config.json</code>.</td>
+</tr>
+<tr>
+<td><code>no-tree</code></td>
+<td>There is no <code>hsdd/spec/</code> where the script runs.</td>
+<td>Run it from the root of the repository that holds <code>hsdd/</code>.</td>
+</tr>
+<tr>
+<td><code>sidecar-invalid</code></td>
+<td><code>hsdd/jira/tickets.json</code> cannot be read, is not valid JSON, has a <code>version</code> that the script does not know, or has a part of the wrong type. The message says which.</td>
+<td>Restore the file from git, or repair it by hand. A version that the script does not know was written by another release of <code>hsdd-jira</code>: use that release.</td>
+</tr>
+<tr>
+<td><code>sidecar-site-mismatch</code></td>
+<td>The sidecar was written for another site or project than the one configured.</td>
+<td>Use the site and project of the sidecar, or restore the right sidecar.</td>
+</tr>
+<tr>
+<td><code>preflight</code></td>
+<td>Your account cannot see the project, the project has no issue type or link type with the configured name, or JIRA requires a field that the script does not fill.</td>
+<td>Check the project key, set the name, or supply the field in <code>hsdd/jira/config.json</code> (below).</td>
+</tr>
+<tr>
+<td><code>epic-invalid</code></td>
+<td>The key given with <code>--epic</code> does not exist or is not an Epic.</td>
+<td>Give the key of an existing Epic.</td>
+</tr>
+<tr>
+<td><code>ticket-missing</code></td>
+<td>A ticket that the sidecar names is no longer in JIRA.</td>
+<td>Restore the ticket in JIRA, or remove its entry from the sidecar. The script never creates it again on its own.</td>
+</tr>
+<tr>
+<td><code>duplicate-tickets</code></td>
+<td>Two or more Stories claim the same phase.</td>
+<td>Keep one. Remove the label <code>hsdd-{root id}</code> from every other Story of that phase, from a closed Story too, because the script finds a closed Story by its label. Then make the sidecar name the one that stays.</td>
+</tr>
+<tr>
+<td><code>create-unconfirmed</code></td>
+<td>An earlier run stopped while it created a ticket, and JIRA does not show that ticket yet.</td>
+<td>Look in JIRA. If the ticket is there, ask for the run again in a minute. If it is not, remove the <code>pending</code> entry from the sidecar.</td>
+</tr>
+<tr>
+<td><code>apply-failed</code></td>
+<td>A call to JIRA failed during <code>apply</code>, or a context file changed while <code>apply</code> ran, so it was not uploaded.</td>
+<td>Read the call that the message names, fix the cause, and ask for the publish again. It starts with a new plan.</td>
+</tr>
+<tr>
+<td><code>write-failed</code></td>
+<td>The script could not write a file: <code>hsdd/jira/config.json</code>, the credentials file or the sidecar. The message names the file and the reason.</td>
+<td>Fix the permission of the file or of its directory, then ask for the run again.</td>
+</tr>
+<tr>
+<td><code>usage</code></td>
+<td>The command was not right (exit code 2): for example a flag that the command does not take, an id after <code>--only</code> that is neither a phase nor a node, a project key that is not a JIRA project key, an empty <code>--title</code>, or a <code>--title</code> that the run cannot use (see <a href="#a-second-epic">A second Epic</a>). A project key typed at the prompt of <code>login</code> gives this code with exit code 1.</td>
+<td>Ask again, with the id, the key or the title corrected as the message says.</td>
+</tr>
+<tr>
+<td><code>internal</code></td>
+<td>A fault in the script itself.</td>
+<td>Report the message to the maintainers of HSDD.</td>
+</tr>
+</tbody></table></div>
+<p>A warning never stops a run. It starts with <code>warning[</code> and comes before
+the plan:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Code</th>
+<th>What it means</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>adopted</code></td>
+<td>The script found a ticket that the sidecar did not know, and recorded it for its phase.</td>
+<td>Check that it is the right ticket.</td>
+</tr>
+<tr>
+<td><code>orphan-ticket</code></td>
+<td>A ticket or another issue in JIRA carries the label <code>hsdd-{root id}</code> but matches no phase of the tree, or its phase was removed from the tree.</td>
+<td>Close or relabel it in JIRA if it is not needed. The script leaves it alone.</td>
+</tr>
+<tr>
+<td><code>closed-phase-ticket</code></td>
+<td>A phase that gets no Story already has one: the phase is done, dropped or a retro phase, or its node is retired.</td>
+<td>Close the Story in JIRA, if it is still open.</td>
+</tr>
+<tr>
+<td><code>link-stale</code></td>
+<td>JIRA shows a Blocks link between two of the script&#39;s tickets that the tree does not have.</td>
+<td>Remove it in JIRA if it is wrong. The script never deletes a link.</td>
+</tr>
+<tr>
+<td><code>attachment-too-large</code></td>
+<td>A context file is over 10 MB and is not uploaded.</td>
+<td>Attach it by hand.</td>
+</tr>
+<tr>
+<td><code>context-refused</code></td>
+<td>A context file is a symbolic link, is not a regular file, or lies outside the repository, so it is not uploaded. The message names the phase, the file and the reason.</td>
+<td>Replace it with a regular file inside the repository, then publish again.</td>
+</tr>
+<tr>
+<td><code>no-attachments</code></td>
+<td>The run was asked to upload nothing (<code>--no-attachments</code>).</td>
+<td>Nothing. A later run without that flag attaches the files.</td>
+</tr>
+<tr>
+<td><code>unparsed</code></td>
+<td>The script could not read part of a phase record. The message names the file and the line. When the message ends with &quot;phase not published&quot;, a section whose title has a digit could not be read as a phase, or a row of the summary table has no section that can be read.</td>
+<td>Fix the record with <code>hsdd-phase-plan</code>. After the fix, the next run publishes what it can now read.</td>
+</tr>
+<tr>
+<td><code>preflight-fields-unknown</code></td>
+<td>The script could not read which fields JIRA requires, so a create may still fail.</td>
+<td>Nothing, unless a create fails. Then supply the field (below).</td>
+</tr>
+</tbody></table></div>
+<p><strong>When the project requires a field.</strong> Some JIRA projects require a field
+that the script does not fill, such as a component or a team. The
+<code>preflight</code> stop names each such field with its id. Add it to
+<code>hsdd/jira/config.json</code> under <code>extraFields</code>, for the Epic, the Story or
+both. Each value is sent as it is written, with one exception. A value
+that is exactly <code>&quot;{summary}&quot;</code> becomes the summary of the ticket.
+<code>{summary}</code> inside a longer text is sent as written. The field ids below
+are examples: use the ids that the stop names.</p>
+<div class="code"><div class="code-tab"><span>json</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-json">{
+  &quot;baseUrl&quot;: &quot;https://yourcompany.atlassian.net&quot;,
+  &quot;project&quot;: &quot;SHOP&quot;,
+  &quot;extraFields&quot;: {
+    &quot;epic&quot;: { &quot;customfield_10011&quot;: &quot;{summary}&quot; },
+    &quot;story&quot;: { &quot;components&quot;: [{ &quot;name&quot;: &quot;Backend&quot; }] }
+  }
+}</code></pre></div>
+<p>The same file also takes <code>epicType</code>, <code>storyType</code> and <code>linkType</code> when your
+project names its issue types or its link type differently, <code>labels</code> for
+labels of your own, and <code>contextDir</code> when the context files are not under
+<code>hsdd-context/</code>.</p>
+<h3 id="behind-a-proxy"><a class="anchor" href="#behind-a-proxy" aria-hidden="true" tabindex="-1">#</a>Behind a proxy</h3>
+<p>If your network reaches the internet only through a proxy, the script may
+stop with <code>unreachable</code> even though your browser opens JIRA. The script
+uses Node&#39;s built-in <code>fetch</code>, which may ignore the proxy settings of your
+shell, such as <code>HTTPS_PROXY</code>. On a Node version that supports it, also set
+<code>NODE_USE_ENV_PROXY=1</code>, so that Node uses those settings:</p>
+<div class="code"><div class="code-tab"><span>bash</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-bash">export HTTPS_PROXY=http://proxy.example.com:8080
+export NODE_USE_ENV_PROXY=1</code></pre></div>
+<p>Set both where the agent runs its commands, for example in the shell that
+you start the agent from, and in your own terminal for the login. The
+tests of HSDD do not check which Node versions support the setting. If
+the script still stops with <code>unreachable</code>, look up <code>NODE_USE_ENV_PROXY</code>
+in the documentation of your Node version.</p>
+<h3 id="upgrading-from-0170"><a class="anchor" href="#upgrading-from-0170" aria-hidden="true" tabindex="-1">#</a>Upgrading from 0.17.0</h3>
+<p>Reinstall the fourteen skills. Nothing in your tree changes, and nothing
+is written until you run <code>/hsdd-jira</code> for the first time.
+<a href="#upgrading">Upgrading</a> has the note for this release. The rules are in
+the <a href="../spec/v0.18/">v0.18 specification</a>. This release was
+tested against a stand-in for JIRA, built from Atlassian&#39;s published
+description of its API, and in one run against a real JIRA Cloud project,
+which passed. That run used an earlier build of this release, before its
+last small fixes. The report of that run, in the HSDD repository, is
+<code>review/2026-12-15-v0_18-jira/live-probe.md</code>.</p>
+<hr>
 <h2 id="outside-the-loop"><a class="anchor" href="#outside-the-loop" aria-hidden="true" tabindex="-1">#</a>Outside the loop</h2>
 <p>Five situations recur on real projects, and the loop above does not name
 them: a stakeholder wants a size before any spec exists; a project starts
@@ -2075,7 +2684,7 @@ to come.</li>
 Adoption builds the tree around the code. Here it is the other way around:
 you plan the tree from your documents, as for a new project, and the
 existing code is fitted into that tree afterwards.</p>
-<h4 id="how-it-works"><a class="anchor" href="#how-it-works" aria-hidden="true" tabindex="-1">#</a>How it works</h4>
+<h4 id="how-it-works-1"><a class="anchor" href="#how-it-works-1" aria-hidden="true" tabindex="-1">#</a>How it works</h4>
 <p>You plan the tree in the normal way, with one difference: your first
 prompt says that some code already exists and that you keep it. The skills
 then record three things.</p>
@@ -2942,6 +3551,28 @@ business logic, integrations, and security. Let scaffolding be <code>gate-only</
 rewritten. Each release&#39;s entry in the <a href="../changelog/">changelog</a> has the
 full list of changes. The notes below say what changes for a project in
 flight, newest release first.</p>
+<h3 id="from-0170-to-0180"><a class="anchor" href="#from-0170-to-0180" aria-hidden="true" tabindex="-1">#</a>From 0.17.0 to 0.18.0</h3>
+<p>Reinstall the fourteen skills. No existing document is rewritten, and a
+project that never runs <code>hsdd-jira</code> sees no change. The release adds one
+skill, <code>hsdd-jira</code>, which publishes the open phases of your tree to JIRA
+Cloud. When you first run it:</p>
+<ul>
+<li>it copies its scripts to <code>hsdd/scripts/jira/</code>;</li>
+<li>the login writes your email and the token to the credentials file,
+outside the repository: <code>~/.config/hsdd/jira-credentials.json</code> on macOS
+and Linux, under your user profile on Windows, or under <code>XDG_CONFIG_HOME</code>
+when you set it; then it writes the site and the project to
+<code>hsdd/jira/config.json</code>;</li>
+<li>the first <code>apply</code> writes the sidecar, <code>hsdd/jira/tickets.json</code>.</li>
+</ul>
+<p>Commit <code>hsdd/jira/</code>. The release was tested against a stand-in for JIRA,
+and in one run against a real JIRA Cloud project, which passed. That run
+used an earlier build of this release, before its last small fixes. Its
+report is <code>review/2026-12-15-v0_18-jira/live-probe.md</code> in the HSDD
+repository.
+<a href="#publishing-the-phases-to-jira">Publishing the phases to JIRA</a> has the
+steps. The <a href="../spec/v0.18/">v0.18 specification</a> has the
+rules.</p>
 <h3 id="from-0160-to-0170"><a class="anchor" href="#from-0160-to-0170" aria-hidden="true" tabindex="-1">#</a>From 0.16.0 to 0.17.0</h3>
 <p>Reinstall the thirteen skills. No existing document is rewritten, and a
 project that already has a tree sees no change. The release is for a new
@@ -3163,7 +3794,7 @@ carries the step forward unchanged.</li>
   </div>
   <footer class="site-foot">
     <div class="foot-inner">
-      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/3a578b9542e0c73aede026625f6de08f275b81bb"><code>mpurbo/hsdd@3a578b9</code></a>, 2026-12-15.</p>
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/083ecc4ae1d2b5c4ab02f383fb8ef5424ce4dbd4"><code>mpurbo/hsdd@083ecc4</code></a>, 2026-12-16.</p>
       <p class="foot-links"><a href="../changelog/">Changelog</a><a href="../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../">Purbo Mohamad</a></p>
     </div>
   </footer>

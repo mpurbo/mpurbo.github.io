@@ -1,0 +1,1319 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="HSDD: Hierarchical Spec-Driven Development (v0.18 delta: publishing the phases to JIRA). Version 0.18.0.">
+  <title>HSDD: Hierarchical Spec-Driven Development (v0.18 delta: publishing the phases to JIRA) · HSDD</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 7L7 14M14 7L21 14M7 14L4 21M7 14L10 21M21 14L21 21' fill='none' stroke='%23475569' stroke-width='1.6'/%3E%3Crect x='10' y='3' width='8' height='6' rx='1.5' fill='%23e0e7ff' stroke='%234f46e5'/%3E%3Crect x='3' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='17' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='1' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='8' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='18' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3C/svg%3E">
+  <meta property="og:title" content="HSDD: Hierarchical Spec-Driven Development (v0.18 delta: publishing the phases to JIRA) · HSDD">
+  <meta property="og:description" content="HSDD: Hierarchical Spec-Driven Development (v0.18 delta: publishing the phases to JIRA). Version 0.18.0.">
+  <meta property="og:type" content="website">
+  <script>try{var t=JSON.parse(localStorage.getItem("hsdd-guide")||"{}").theme;if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="../../assets/docs.css">
+  
+  <script src="../../assets/docs.js" defer></script>
+</head>
+<body class="kind-doc">
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="topbar">
+    <button class="tool contents-toggle" id="contents-toggle" aria-expanded="false" aria-controls="toc">Contents</button>
+    <a class="brand" href="../../" aria-label="HSDD documentation home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M14 7 L7 14 M14 7 L21 14 M7 14 L4 21 M7 14 L10 21 M21 14 L21 21" />
+        <rect x="10" y="3" width="8" height="6" rx="1.5" class="m-root" />
+        <rect x="3" y="11" width="8" height="6" rx="1.5" class="m-node" />
+        <rect x="17" y="11" width="8" height="6" rx="1.5" class="m-node" />
+        <rect x="1" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+        <rect x="8" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+        <rect x="18" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+      </svg>
+      <span class="brand-text"><strong>HSDD</strong><span>Hierarchical Spec-Driven Development</span></span>
+    </a>
+    <nav class="sitenav" id="sitenav" aria-label="HSDD documentation"><a href="../../guide/">Interactive guide</a><a href="../../users-guide/">User's guide</a><a href="../../tutorial/">Tutorials</a><a href="../../reference/" aria-current="page">Reference</a></nav>
+    <div class="tools">
+      <button class="tool menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="sitenav">Menu</button>
+      <a class="tool icon" href="https://github.com/mpurbo/hsdd" aria-label="HSDD on GitHub" title="HSDD on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="tool icon" id="theme-toggle" title="Theme (T)" aria-label="Theme: follow system">◐</button>
+    </div>
+  </header>
+  <div class="shell has-toc">
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#1-what-018-changes-and-why" data-id="1-what-018-changes-and-why">1. What 0.18 Changes and Why</a></li><li><a href="#2-vocabulary" data-id="2-vocabulary">2. Vocabulary</a></li><li><a href="#3-what-is-published" data-id="3-what-is-published">3. What Is Published</a></li><li><a href="#4-the-cli" data-id="4-the-cli">4. The CLI</a></li><li><a href="#5-the-skill" data-id="5-the-skill">5. The Skill</a></li><li><a href="#6-edits-to-existing-skills" data-id="6-edits-to-existing-skills">6. Edits to Existing Skills</a></li><li><a href="#7-compatibility" data-id="7-compatibility">7. Compatibility</a></li><li><a href="#8-evidence-informative" data-id="8-evidence-informative">8. Evidence (informative)</a></li><li><a href="#9-decisions" data-id="9-decisions">9. Decisions</a></li><li><a href="#10-acceptance" data-id="10-acceptance">10. Acceptance</a></li></ol></nav>
+    <main id="main" tabindex="-1"><header class="doc-head">
+      <p class="eyebrow">Specification · v0.18 delta</p>
+      <h1>HSDD: Hierarchical Spec-Driven Development (v0.18 delta: publishing the phases to JIRA)</h1>
+      
+      <ul class="chips"><li class="chip flow">Version 0.18.0</li><li class="chip">For review</li><li class="chip">2026-12-15</li></ul>
+      <p class="source">Source: <a href="https://github.com/mpurbo/hsdd/blob/main/spec/hsdd-spec-v0_18.md"><code>spec/hsdd-spec-v0_18.md</code></a> on GitHub</p>
+    </header>
+    <article class="prose"><blockquote>
+<p>Delta specification. It adds <code>hsdd-jira</code>, a fourteenth skill that
+publishes the open phases of a spec tree to JIRA Cloud by script: one
+Epic, one Story per phase, a Blocks link for each dependency, and the
+phase&#39;s context file as an attachment when the file exists. A dry run
+shows every write first, and a second run creates nothing twice. The
+skill runs the script and adds no judgment; it helps the operator only to
+set up the connection. Read it against v0.10.2, v0.11.0, v0.12.0,
+v0.13.1, v0.14.0, v0.15.2 and v0.17.0; only the changes are stated here.
+Everything in those documents not touched below still stands.</p>
+</blockquote>
+<p><strong>Version:</strong> 0.18.0<br><strong>Status:</strong> For review<br><strong>Date:</strong> 2026-12-15<br><strong>Owner:</strong> Purbo Mohamad<br><strong>Drafted from:</strong> the owner&#39;s request for a mechanical path from the phase
+plan to JIRA tickets, with no model in the data path, and his go-ahead of
+2026-12-15, given by offering a JIRA test project for the tests; the design
+record <code>docs/superpowers/specs/2026-12-15-hsdd-jira-design.md</code>, whose
+rulings and calls chapter 9 separates; and the implementation, tested
+against an in-process fake of JIRA written from Atlassian&#39;s published
+OpenAPI file. Where the implementation states a rule more exactly than the
+design record, this document follows the implementation. One run against a
+real JIRA Cloud project passed on 2026-12-16 (chapter 8). This document and
+the seven named above are the whole input for implementing the release.<br><strong>Supersedes (in part):</strong> v0.10.0 §1.5&#39;s skill count (thirteen, as
+v0.12.0 §7.3 left it, becomes fourteen), its table and its chain diagram
+(one row and one line added), §14.1&#39;s layout tree (paths added), §15.1&#39;s
+compatibility table (rows added), chapter 18 (rows added) and chapter 19
+(terms added). All other provisions are unchanged.</p>
+<hr>
+<h2 id="1-what-018-changes-and-why"><a class="anchor" href="#1-what-018-changes-and-why" aria-hidden="true" tabindex="-1">#</a>1. What 0.18 Changes and Why</h2>
+<h3 id="11-the-problem"><a class="anchor" href="#11-the-problem" aria-hidden="true" tabindex="-1">#</a>1.1 The problem</h3>
+<p>The README sizes a phase as &quot;about one JIRA ticket&quot;, and on a team that
+tracks its work in JIRA somebody writes those tickets by hand. The phase
+plan already holds what a ticket needs: the phase&#39;s scope, its
+verification, its gate, its dependencies, the contracts it touches and the
+decisions that govern it. Copying that text by hand is slow, the copies
+drift from the plan, and nobody can say which ticket belongs to which phase
+once a phase is renamed.</p>
+<p>An agent with a JIRA connector could write the tickets, but then the text
+of a ticket would vary from run to run, a second run could create a second
+ticket for the same phase, and the feature would work only on clients that
+have such a connector. The owner asked for a script.</p>
+<h3 id="12-what-this-release-adds"><a class="anchor" href="#12-what-this-release-adds" aria-hidden="true" tabindex="-1">#</a>1.2 What this release adds</h3>
+<ul>
+<li><strong>The publication rules</strong> (chapter 3): which phases get a ticket, which
+Epic they go under, what a Story says, which Blocks links exist, and
+which file is attached.</li>
+<li><strong>A zero-dependency Node CLI</strong> (chapter 4) with three commands: <code>login</code>
+stores the connection, <code>plan</code> shows every write without making one, and
+<code>apply</code> makes them. <code>apply</code> is safe to run again: an interrupted run
+resumes and creates no duplicate.</li>
+<li><strong><code>hsdd-jira</code></strong>, a fourteenth skill (chapter 5), that runs the CLI, shows
+the plan as printed, asks for a go-ahead and then applies. It interprets
+nothing the CLI prints, except &quot;not configured&quot;, which starts the setup
+of the connection.</li>
+</ul>
+<h3 id="13-what-it-does-not-change"><a class="anchor" href="#13-what-it-does-not-change" aria-hidden="true" tabindex="-1">#</a>1.3 What it does not change</h3>
+<ul>
+<li><strong>The definition of done.</strong> Status in JIRA never changes a phase. A
+signed verification doc stays the only meaning of done (v0.10.0 §10.2),
+and nothing is read back from JIRA into the tree.</li>
+<li><strong>Any existing skill or script.</strong> No existing skill, command or script
+changes, <code>hsdd-auto</code> included (chapter 6). The plan extractor the CLI
+reads the tree with is a copy of <code>hsdd-summary</code>&#39;s, kept byte-identical by
+a test, as for <code>hsdd-seal</code>.</li>
+<li><strong>Any project that does not use it.</strong> A project that never runs
+<code>hsdd-jira</code> sees no change.</li>
+<li><strong>Git.</strong> The CLI commits nothing. The skill tells the operator what to
+commit.</li>
+</ul>
+<h3 id="14-versions"><a class="anchor" href="#14-versions" aria-hidden="true" tabindex="-1">#</a>1.4 Versions</h3>
+<p>The release is 0.18.0. It is additive: reinstalling the skills is the whole
+upgrade, and no existing artifact is rewritten.</p>
+<h3 id="15-how-to-read-this-document"><a class="anchor" href="#15-how-to-read-this-document" aria-hidden="true" tabindex="-1">#</a>1.5 How to read this document</h3>
+<p>Chapters 2 to 7 are normative. Chapter 8 is the evidence the design rests
+on and is informative. Chapter 9 states the decisions and what is deferred,
+chapter 10 the acceptance criteria. <strong>Must</strong> and <strong>never</strong> are
+requirements; <strong>should</strong> is a default. A section number without a version
+prefix refers to this document; &quot;v0.10.0 §n&quot; reads that section&#39;s 0.10.2
+text.</p>
+<hr>
+<h2 id="2-vocabulary"><a class="anchor" href="#2-vocabulary" aria-hidden="true" tabindex="-1">#</a>2. Vocabulary</h2>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Ready phase</strong></td>
+<td>A phase that has a record under a <code>## Phase Plan</code> section, as <code>hsdd-phase-plan</code> writes it.</td>
+</tr>
+<tr>
+<td><strong>Open phase</strong></td>
+<td>A ready phase that is not done, not dropped, not in a retired node and not a retro phase (§3.1). Only an open phase gets a Story.</td>
+</tr>
+<tr>
+<td><strong>Epic, Story</strong></td>
+<td>The JIRA issue types the CLI creates, by their names in the project. The names are configurable (§4.3).</td>
+</tr>
+<tr>
+<td><strong>Run</strong></td>
+<td>One <code>plan</code> or <code>apply</code> with one set of flags.</td>
+</tr>
+<tr>
+<td><strong>Current Epic</strong></td>
+<td>The Epic a run uses when no flag names one (§3.3).</td>
+</tr>
+<tr>
+<td><strong>Sidecar</strong></td>
+<td><code>hsdd/jira/tickets.json</code>, which records the site and the project, each Epic and each phase&#39;s ticket, the links and the attachments. <code>apply</code> writes it; nobody edits it by hand except to repair it after a stop.</td>
+</tr>
+<tr>
+<td><strong>Context file</strong></td>
+<td>The phase&#39;s implementation context that <code>hsdd-config</code> writes at the start of the phase, uploaded as the Story&#39;s attachment (§3.6).</td>
+</tr>
+<tr>
+<td><strong>Pending entry</strong></td>
+<td>The sidecar&#39;s record of a create call whose answer has not been recorded yet (§4.8).</td>
+</tr>
+<tr>
+<td><strong>Stop</strong></td>
+<td>A finding of reconcile that ends a run before any write, with exit code 1 (§4.7). An error, such as a refused token or a failed call during <code>apply</code>, also exits 1.</td>
+</tr>
+<tr>
+<td><strong>Warning</strong></td>
+<td>A finding that is reported and never changes the exit code.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="3-what-is-published"><a class="anchor" href="#3-what-is-published" aria-hidden="true" tabindex="-1">#</a>3. What Is Published</h2>
+<h3 id="31-ready-and-open-phases"><a class="anchor" href="#31-ready-and-open-phases" aria-hidden="true" tabindex="-1">#</a>3.1 Ready and open phases</h3>
+<p>The CLI reads the working tree, so a plan on a branch is published from
+that branch. Of the ready phases, a run publishes those that are open. The
+state of a phase is read in this order:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>State</th>
+<th>How it is read</th>
+<th>Story created</th>
+<th>Story edited</th>
+<th>Takes part in links</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>retired</td>
+<td>the node&#39;s status is <code>retired</code></td>
+<td>no</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>dropped</td>
+<td><code>- **Status:** dropped</code> on the phase record</td>
+<td>no</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>done</td>
+<td><code>hsdd/verify/{phase-id}.verification.md</code> has a signed <code>Reviewer / date</code></td>
+<td>no</td>
+<td>no</td>
+<td>its existing ticket still blocks the phases that depend on it</td>
+</tr>
+<tr>
+<td>retro</td>
+<td>the phase name ends with <code>(retro)</code></td>
+<td>no</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>open</td>
+<td>none of the rows above</td>
+<td>yes</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody></table></div>
+<p>Done and dropped mean exactly what <code>hsdd-seal</code>&#39;s scanner means by them, and
+a test holds the two readers to the same answers on the same fixtures. A
+phase in any of the first four states (retired, dropped, done, retro) that
+has a ticket in the sidecar is the warning <code>closed-phase-ticket</code> and is
+left alone: closing a ticket is the operator&#39;s act in JIRA.</p>
+<p>A retro phase records code that already exists (v0.10.0 §11.8, v0.17.0
+chapter 4), and <code>hsdd-phase-plan</code> writes no phase context for it. Its one
+remaining act is a gate run and a sign-off, which is not a ticket. A phase
+that depends on a retro phase shows the dependency in its description and
+gets no link for it, since nothing blocks it.</p>
+<p>A run with no open phase to publish prints <code>nothing to publish</code> and exits
+0.</p>
+<h3 id="32-unparsed-items"><a class="anchor" href="#32-unparsed-items" aria-hidden="true" tabindex="-1">#</a>3.2 Unparsed items</h3>
+<p>An item of a phase record that the extractor could not parse never stops a
+run. Each one is the warning <code>unparsed</code>, which names the file, the line and
+the effect: a field left out of the description, a review tier left out,
+the dependencies not linked, or the phase not published. The fix belongs to
+<code>hsdd-phase-plan</code>, and the next run after the fix publishes what it can
+then read. A phase heading carries its id or its number, so a level-3
+section under <code>## Phase Plan</code> whose title holds no digit, such as
+<code>### Decisions</code>, is not a phase section and gives no warning. A phase is
+reported as not published in two cases: a section whose title holds a
+digit but cannot be read as a phase, and a row of the summary table that
+has no readable section.</p>
+<h3 id="33-the-epic"><a class="anchor" href="#33-the-epic" aria-hidden="true" tabindex="-1">#</a>3.3 The Epic</h3>
+<p>One run uses one Epic. By default every selected open phase without a
+ticket goes under it.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Flag</th>
+<th>The Epic of this run</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>none</td>
+<td>the current Epic of the sidecar; when the sidecar has none, a new one</td>
+</tr>
+<tr>
+<td><code>--epic new</code></td>
+<td>a new one, which becomes the current Epic</td>
+</tr>
+<tr>
+<td><code>--epic KEY</code></td>
+<td>the existing Epic <code>KEY</code>, which becomes the current Epic and is never edited by this run</td>
+</tr>
+<tr>
+<td><code>--title TEXT</code></td>
+<td>the summary of a new Epic; the default is the root node&#39;s name. It is trimmed, and a title that is empty after trimming is a usage error. It names a new Epic only, so it is a usage error whenever the run would use an existing Epic: with <code>--epic KEY</code>, and with no <code>--epic</code> when the sidecar has a current Epic.</td>
+</tr>
+<tr>
+<td><code>--only ID,ID</code></td>
+<td>restricts the run to these phases; a node id stands for every phase under it. An id that is neither a phase nor a node is a usage error.</td>
+</tr>
+</tbody></table></div>
+<p>A new Epic is created only when the run creates at least one Story.</p>
+<p>A published phase stays in its Epic for good. Moving a ticket to another
+Epic is done by hand, in JIRA and in the sidecar. An operator who wants
+several Epics says so in the prompt, and the skill runs one plan and one
+apply per Epic: for example <code>--epic new --title &quot;Order API&quot; --only shop.api</code>,
+and then <code>--epic new</code> for the rest, which makes a second Epic named after
+the root. A run with no flag after the first of these would put the rest
+under &quot;Order API&quot;, because that Epic is then the current one. The first
+campaign of a tree needs no flag at all; a later campaign starts with
+<code>--epic new</code> and a <code>--title</code>.</p>
+<p><strong>A new Epic is identified by its summary.</strong> When <code>--epic new</code>, or a run
+with no flag and no current Epic, resolves to a summary that an Epic the
+CLI created already has, that Epic is used and nothing is created. The plan
+says so, names the key, and adds that another <code>--title</code> makes a new one. So
+a rerun of an interrupted <code>apply --epic new</code> with the same flags resumes
+under the same Epic, and two Epics the CLI created never share a summary.</p>
+<p>A created Epic has the summary above, the same labels as a Story (§3.4),
+and a fixed description with three headings: <strong>About</strong> (the root&#39;s name
+and purpose), <strong>Source</strong> (the path of the root spec) and <strong>Stories</strong> (each
+of its Stories as <code>{phase-id}: {name}</code>). Its description is rewritten when
+that list or a Story summary changes. Only an Epic that holds a phase this
+run selected, or that receives one of this run&#39;s Stories, is looked at, so
+<code>--only</code> keeps to its own Epics. An Epic given by <code>--epic KEY</code> that the CLI
+did not create gets no label and no edit.</p>
+<h3 id="34-the-story"><a class="anchor" href="#34-the-story" aria-hidden="true" tabindex="-1">#</a>3.4 The Story</h3>
+<ul>
+<li><p><strong>Summary:</strong> <code>{phase-id}: {phase name}</code>, as in
+<code>shop.api.2: Order endpoints</code>. A summary over 255 characters is cut to
+255, with the phase id kept whole.</p>
+</li>
+<li><p><strong>Labels:</strong> <code>hsdd</code>, <code>hsdd-{root id}</code>, then the configured labels, each
+once.</p>
+</li>
+<li><p><strong>Parent:</strong> the run&#39;s Epic.</p>
+</li>
+<li><p><strong>Description</strong>, as Atlassian Document Format, with these headings in
+order. A heading whose source is empty is left out.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Heading</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Scope</td>
+<td>the phase&#39;s <code>Scope</code></td>
+</tr>
+<tr>
+<td>Verification</td>
+<td>the phase&#39;s <code>Verification</code></td>
+</tr>
+<tr>
+<td>Gate</td>
+<td>the resolved gate command, as inline code when it is one line</td>
+</tr>
+<tr>
+<td>Review tier and size</td>
+<td><code>Review tier</code>, <code>Size estimate</code></td>
+</tr>
+<tr>
+<td>Depends on</td>
+<td>each dependency as <code>{phase-id}: {name}</code>, with its state in brackets when it is not open, and the sentence &quot;These tickets are linked as blockers.&quot;</td>
+</tr>
+<tr>
+<td>Contracts</td>
+<td><code>Consumes</code> and <code>Produces</code>, by reference</td>
+</tr>
+<tr>
+<td>Governed by</td>
+<td>the ADR ids</td>
+</tr>
+<tr>
+<td>Waits on</td>
+<td>the open question a contingent phase names</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>the phase id and the path of the node&#39;s spec file</td>
+</tr>
+<tr>
+<td>Implementation context</td>
+<td>&quot;Attached as <code>{file}</code>.&quot; naming the attached file, or a sentence saying that <code>hsdd-config</code> writes the phase context at the start of the phase and that it is not attached yet</td>
+</tr>
+</tbody></table></div>
+<p>Field text is read through a small Markdown subset: <code>- </code> and <code>1. </code>
+lists, nested by two spaces, inline code, bold, and bare <code>http</code> and
+<code>https</code> links. Everything else, such as a table, a code fence or a
+heading, becomes plain paragraph text, so no phase text produces a
+document JIRA would refuse. Ids are shown as they are, because the
+ticket&#39;s reader has the repository.</p>
+</li>
+</ul>
+<p>A Story is edited (summary and description in one call) when the digest of
+its rendered description differs from the one in the sidecar, or when its
+summary in JIRA differs. A Story the CLI adopted (§4.7) has no digest yet:
+it is edited only when its summary differs or the run attaches a new file
+to it.</p>
+<h3 id="35-links"><a class="anchor" href="#35-links" aria-hidden="true" tabindex="-1">#</a>3.5 Links</h3>
+<p>A Blocks link goes from each dependency to the phase that depends on it,
+when the phase is selected and open, the dependency is open or done, and
+both have a ticket after this run. A phase that names itself as a
+dependency gets no link. A link counts as present only in that direction:
+a link in the other direction does not stand for it. A Blocks link between
+two tickets of the sidecar that the plan does not derive is the warning
+<code>link-stale</code> and is never deleted.</p>
+<h3 id="36-the-attachment"><a class="anchor" href="#36-the-attachment" aria-hidden="true" tabindex="-1">#</a>3.6 The attachment</h3>
+<p>The context file of a phase is the first of these files that exists, where
+<code>{dir}</code> is <code>contextDir</code> of the config (default <code>hsdd-context</code>) and
+<code>{method}</code> is the coding method of <code>hsdd/conventions.md</code>:</p>
+<ol>
+<li><code>{dir}/{method}/{phase-id}.md</code>, the derivative of the methods
+<code>superpowers</code> and <code>vanilla</code>; the <code>openspec</code> method has none</li>
+<li><code>{dir}/{phase-id}.md</code>, the generic phase context</li>
+</ol>
+<p>The vanilla plan file, <code>{phase-id}.plan.md</code>, is never attached. Only a
+regular file whose real path is inside the repository is attached. A
+symbolic link, anything else that is not a regular file, and a file reached
+through a link out of the repository are refused: the warning
+<code>context-refused</code> names the phase, the path and why, and the description is
+built as if no file existed. The first candidate that exists decides, so a
+refused derivative does not fall back to the generic file. When no
+file exists, nothing is uploaded and the description says so. The operator
+then uploads the file by hand, or runs <code>apply</code> again once <code>hsdd-config</code> has
+written it.</p>
+<p>The file is uploaded with the media type <code>text/markdown; charset=utf-8</code> as
+<code>{phase-id}.{digest8}.md</code>, where <code>digest8</code> is the first eight hex
+characters of the SHA-256 of its bytes. <code>apply</code> reads the file again for
+the upload; when its SHA-256 is no longer the one of the plan, because the
+file changed while <code>apply</code> ran, nothing is uploaded and the run stops with
+<code>error[apply-failed]</code>, which says to run <code>plan</code> again. A file whose name
+is already on the issue is not uploaded again. A changed file is uploaded
+under its new name, the description is edited to name it, and the old
+attachment stays. A recorded attachment stays current when a later run
+finds no file, so a run from another repository or branch never turns the
+description back. A file over 10 MiB (10,485,760 bytes) is measured and not
+read, is not uploaded, and is the warning <code>attachment-too-large</code>.
+<code>--no-attachments</code> uploads nothing in that run and is the warning
+<code>no-attachments</code>.</p>
+<hr>
+<h2 id="4-the-cli"><a class="anchor" href="#4-the-cli" aria-hidden="true" tabindex="-1">#</a>4. The CLI</h2>
+<h3 id="41-commands-and-flags"><a class="anchor" href="#41-commands-and-flags" aria-hidden="true" tabindex="-1">#</a>4.1 Commands and flags</h3>
+<p>The CLI is <code>jira.mjs</code>, run as <code>node hsdd/scripts/jira/jira.mjs</code> followed by
+a command and its flags, from the project root.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Command</th>
+<th>Flags</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>login</code></td>
+<td><code>--base-url URL</code>, <code>--project KEY</code>, <code>--email ADDRESS</code>, <code>--dialog</code>, <code>--json</code></td>
+<td>Stores the connection (§4.5). Writes no ticket.</td>
+</tr>
+<tr>
+<td><code>plan</code></td>
+<td><code>--epic KEY</code> or <code>--epic new</code>, <code>--title TEXT</code>, <code>--only ID,ID</code>, <code>--no-attachments</code>, <code>--json</code></td>
+<td>The dry run. Reads the tree and JIRA. Writes nothing, anywhere.</td>
+</tr>
+<tr>
+<td><code>apply</code></td>
+<td><code>--epic KEY</code> or <code>--epic new</code>, <code>--title TEXT</code>, <code>--only ID,ID</code>, <code>--no-attachments</code>, <code>--json</code></td>
+<td>Creates, edits, links and attaches. Saves the sidecar after every call.</td>
+</tr>
+</tbody></table></div>
+<p>Each command accepts only its own flags: a flag of another command is a
+usage error (<code>plan does not take --project</code>), as are an unknown flag, a
+flag without its value, and a second command word. <code>--token</code> is refused
+with its own message, because the token is never a flag (§4.5).</p>
+<p><code>apply</code> computes the plan again from its flags, and the skill passes
+<code>apply</code> exactly what it passed <code>plan</code>. <code>apply</code> does not compare its plan
+with the plan that was shown: if the tree, the sidecar or JIRA changed
+between the two commands, <code>apply</code> does what the new plan says, and its
+output lists every write (§4.10). So <code>apply</code> runs right after its <code>plan</code>,
+with the same flags, and <code>plan</code> runs again after a pull, a branch switch or
+an edit of a spec. A check that would close this gap is deferred (§9.3).</p>
+<h3 id="42-exit-codes-and-output"><a class="anchor" href="#42-exit-codes-and-output" aria-hidden="true" tabindex="-1">#</a>4.2 Exit codes and output</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Exit code</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>Success. A warning never changes the exit code.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>An error or a stop. Nothing further is written.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>A usage error.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The connection is not configured: the error <code>not-configured</code>. The output names each missing value.</td>
+</tr>
+</tbody></table></div>
+<p>The plan, the result of <code>apply</code> and the result of <code>login</code> go to stdout.
+Every diagnostic goes to stderr, as <code>error[code]: message</code> or
+<code>warning[code]: message</code>; the output of exit code 3, <code>error[not-configured]</code>,
+adds one line for each missing value, and a plan&#39;s warnings come before
+its text. With <code>--json</code>, stdout carries exactly one JSON object, also on
+failure. On failure the object has <code>ok: false</code> and the code under <code>error</code>,
+with the <code>message</code>, or with the <code>missing</code> values for exit code 3; a run
+stopped by findings also lists them under <code>errors</code>. The token never
+appears in any output.</p>
+<h3 id="43-files"><a class="anchor" href="#43-files" aria-hidden="true" tabindex="-1">#</a>4.3 Files</h3>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">hsdd/jira/config.json                    the repository&#39;s JIRA site and project; committed
+hsdd/jira/tickets.json                   the sidecar, written by apply; committed
+hsdd/scripts/jira/                       the copied scripts
+{config}/hsdd/jira-credentials.json      base URL, email, token; mode 600</code></pre></div>
+<p><code>{config}</code> is <code>XDG_CONFIG_HOME</code> when that variable is set and not empty.
+Otherwise it is <code>.config</code> under the home directory, which is <code>HOME</code>, else
+<code>USERPROFILE</code>, else the home directory the operating system reports. So the
+file is <code>~/.config/hsdd/jira-credentials.json</code> on macOS and Linux, and under
+the user profile on Windows. A location that is not an absolute path,
+because no home directory is found, or the home directory or
+<code>XDG_CONFIG_HOME</code> is relative, is the error <code>credentials-path</code>: the CLI then
+reads no credentials file and writes none, since a relative path would put
+the token in whatever directory the command runs from. The directory has
+mode 700, and the file is written with mode 600 and renamed into place, so
+on macOS and Linux the token is never in a file another user can read. On
+Windows these modes do not restrict access, and the file relies on the
+protection of the user profile.</p>
+<p><code>config.json</code> keys: <code>baseUrl</code>, <code>project</code>, and optionally <code>epicType</code>
+(default <code>Epic</code>), <code>storyType</code> (default <code>Story</code>), <code>linkType</code> (default
+<code>Blocks</code>), <code>labels</code>, <code>contextDir</code> (default <code>hsdd-context</code>) and
+<code>extraFields</code>. An unknown key, or a value of the wrong type, is the error
+<code>config-invalid</code>. So is a <code>project</code> that is not a JIRA project key (ASCII
+letters, digits and underscore, starting with a letter), and a <code>contextDir</code>
+that is not a relative path inside the repository: an absolute path, or a
+path with a <code>..</code> segment. <code>extraFields</code> has the keys <code>epic</code> and <code>story</code>,
+each a map of field id to JSON value merged into the create call of that
+kind of issue. A value that is exactly the string <code>&quot;{summary}&quot;</code> becomes the
+issue&#39;s summary; <code>{summary}</code> inside a longer string is sent as written. A
+field the CLI sets itself keeps the CLI&#39;s value.</p>
+<p>The sidecar holds <code>version: 1</code>, the base URL and the project, the Epics
+(key, id, summary, whether the CLI created it, description digest), the
+current Epic, each phase&#39;s key, id, Epic, description digest and
+attachments (file name, id, digest, which one is current), the links, and
+at most one pending entry. A file with no <code>version</code> or another version than
+1, or whose <code>epics</code> or <code>phases</code> is not an object or whose <code>links</code> is not an
+array, is <code>sidecar-invalid</code>, with a message that says which. <code>config.json</code>,
+the sidecar and the credentials file are each written through a temporary
+file and a rename; when a step fails, the temporary file is removed.
+<code>apply</code> writes the sidecar only when the run does something or binds a
+ticket it found (§4.7); a run with nothing to do writes no file.</p>
+<h3 id="44-the-connection"><a class="anchor" href="#44-the-connection" aria-hidden="true" tabindex="-1">#</a>4.4 The connection</h3>
+<p>The connection is configured when the base URL, the project, the email and
+the token are all known. The path of the credentials file is resolved
+before the file is read (§4.3), so <code>credentials-path</code> comes before any
+other finding about the connection. The base URL comes from
+<code>JIRA_BASE_URL</code>, then <code>config.json</code>, then the credentials file. The email
+and the token come from <code>JIRA_EMAIL</code> and <code>JIRA_API_TOKEN</code>, then the
+credentials file. The project comes from <code>config.json</code> only.</p>
+<p>Two rules keep a committed <code>config.json</code> from sending the token elsewhere:</p>
+<ul>
+<li>A base URL must be <code>https</code>, or <code>http</code> only for the hosts <code>localhost</code>,
+<code>127.0.0.1</code> and <code>[::1]</code>. It is trimmed and loses a trailing slash, and
+its scheme and host are put in lower case, so two spellings of one host
+are one site, for the token and for the sidecar&#39;s site check (§4.7). A
+URL with a user name, a password, a query or a fragment is refused.
+Anything else is refused by <code>login</code> and stops <code>plan</code> and <code>apply</code> with
+<code>base-url-invalid</code>.</li>
+<li>A token from the credentials file goes only to the host it was stored
+with. Any other base URL stops with <code>credentials-host-mismatch</code>, naming
+both hosts; a credentials file that names no host stops the same way. A
+token from the environment is exempt.</li>
+</ul>
+<p><code>JIRA_API_TOKEN</code> is set in the operator&#39;s own shell before the agent
+starts, never through the chat. A token from it that JIRA rejects is
+<code>credentials-rejected</code> with a message that names the variable, because
+<code>login</code> does not replace it.</p>
+<h3 id="45-login"><a class="anchor" href="#45-login" aria-hidden="true" tabindex="-1">#</a>4.5 <code>login</code></h3>
+<p><code>login</code> writes the base URL, the email and the token to the credentials
+file, which holds one site at a time, and then <code>baseUrl</code> and <code>project</code> to
+<code>hsdd/jira/config.json</code>, keeping every other key. The credentials file
+comes first, so a failed write of it leaves the committed <code>config.json</code>
+unchanged. Before it asks for anything, <code>login</code> resolves the path of the
+credentials file and stops with <code>credentials-path</code> when it has none (§4.3).
+Each of the first three values is its flag when one is given, otherwise the
+known value (the email only when it was stored for the same host). On a
+terminal without <code>--dialog</code>, an unknown value is asked for. With
+<code>--dialog</code>, or without a terminal, an unknown value is the error
+<code>missing-value</code>, which names its flag. A project key must be a JIRA project
+key, as in §4.3; a key with a dash is refused as a ticket key.</p>
+<p>The token is never a flag. It comes from one of three places:</p>
+<ol>
+<li><code>--dialog</code>: a native dialog, <code>osascript</code> on macOS and <code>zenity</code> on Linux
+when <code>DISPLAY</code> or <code>WAYLAND_DISPLAY</code> is set; there is none on Windows. An
+agent uses this route, so the CLI never prompts on a terminal. On
+macOS the dialog shows the text &quot;Paste the JIRA API token. It is stored
+in your home directory, mode 600.&quot;; on Linux it shows a password field
+only. A cancelled or empty dialog is the error <code>token</code>, writes nothing
+and says so; a cancel is error -128 of <code>osascript</code> or status 1 of
+<code>zenity</code>. Any other failure means that the dialog could not open: the
+error <code>token</code> gives the program&#39;s status or error number, never its
+output, and names the route through the operator&#39;s own terminal.</li>
+<li>A terminal: a prompt whose input is not echoed. A prompt that is closed
+without an answer (Ctrl-C, Ctrl-D, the end of the input) ends the login
+with nothing written: <code>missing-value</code> for a value, <code>token</code> for the
+token. Every exit closes the prompt and takes the terminal out of raw
+mode.</li>
+<li><code>JIRA_API_TOKEN</code>, when there is neither a dialog nor a terminal. Without
+it, the error is <code>token</code>.</li>
+</ol>
+<p><code>login</code> always asks for the token, also when the credentials file holds
+one for the same site (§9.3). A second repository on the same site runs
+<code>login</code> with its own project key, and the operator types the token again or
+creates a second token; the credentials file keeps the last one.</p>
+<p>The token is trimmed, and a token that is empty after trimming is the error
+<code>token</code>, as for an empty dialog. Before writing anything, <code>login</code> reads
+<code>/myself</code> with the new values. A rejected token writes nothing and says that
+JIRA rejected the credentials. On success the output names the account&#39;s
+display name and each file it wrote. The token appears only in the
+<code>Authorization</code> header and in the credentials file.</p>
+<h3 id="46-plan-and-apply"><a class="anchor" href="#46-plan-and-apply" aria-hidden="true" tabindex="-1">#</a>4.6 <code>plan</code> and <code>apply</code></h3>
+<p>Both run the same steps up to the first write:</p>
+<ol>
+<li><strong>Read the configuration and the tree</strong> into the phases, their states
+and their context files, and read the sidecar. A missing <code>hsdd/spec/</code> is
+the error <code>no-tree</code>, and a sidecar that cannot be read, or that §4.3
+refuses, is <code>sidecar-invalid</code>, both before any network call. A usage
+error of the flags (§3.3) also comes here.</li>
+<li><strong>Resolve the connection</strong> (§4.4): the path of the credentials file
+first, which is <code>credentials-path</code> when there is none, then the four
+values, or exit 3.</li>
+<li><strong>Preflight.</strong> Read <code>/myself</code>, the project, the issue types by name and
+the link type by name. A project the account cannot see is the error
+<code>preflight</code>. So is a type or link name the project does not offer, and
+that message lists the names the project does offer.</li>
+<li><strong>Read JIRA.</strong> Each key of the sidecar and the key of <code>--epic KEY</code> is
+read directly. A search on the label <code>hsdd-{root id}</code> in the project
+finds what the sidecar lacks, and the parent of a found issue is read
+when the search did not return it. Every page has a shape the CLI
+checks, and a search ends on its last page or on an empty page; a
+repeated page token, and a search that has not ended after 100 pages, are
+the error <code>http</code>, since a partial result could miss a Story.</li>
+<li><strong>Reconcile</strong> the tree, the sidecar and what JIRA holds into a list of
+actions, warnings and stops (§4.7). This step is pure.</li>
+<li><strong>Check the required fields</strong> of each issue type the run will create. A
+required field with no default that the CLI does not set and
+<code>extraFields</code> does not supply is <code>error[preflight]</code>, naming each field
+and where to supply it. Metadata that cannot be read is the warning
+<code>preflight-fields-unknown</code>.</li>
+<li><code>plan</code> prints the result (§4.10). <code>apply</code> runs the actions in this
+order: the Epic, the Stories in dependency order, the links, the
+attachments, then the description edits. A stop means no action runs.</li>
+</ol>
+<h3 id="47-reconcile"><a class="anchor" href="#47-reconcile" aria-hidden="true" tabindex="-1">#</a>4.7 Reconcile</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Finding</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The sidecar&#39;s base URL or project differs from the connection; base URLs that differ only in the case of the scheme or the host are the same site</td>
+<td>stop <code>sidecar-site-mismatch</code></td>
+</tr>
+<tr>
+<td>A labelled issue of the Story type, not in the sidecar, whose summary starts with a known <code>{phase-id}: </code></td>
+<td>bound to that phase, warning <code>adopted</code> naming phase and key. This is how a lost sidecar, or a crash between JIRA&#39;s answer and the sidecar write, is repaired.</td>
+</tr>
+<tr>
+<td>A labelled issue of the Epic type, not in the sidecar</td>
+<td>bound as an Epic the CLI created, warning <code>adopted</code></td>
+</tr>
+<tr>
+<td>A labelled issue of any other type, or a labelled Story whose summary starts with no phase id</td>
+<td>warning <code>orphan-ticket</code>, left alone</td>
+</tr>
+<tr>
+<td>An adopted Story whose parent is not in the sidecar and was not returned by the label search</td>
+<td>the parent, read directly, is recorded as an Epic the CLI created when it is of the Epic type and carries the label <code>hsdd-{root id}</code>; otherwise as an Epic the CLI did not create, which is never edited</td>
+</tr>
+<tr>
+<td>The sidecar names no current Epic after adoption</td>
+<td>the current Epic is the parent of the adopted Story with the highest issue id, or, with no such Story, the adopted Epic with the highest issue id. The <code>adopted</code> warning names it.</td>
+</tr>
+<tr>
+<td>A file on a phase&#39;s issue, named as §3.6 names it, that the sidecar lacks</td>
+<td>recorded; it becomes the current attachment when it is the newest of the phase&#39;s files on the issue</td>
+</tr>
+<tr>
+<td>A Blocks link JIRA shows that the tree derives and the sidecar lacks</td>
+<td>recorded</td>
+</tr>
+<tr>
+<td>A pending entry that neither the sidecar&#39;s keys nor the label search accounts for</td>
+<td>stop <code>create-unconfirmed</code>, naming the summary</td>
+</tr>
+<tr>
+<td>Two or more Stories for one phase; the label search also finds a closed one</td>
+<td>stop <code>duplicate-tickets</code>, naming each</td>
+</tr>
+<tr>
+<td>A sidecar key JIRA no longer has</td>
+<td>stop <code>ticket-missing</code>. The operator restores the ticket or removes the entry. Nothing is recreated on the CLI&#39;s own judgment.</td>
+</tr>
+<tr>
+<td>A sidecar phase that is no longer in the tree</td>
+<td>warning <code>orphan-ticket</code>, left alone</td>
+</tr>
+<tr>
+<td>A phase that gets no Story (retired, dropped, done or retro) with a ticket in the sidecar</td>
+<td>warning <code>closed-phase-ticket</code>, left alone</td>
+</tr>
+<tr>
+<td><code>--epic KEY</code> that JIRA does not have, or that is not of the Epic type</td>
+<td>stop <code>epic-invalid</code>; a valid key is recorded as JIRA answers it, not as typed</td>
+</tr>
+<tr>
+<td>A context file that §3.6 refuses, for a selected open phase</td>
+<td>warning <code>context-refused</code>, naming the phase, the path and why</td>
+</tr>
+</tbody></table></div>
+<h3 id="48-the-pending-entry"><a class="anchor" href="#48-the-pending-entry" aria-hidden="true" tabindex="-1">#</a>4.8 The pending entry</h3>
+<p>JIRA&#39;s search can lag a create by some seconds, so the label search alone
+does not protect a rerun that follows a crash at once. Before each call
+that creates an Epic or a Story, <code>apply</code> writes a pending entry to the
+sidecar with the kind, the summary and the phase, and replaces it with the
+key when JIRA answers. A run that finds a pending entry looks for an issue
+of that kind&#39;s type with that summary and the label. Found, it is bound
+like any adopted ticket. Not found, the run stops with
+<code>create-unconfirmed</code>: the operator checks JIRA, then reruns after a moment
+or removes the entry.</p>
+<p>A create that JIRA refused with a 4xx answer leaves no pending entry. Any
+other failure keeps it, because a 5xx answer, an answer without a key or a
+lost connection may follow a create that JIRA did apply.</p>
+<h3 id="49-retries-and-failures"><a class="anchor" href="#49-retries-and-failures" aria-hidden="true" tabindex="-1">#</a>4.9 Retries and failures</h3>
+<p>HTTP 429 and 503 are retried up to three times. A <code>Retry-After</code> header is
+honored, each wait capped at 30 seconds; without one the waits are 1, 2
+and 4 seconds. A call that creates something (an issue, a link, an
+attachment) is retried on 429 only: a 503 may follow a create that JIRA
+did apply, and a blind retry would make a second one.</p>
+<p>An empty or unreadable <code>Retry-After</code> counts as absent.</p>
+<p>JIRA&#39;s answer 401 is <code>credentials-rejected</code>, 403 is <code>forbidden</code>, and any
+other failed answer is <code>http</code>, each with JIRA&#39;s own message. Before the
+message is cut, the token, the base64 credential of the <code>Authorization</code>
+header and the base64 of the token alone are removed from the whole answer.
+Each value of the message is then put on one line, without control
+characters, and cut at 200 characters; the same holds for every summary and
+type name from JIRA that a message or the plan shows. The CLI does not
+follow redirects: a 3xx answer is <code>http</code>, naming the status and the target
+host only. Every request has a timeout of 60 seconds, and an upload one of
+300 seconds. A site that cannot be reached, a request that timed out and an
+answer whose body cannot be read are <code>unreachable</code>: the message names the
+host, then that the request timed out or the error code of the cause (such
+as <code>ENOTFOUND</code>) when there is one, and says that behind a proxy
+<code>NODE_USE_ENV_PROXY=1</code> is needed where the Node version supports it, since
+Node&#39;s built-in <code>fetch</code> may ignore <code>HTTPS_PROXY</code>. A failure of a write
+during <code>apply</code> ends the run with <code>error[apply-failed]</code>, exit 1, the phase
+and the call named, and the sidecar holding every key created so far.</p>
+<p>The other errors, each with exit 1, are <code>write-failed</code>, when <code>login</code> cannot
+write <code>config.json</code> or the credentials file, or <code>apply</code> cannot write the
+sidecar before its first call; <code>credentials-path</code> (§4.3); <code>missing-value</code>
+and <code>token</code> (§4.5); and <code>internal</code>, a fault of the CLI itself, with the
+message of the fault; any other throw inside <code>login</code>, <code>plan</code> or <code>apply</code>
+ends as <code>internal</code>, with one JSON object under <code>--json</code>. A usage error is
+<code>usage</code>, with exit 2, apart from a project key that is not a JIRA project
+key and that <code>login</code> reads from its prompt, which is <code>usage</code> with exit 1.</p>
+<h3 id="410-the-output-of-plan"><a class="anchor" href="#410-the-output-of-plan" aria-hidden="true" tabindex="-1">#</a>4.10 The output of <code>plan</code></h3>
+<p>The plan&#39;s text lists, in order: the site, the project and the account;
+the Epic (new, or existing with its key and summary); the Epics whose
+description is rewritten, in a part of their own, also when the run has no
+Epic line; the Stories to create and to edit; the links; the attachments
+with their sizes in bytes; the phases that are skipped and why. Every
+action has a line. Its last line is
+<code>nothing was written; run apply with the same flags</code>, or
+<code>nothing to publish</code> when there is no action. The warnings are on stderr
+(§4.2).</p>
+<p>The output of <code>apply</code> lists every write: the Epic, with <code>(created)</code> when
+the run created it; each phase it wrote, with its key and what was done;
+and the Epics whose description it rewrote, in a part of their own.</p>
+<hr>
+<h2 id="5-the-skill"><a class="anchor" href="#5-the-skill" aria-hidden="true" tabindex="-1">#</a>5. The Skill</h2>
+<h3 id="51-role-and-packaging"><a class="anchor" href="#51-role-and-packaging" aria-hidden="true" tabindex="-1">#</a>5.1 Role and packaging</h3>
+<p><code>hsdd-jira</code> is the fourteenth skill. Its <code>SKILL.md</code> tells the agent that
+the script does everything and that the skill only runs it and shows what
+it printed. Its <code>scripts/</code> directory holds <code>jira.mjs</code>, <code>VERSION</code> and
+<code>lib/</code>, Node 20 or later with no dependency, and two files copied from
+<code>hsdd-summary/scripts/</code>, <code>md.mjs</code> and <code>extract-plan.mjs</code>, kept
+byte-identical by a test. The directory is copied verbatim to
+<code>hsdd/scripts/jira/</code> when that directory is missing or its <code>VERSION</code>
+differs from the skill&#39;s, under the bundled-script copy rule (v0.11.0
+§4.3). Every command runs from the project root, the directory that holds
+<code>hsdd/</code>; under the standalone-spec-repo profile that is an implementation
+repository, because the context files live there. The skill text names no
+client-specific feature as required.</p>
+<h3 id="52-invocation"><a class="anchor" href="#52-invocation" aria-hidden="true" tabindex="-1">#</a>5.2 Invocation</h3>
+<p>The slash command is <code>/hsdd-jira</code>. The skill:</p>
+<ol>
+<li><p><strong>Plans.</strong> It maps the request to flags and runs <code>plan</code>. The only
+mapping is what the operator states: which Epic and which phases.</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">node hsdd/scripts/jira/jira.mjs plan [--epic KEY|new] [--title TEXT] [--only ID,ID] [--no-attachments]</code></pre></div>
+</li>
+<li><p><strong>Sets up the connection on exit code 3.</strong> It asks for each value the
+output names as missing and says what it is: the base URL is the site
+address up to and including <code>.atlassian.net</code>, the project is the key
+before the dash of a ticket, the email is the one of the operator&#39;s
+Atlassian account. It tells the operator to create an API token at
+<code>https://id.atlassian.com/manage-profile/security/api-tokens</code>, says
+that a dialog will ask for it and that it must not be pasted into the
+chat, and waits until the operator says the token is created. Then it
+runs the login with the longest timeout the client allows, since the
+operator types the token into a dialog. It passes as flags only the
+values the operator gave; <code>login</code> keeps the stored or configured value
+of a flag that is left out:</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">node hsdd/scripts/jira/jira.mjs login --dialog [--base-url URL] [--project KEY] [--email ADDRESS]</code></pre></div>
+<p>When no dialog can open, the operator runs
+<code>node hsdd/scripts/jira/jira.mjs login</code> in their own terminal and says
+when it is done. Then the skill runs <code>plan</code> again. When the operator
+asks to set up the connection again, for example after a rejected
+token, the skill runs the same login and stops: no <code>plan</code>, no <code>apply</code>.</p>
+</li>
+<li><p><strong>Shows the plan as printed</strong> and asks for a go-ahead. This is a hard
+gate: <code>apply</code> runs only after the operator has seen this plan and said
+yes in this session.</p>
+</li>
+<li><p><strong>Applies</strong> with the same flags, prints the output as it is, and says
+which path to commit: <code>hsdd/jira/</code>, inside the submodule under the
+standalone-spec-repo profile.</p>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-text">node hsdd/scripts/jira/jira.mjs apply [the same flags]</code></pre></div>
+</li>
+</ol>
+<p>The skill never asks for a token, never reads one from the chat, never
+passes one to a command, never writes one to a file, never reads the
+credentials file, never edits <code>tickets.json</code>, and never changes a spec to
+make a run pass. When a token appears in the chat anyway, it is not used
+and not repeated: the operator is told to revoke it and create a new one.
+After any stop or error, the skill shows the CLI&#39;s message as printed and
+waits. It runs no command again on its own, and it never fixes or
+explains away a stop. Exit code 3 is the only output it acts on.</p>
+<h3 id="53-files"><a class="anchor" href="#53-files" aria-hidden="true" tabindex="-1">#</a>5.3 Files</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Path</th>
+<th>Written by</th>
+<th>Holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>skills/hsdd-jira/SKILL.md</code>, <code>commands/hsdd-jira.md</code></td>
+<td>this release</td>
+<td>the skill and its slash command</td>
+</tr>
+<tr>
+<td><code>hsdd/scripts/jira/</code></td>
+<td>the first run, by copy</td>
+<td>the scripts</td>
+</tr>
+<tr>
+<td><code>hsdd/jira/config.json</code></td>
+<td><code>login</code>; the operator may add the optional keys</td>
+<td>the site, the project and the options of §4.3</td>
+</tr>
+<tr>
+<td><code>hsdd/jira/tickets.json</code></td>
+<td><code>apply</code></td>
+<td>the sidecar</td>
+</tr>
+<tr>
+<td><code>{config}/hsdd/jira-credentials.json</code> (§4.3)</td>
+<td><code>login</code></td>
+<td>the base URL, the email and the token, outside the repository</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="6-edits-to-existing-skills"><a class="anchor" href="#6-edits-to-existing-skills" aria-hidden="true" tabindex="-1">#</a>6. Edits to Existing Skills</h2>
+<p>No existing skill, command or script changes. <code>hsdd-phase-plan</code> and
+<code>hsdd-config</code> write what <code>hsdd-jira</code> publishes, and neither of them knows
+about it. <code>hsdd-auto</code> does not run it. The vendored <code>md.mjs</code> and
+<code>extract-plan.mjs</code> are copies, and <code>hsdd-summary</code>&#39;s originals are
+unchanged.</p>
+<hr>
+<h2 id="7-compatibility"><a class="anchor" href="#7-compatibility" aria-hidden="true" tabindex="-1">#</a>7. Compatibility</h2>
+<h3 id="71-upgrading-to-v0180-is-additive"><a class="anchor" href="#71-upgrading-to-v0180-is-additive" aria-hidden="true" tabindex="-1">#</a>7.1 Upgrading to v0.18.0 is additive</h3>
+<p>Upgrading means reinstalling the fourteen skills. No existing artifact is
+rewritten. v0.10.0 §15.1&#39;s table gains these rows:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Change</th>
+<th>Effect on an existing project</th>
+<th>Implemented in v0.18.0 by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hsdd-jira</code> and <code>hsdd/scripts/jira/</code> (chapters 4, 5)</td>
+<td>Opt-in. A project that never runs it is unaffected.</td>
+<td><code>hsdd-jira</code></td>
+</tr>
+<tr>
+<td><code>hsdd/jira/config.json</code> and <code>hsdd/jira/tickets.json</code> (§4.3)</td>
+<td>New files, written only by <code>login</code> and <code>apply</code>, read by no other skill.</td>
+<td><code>hsdd-jira</code></td>
+</tr>
+<tr>
+<td>The credentials file (§4.3)</td>
+<td>Outside the repository, under the operator&#39;s home directory or <code>XDG_CONFIG_HOME</code>.</td>
+<td><code>hsdd-jira</code></td>
+</tr>
+</tbody></table></div>
+<h3 id="72-artifact-stability"><a class="anchor" href="#72-artifact-stability" aria-hidden="true" tabindex="-1">#</a>7.2 Artifact stability</h3>
+<p>The keys of <code>config.json</code> and the shape of the sidecar (<code>version: 1</code>) are
+new. They are not yet part of v0.10.0 §15.3&#39;s frozen set: the live
+acceptance (§10.3) may still change the client, and the sidecar&#39;s shape is
+frozen only after it (§9.3).</p>
+<h3 id="73-edits-to-earlier-text"><a class="anchor" href="#73-edits-to-earlier-text" aria-hidden="true" tabindex="-1">#</a>7.3 Edits to earlier text</h3>
+<ul>
+<li>v0.10.0 §1.5, as v0.12.0 §7.3 amended it: &quot;Thirteen skills&quot; becomes
+&quot;Fourteen skills&quot;; the table gains this document&#39;s §5.1 row; the chain
+diagram gains the line
+<code>hsdd-jira (any time after phase planning) -&gt; publishes the open phases as tickets, by script</code>.</li>
+<li>v0.10.0 §14.1: the layout tree gains <code>hsdd/jira/</code> and
+<code>hsdd/scripts/jira/</code>.</li>
+<li>v0.10.0 §15.1: the rows of §7.1 are appended.</li>
+<li>v0.10.0 §18.1: the rows of §9.1 and §9.2 are appended, with the
+provenance <code>reasoned-only</code> until the live acceptance.</li>
+<li>v0.10.0 chapter 19: the terms of §7.4 are appended.</li>
+</ul>
+<h3 id="74-glossary-additions"><a class="anchor" href="#74-glossary-additions" aria-hidden="true" tabindex="-1">#</a>7.4 Glossary additions</h3>
+<p>Ready phase, open phase, current Epic, sidecar, context file, pending
+entry: each as chapter 2 defines them.</p>
+<hr>
+<h2 id="8-evidence-informative"><a class="anchor" href="#8-evidence-informative" aria-hidden="true" tabindex="-1">#</a>8. Evidence (informative)</h2>
+<h3 id="81-what-was-tested-and-how"><a class="anchor" href="#81-what-was-tested-and-how" aria-hidden="true" tabindex="-1">#</a>8.1 What was tested, and how</h3>
+<p>The CLI was built test first, one module at a time, and a fresh reviewer
+read the work of each task.</p>
+<ul>
+<li><strong>The pure modules</strong> (the description, the Markdown subset, the Epic
+choice, the selection, the summaries, reconcile and the rendering) are
+tested with data: each reconcile rule on its own, the description for
+each combination of fields, phase text that is not the subset (a table,
+a code fence, a pipe, an emoji, 20,000 characters), the Epic flags,
+<code>--only</code>, and the choice and naming of the attachment.</li>
+<li><strong>The shell</strong> is tested against an in-process fake of JIRA on <code>node:http</code>
+at a loopback address. The fake was written from Atlassian&#39;s published
+OpenAPI file for JIRA Cloud REST v3, not from a live site, and it answers
+only the endpoints the CLI uses. The tests run a full <code>plan</code> and <code>apply</code>,
+a second <code>apply</code> that writes nothing, an <code>apply</code> that loses JIRA&#39;s
+answers after a number of calls and is then rerun, an <code>apply</code> after the
+sidecar is deleted, a rerun under a search that lags a lost create, a
+429 with <code>Retry-After</code>, the preflight errors, both token rules, and exit
+code 3 with each value missing.</li>
+<li><strong>Text tests</strong> hold the skill&#39;s fixed sentences and its table of codes
+against the codes in the scripts, the vendored copies, the hard gate, and
+this release&#39;s documents.</li>
+<li><strong>The live suite</strong>, <code>test/jira-live.test.mjs</code>, is written and is skipped
+unless <code>HSDD_TEST_JIRA_PROJECT</code> is set. Its scenario also runs against
+the fake on every test run, so its own code is exercised.</li>
+</ul>
+<p>At commit <code>2bd1147</code>, the fifteen files <code>test/jira-*.test.mjs</code> that test
+the code (all but <code>jira-release-text</code>, which tests this release&#39;s
+documents) held 322 tests: 321 passed, and one, the live suite, was
+skipped. Without <code>HSDD_TEST_JIRA_PROJECT</code>, no test reaches beyond the
+loopback address.</p>
+<p>The build and its reviews found these defects and unsafe rules, and each
+became a rule of this document:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Finding</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A create that JIRA answered with 503 may have been applied, and a retry could make a second ticket.</td>
+<td>A call that creates something is retried on 429 only (§4.9).</td>
+</tr>
+<tr>
+<td>Clearing the pending entry on any error answer to a create would let a rerun after a 5xx answer create the ticket again.</td>
+<td>The pending entry is cleared only on a 4xx answer (§4.8).</td>
+</tr>
+<tr>
+<td>A labelled Bug whose summary started with a phase id was taken over as the phase&#39;s ticket and edited.</td>
+<td>Only an issue of the Story type is adopted for a phase (§4.7).</td>
+</tr>
+<tr>
+<td><code>plan</code> and <code>apply</code> accepted <code>login</code>&#39;s flags and ignored them.</td>
+<td>Each command accepts only its own flags (§4.1).</td>
+</tr>
+<tr>
+<td>Warnings were printed inside the plan on stdout, and a failed <code>apply</code> printed its error there too.</td>
+<td>Every diagnostic goes to stderr (§4.2).</td>
+</tr>
+<tr>
+<td>A credentials file that named no host let its token go to any host.</td>
+<td>Such a file stops with <code>credentials-host-mismatch</code> (§4.4).</td>
+</tr>
+<tr>
+<td><code>login</code> overwrote a <code>config.json</code> that did not parse, losing its keys.</td>
+<td><code>login</code> refuses with <code>config-invalid</code> and writes nothing.</td>
+</tr>
+<tr>
+<td>The Epic&#39;s description left out the root&#39;s name.</td>
+<td>The About heading holds the name and the purpose (§3.3).</td>
+</tr>
+<tr>
+<td>With no home directory in the environment, the credentials file went to a relative path, inside the directory the command ran from.</td>
+<td>The path is always absolute, or the run stops with <code>credentials-path</code> and writes nothing (§4.3).</td>
+</tr>
+<tr>
+<td>A <code>--title</code> given with no <code>--epic</code> while a current Epic existed was ignored.</td>
+<td>It is a usage error (§3.3).</td>
+</tr>
+<tr>
+<td>The login in a terminal crashed when it opened its prompt, and left the terminal in raw mode.</td>
+<td>The prompt is tested over streams, and every exit closes it and leaves raw mode (§4.5).</td>
+</tr>
+<tr>
+<td>An error text that echoed the request carried the base64 credential, and a cut could leave the start of the token.</td>
+<td>Every form of the token is removed from the whole answer before any cut (§4.9).</td>
+</tr>
+<tr>
+<td>A context file that was a symbolic link, or a <code>contextDir</code> outside the repository, uploaded a file from outside the repository.</td>
+<td>Only a regular file inside the repository is attached (§3.6), and <code>contextDir</code> is a relative path inside it (§4.3).</td>
+</tr>
+<tr>
+<td>Run through a symbolic link to its directory, the CLI printed nothing and exited 0.</td>
+<td>The CLI compares real paths to know that it was run.</td>
+</tr>
+<tr>
+<td>A run with no Epic line could rewrite an Epic&#39;s description that the plan did not show.</td>
+<td>The Epic edits are a part of their own in the plan and in the output of <code>apply</code> (§4.10).</td>
+</tr>
+</tbody></table></div>
+<h3 id="82-the-live-run-and-what-no-test-has-shown-yet"><a class="anchor" href="#82-the-live-run-and-what-no-test-has-shown-yet" aria-hidden="true" tabindex="-1">#</a>8.2 The live run, and what no test has shown yet</h3>
+<p>One run against a real JIRA Cloud project happened on 2026-12-16, with the
+code at <code>3777bdf</code>, and it passed. Its report is
+<code>review/2026-12-15-v0_18-jira/live-probe.md</code>. It covered the login by the
+dialog on macOS, <code>plan</code>, <code>apply</code>, a second <code>apply</code> without a write, the
+tickets found by their label without the sidecar, edits, and the scenario
+of the live suite. It confirmed the direction of a Blocks link, the parent
+on create, the labels, the attachment upload, the description on create
+and on edit, the answers to a create and an edit, and the label search,
+which returned each new ticket within seconds. Its two findings are fixed.
+The fix of the false <code>unparsed</code> warning (§3.2) makes no JIRA call, and a
+later read-only <code>plan</code> on the same site printed no such warning. The media
+type of an attachment (§3.6) and the timeout of an upload (§4.9) are
+tested against the fake only.</p>
+<p>Not yet confirmed on a real site:</p>
+<ul>
+<li>an <code>apply</code> interrupted in the middle of its run;</li>
+<li><code>login</code> typed into a real terminal;</li>
+<li>the token dialog on Linux, and the lack of one on Windows: the run was
+on macOS;</li>
+<li>a 429 answer;</li>
+<li>a summary of 255 characters, and a description over JIRA&#39;s size limit;</li>
+<li>that JIRA lists an issue&#39;s attachments in upload order: the run had one
+file on each Story, and reconcile takes the last file on an issue as the
+newest (§4.7);</li>
+<li>a site in another display language;</li>
+<li>the walkthrough of the skill text by an agent that has only the skill;</li>
+<li>the cleanup of the live suite: JIRA answered 403 to each delete, and the
+token of that run may lack the right to delete issues through the API.</li>
+</ul>
+<p>No test runs behind a real proxy. The owner decides whether this run is
+the acceptance before the release is merged (§10.3); until then, every
+decision of chapter 9 is <code>reasoned-only</code>.</p>
+<hr>
+<h2 id="9-decisions"><a class="anchor" href="#9-decisions" aria-hidden="true" tabindex="-1">#</a>9. Decisions</h2>
+<h3 id="91-settled-the-owners-rulings"><a class="anchor" href="#91-settled-the-owners-rulings" aria-hidden="true" tabindex="-1">#</a>9.1 Settled: the owner&#39;s rulings</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Decision</th>
+<th>By</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The publication is a Node CLI, with no model in the data path.</td>
+<td>The owner, 2026-12-15.</td>
+<td>reasoned-only</td>
+</tr>
+<tr>
+<td>The skill is a thin wrapper that runs the CLI and helps only with the setup of the connection.</td>
+<td>The owner, 2026-12-15.</td>
+<td>reasoned-only</td>
+</tr>
+<tr>
+<td>One Epic by default; any other grouping is stated in the prompt.</td>
+<td>The owner, 2026-12-15.</td>
+<td>reasoned-only</td>
+</tr>
+<tr>
+<td>Only ready phases are published.</td>
+<td>The owner, 2026-12-15.</td>
+<td>reasoned-only</td>
+</tr>
+<tr>
+<td>The implementation context is attached only when the file exists.</td>
+<td>The owner, 2026-12-15.</td>
+<td>reasoned-only</td>
+</tr>
+</tbody></table></div>
+<h3 id="92-settled-the-other-calls"><a class="anchor" href="#92-settled-the-other-calls" aria-hidden="true" tabindex="-1">#</a>9.2 Settled: the other calls</h3>
+<p>These are the author&#39;s calls, in the design record or during the build.
+The owner has not commented on them; each is open to his correction.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Choice</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>plan</code> needs the connection; there is no offline plan.</td>
+<td>A plan that does not read JIRA cannot say what exists, so it would show writes that <code>apply</code> does not make.</td>
+</tr>
+<tr>
+<td><code>login</code> checks the token against <code>/myself</code> before writing.</td>
+<td>A wrong token is found at the setup, not at the first <code>apply</code>.</td>
+</tr>
+<tr>
+<td>The token is never a flag.</td>
+<td>A flag lands in the shell history and in the agent&#39;s transcript.</td>
+</tr>
+<tr>
+<td>The Epic flags and the current-Epic rule (§3.3).</td>
+<td>One Epic by default, as ruled; a later campaign is one flag away.</td>
+</tr>
+<tr>
+<td><code>--only</code> selects phases, and a node id stands for its phases.</td>
+<td>The ruling leaves other groupings to the prompt; this is the one the prompt needs.</td>
+</tr>
+<tr>
+<td>An unparsed item warns and never stops a run.</td>
+<td>The fix belongs to <code>hsdd-phase-plan</code>, and the next run after the fix publishes what it can then read.</td>
+</tr>
+<tr>
+<td>The generic phase context is the fallback attachment.</td>
+<td>A project on the <code>openspec</code> method has no derivative.</td>
+</tr>
+<tr>
+<td>A recorded attachment is never withdrawn.</td>
+<td>A run from another branch or repository would otherwise turn the description back.</td>
+</tr>
+<tr>
+<td>The files live under <code>hsdd/jira/</code> and under <code>.config/hsdd/</code> in the home directory.</td>
+<td>The site and the sidecar belong to the repository; the token does not.</td>
+</tr>
+<tr>
+<td>Exit code 3 for a connection that is not configured.</td>
+<td>It is the one output the skill acts on.</td>
+</tr>
+<tr>
+<td>JIRA Cloud only.</td>
+<td>REST v3 with an email and an API token; Data Center and Server authenticate differently.</td>
+</tr>
+<tr>
+<td>A retro phase gets no ticket.</td>
+<td>Its one remaining act is a gate run and a sign-off, which is not a ticket.</td>
+</tr>
+<tr>
+<td>Epics carry the labels and are adopted like Stories.</td>
+<td>A lost sidecar is rebuilt from the label search alone.</td>
+</tr>
+<tr>
+<td>A new Epic is identified by its summary.</td>
+<td>A rerun of an interrupted <code>apply --epic new</code> resumes under the same Epic.</td>
+</tr>
+<tr>
+<td>The pending entry and the <code>create-unconfirmed</code> stop.</td>
+<td>The label search can lag a create by some seconds.</td>
+</tr>
+<tr>
+<td>A call that creates something is retried on 429 only (build).</td>
+<td>A ticket created twice is an anti-goal of the design, and it outranks one transient failure that the operator reruns.</td>
+</tr>
+<tr>
+<td>The pending entry is kept unless JIRA refused the create with a 4xx answer (build).</td>
+<td>The same reason.</td>
+</tr>
+<tr>
+<td>Each command accepts only its own flags, and every diagnostic goes to stderr (build).</td>
+<td>A flag that is silently ignored makes the operator believe it took effect.</td>
+</tr>
+<tr>
+<td>Only an issue of the Story type is adopted for a phase (build).</td>
+<td>A Bug or a Task that happens to carry the label is not the phase&#39;s ticket.</td>
+</tr>
+<tr>
+<td>The credentials file is never read or written at a relative path; with no home directory the CLI stops with <code>credentials-path</code> (build).</td>
+<td>A relative path would put the token inside whatever directory the command runs from, which may be a repository.</td>
+</tr>
+<tr>
+<td><code>--title</code> with no <code>--epic</code> is a usage error when a current Epic exists (build).</td>
+<td>The run would use the current Epic and ignore the title, and a flag that is silently ignored makes the operator believe it took effect.</td>
+</tr>
+<tr>
+<td>A refused derivative context file does not fall back to the generic file (build).</td>
+<td>The derivative is the file the method writes for the session; attaching another file in its place would hide the refusal.</td>
+</tr>
+<tr>
+<td>A sidecar with no <code>version</code> is <code>sidecar-invalid</code> (build).</td>
+<td>The CLI always writes version 1, so a file without one was not written by it.</td>
+</tr>
+</tbody></table></div>
+<h3 id="93-deferred"><a class="anchor" href="#93-deferred" aria-hidden="true" tabindex="-1">#</a>9.3 Deferred</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Item</th>
+<th>Why not now</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Freezing the sidecar&#39;s shape and the keys of <code>config.json</code> in v0.10.0 §15.3.</td>
+<td>After the live acceptance, which may still change the client.</td>
+</tr>
+<tr>
+<td>Passing the sidecar&#39;s issue ids to the search for read-after-write consistency.</td>
+<td>In the one live run the search returned each new ticket within seconds (§8.2); the pending entry already covers a crash.</td>
+</tr>
+<tr>
+<td>Cutting a description that is longer than JIRA accepts.</td>
+<td>JIRA&#39;s limit is not confirmed: the one live run sent no description over it (§8.2).</td>
+</tr>
+<tr>
+<td>Transitions, comments, sprints, story points and assignees.</td>
+<td>The CLI issues GET, POST and PUT only. Each of these is the team&#39;s own use of JIRA.</td>
+</tr>
+<tr>
+<td>A step of <code>hsdd-auto</code> that publishes.</td>
+<td>Publishing needs the operator&#39;s go-ahead on a plan, which an unattended run cannot give.</td>
+</tr>
+<tr>
+<td>JIRA Data Center and Server.</td>
+<td>A second authentication and a second API version; no project has asked.</td>
+</tr>
+<tr>
+<td>A digest that <code>plan</code> prints and <code>apply</code> checks, so that <code>apply</code> stops when its plan differs from the plan that was shown (§4.1).</td>
+<td>Proposed, not built. It adds a flag, so it is the owner&#39;s decision.</td>
+</tr>
+<tr>
+<td>Reusing a stored token that still passes the check of <code>/myself</code>, so that <code>login</code> does not ask for it again (§4.5).</td>
+<td>Proposed, not built. It changes what <code>login</code> asks, so it is the owner&#39;s decision.</td>
+</tr>
+</tbody></table></div>
+<h3 id="94-rejected"><a class="anchor" href="#94-rejected" aria-hidden="true" tabindex="-1">#</a>9.4 Rejected</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Alternative</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A mode of <code>hsdd-summary</code>.</td>
+<td>A reading aid that writes nothing outside <code>hsdd/summary/</code> would gain a network client, a credentials store and outward writes, and an existing skill would change.</td>
+</tr>
+<tr>
+<td>The agent writes the tickets through a JIRA connector.</td>
+<td>The ticket text would vary between runs, a rerun would not be safe, and the feature would depend on one client.</td>
+</tr>
+<tr>
+<td>The scripts run in place from the skill&#39;s directory.</td>
+<td>The copy pins the code a repository publishes with, as for <code>hsdd-seal</code>, <code>hsdd-summary</code> and <code>hsdd-auto</code>, and gives the operator a stable path for the login.</td>
+</tr>
+<tr>
+<td>Reading JIRA&#39;s status back into the tree.</td>
+<td>A signed verification doc stays the only meaning of done.</td>
+</tr>
+<tr>
+<td>Deleting or closing a ticket.</td>
+<td>Closing a ticket is the operator&#39;s act in JIRA; the CLI only warns.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="10-acceptance"><a class="anchor" href="#10-acceptance" aria-hidden="true" tabindex="-1">#</a>10. Acceptance</h2>
+<h3 id="101-tests"><a class="anchor" href="#101-tests" aria-hidden="true" tabindex="-1">#</a>10.1 Tests</h3>
+<p>Under <code>test/</code>, with Node&#39;s built-in test runner, the fixture
+<code>test/helpers/jira-fixture.mjs</code> (a synthetic tree in a temporary
+directory) and the fake <code>test/helpers/jira-fake.mjs</code>:</p>
+<ul>
+<li><code>jira-tree</code>, <code>jira-store</code>, <code>jira-client</code>, <code>jira-api</code>, <code>jira-dialog</code>,
+<code>jira-adf</code>, <code>jira-desired</code>, <code>jira-reconcile</code>, <code>jira-render</code>,
+<code>jira-execute</code>, <code>jira-login</code> and <code>jira-cli</code> test each module and the
+CLI end to end against the fake;</li>
+<li><code>jira-vendor</code> holds <code>md.mjs</code> and <code>extract-plan.mjs</code> byte-identical to
+<code>hsdd-summary</code>&#39;s;</li>
+<li><code>jira-skill-text</code> holds the skill&#39;s fixed sentences, the hard gate and
+its table of codes against the scripts;</li>
+<li><code>jira-release-text</code> holds this document&#39;s version line and chapters,
+its CLI table against the script, every command line of the release
+text against the flags of its command, the README&#39;s count of fourteen
+skills, its table row, its workflow line and its documents list, the
+changelog entry, the user&#39;s guide chapter and upgrade note, the guide&#39;s
+table of codes against the skill&#39;s and the scripts&#39;, the guide&#39;s
+statements about the credentials file, <code>--title</code> and <code>{summary}</code> against
+the code, the interactive guide&#39;s skill map and count, and the absence of
+an em dash;</li>
+<li><code>jira-live</code> is skipped without <code>HSDD_TEST_JIRA_PROJECT</code> and runs its
+scenario against the fake.</li>
+</ul>
+<p>The whole suite passes.</p>
+<h3 id="102-documentation"><a class="anchor" href="#102-documentation" aria-hidden="true" tabindex="-1">#</a>10.2 Documentation</h3>
+<p><code>SKILL.md</code> has a body of at most 135 lines, with its triggers and its
+do-not-use cases. The README&#39;s install line and table count fourteen
+skills, its workflow block has the line of §7.3, and its documents list
+names this document. The user&#39;s guide has the chapter &quot;Publishing the
+phases to JIRA&quot; and the note &quot;From 0.17.0 to 0.18.0&quot;. The interactive
+guide&#39;s skill map lists <code>hsdd-jira</code>. The changelog entry names the upgrade
+effects of §7.1.</p>
+<h3 id="103-live-acceptance"><a class="anchor" href="#103-live-acceptance" aria-hidden="true" tabindex="-1">#</a>10.3 Live acceptance</h3>
+<p>The owner enters the token of his test project through <code>login --dialog</code>,
+so the token reaches neither the chat nor the builder. Then the live suite
+runs with <code>HSDD_TEST_JIRA_PROJECT</code> set: the round trip of <code>plan</code> and
+<code>apply</code>, a second <code>apply</code> that writes nothing, an <code>apply</code> after the sidecar
+is deleted, the direction of one Blocks link, and the deletion of every
+ticket the suite created. A difference the run shows is fixed in the client
+and in the fake together. Its result is recorded in
+<code>review/2026-12-15-v0_18-jira/</code>. This run is the acceptance before the
+release is merged.</p>
+</article>
+    <footer class="doc-foot"><span>Edit or comment on <a href="https://github.com/mpurbo/hsdd/blob/main/spec/hsdd-spec-v0_18.md">GitHub</a>.</span><a href="#main">Back to top ↑</a></footer></main>
+  </div>
+  <footer class="site-foot">
+    <div class="foot-inner">
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/083ecc4ae1d2b5c4ab02f383fb8ef5424ce4dbd4"><code>mpurbo/hsdd@083ecc4</code></a>, 2026-12-16.</p>
+      <p class="foot-links"><a href="../../changelog/">Changelog</a><a href="../../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../../">Purbo Mohamad</a></p>
+    </div>
+  </footer>
+</body>
+</html>
