@@ -1,0 +1,2290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="HSDD: Hierarchical Spec-Driven Development (v0.19 delta: readable management files). Version 0.19.0.">
+  <title>HSDD: Hierarchical Spec-Driven Development (v0.19 delta: readable management files) · HSDD</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 7L7 14M14 7L21 14M7 14L4 21M7 14L10 21M21 14L21 21' fill='none' stroke='%23475569' stroke-width='1.6'/%3E%3Crect x='10' y='3' width='8' height='6' rx='1.5' fill='%23e0e7ff' stroke='%234f46e5'/%3E%3Crect x='3' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='17' y='11' width='8' height='6' rx='1.5' fill='%23f3e8ff' stroke='%237c3aed'/%3E%3Crect x='1' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='8' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3Crect x='18' y='20' width='6' height='5' rx='1.5' fill='%23d1fae5' stroke='%23059669'/%3E%3C/svg%3E">
+  <meta property="og:title" content="HSDD: Hierarchical Spec-Driven Development (v0.19 delta: readable management files) · HSDD">
+  <meta property="og:description" content="HSDD: Hierarchical Spec-Driven Development (v0.19 delta: readable management files). Version 0.19.0.">
+  <meta property="og:type" content="website">
+  <script>try{var t=JSON.parse(localStorage.getItem("hsdd-guide")||"{}").theme;if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="../../assets/docs.css">
+  
+  <script src="../../assets/docs.js" defer></script>
+</head>
+<body class="kind-doc">
+  <a class="skip" href="#main">Skip to the content</a>
+  <header class="topbar">
+    <button class="tool contents-toggle" id="contents-toggle" aria-expanded="false" aria-controls="toc">Contents</button>
+    <a class="brand" href="../../" aria-label="HSDD documentation home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+        <path d="M14 7 L7 14 M14 7 L21 14 M7 14 L4 21 M7 14 L10 21 M21 14 L21 21" />
+        <rect x="10" y="3" width="8" height="6" rx="1.5" class="m-root" />
+        <rect x="3" y="11" width="8" height="6" rx="1.5" class="m-node" />
+        <rect x="17" y="11" width="8" height="6" rx="1.5" class="m-node" />
+        <rect x="1" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+        <rect x="8" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+        <rect x="18" y="20" width="6" height="5" rx="1.5" class="m-leaf" />
+      </svg>
+      <span class="brand-text"><strong>HSDD</strong><span>Hierarchical Spec-Driven Development</span></span>
+    </a>
+    <nav class="sitenav" id="sitenav" aria-label="HSDD documentation"><a href="../../guide/">Interactive guide</a><a href="../../users-guide/">User's guide</a><a href="../../tutorial/">Tutorials</a><a href="../../reference/" aria-current="page">Reference</a></nav>
+    <div class="tools">
+      <button class="tool menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="sitenav">Menu</button>
+      <a class="tool icon" href="https://github.com/mpurbo/hsdd" aria-label="HSDD on GitHub" title="HSDD on GitHub"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="tool icon" id="theme-toggle" title="Theme (T)" aria-label="Theme: follow system">◐</button>
+    </div>
+  </header>
+  <div class="shell has-toc">
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#1-what-019-changes-and-why" data-id="1-what-019-changes-and-why">1. What 0.19 Changes and Why</a></li><li><a href="#2-the-header-of-a-management-file" data-id="2-the-header-of-a-management-file">2. The Header of a Management File</a></li><li><a href="#3-the-document-shapes" data-id="3-the-document-shapes">3. The Document Shapes</a></li><li><a href="#4-writing-rules" data-id="4-writing-rules">4. Writing Rules</a></li><li><a href="#5-the-atlas-script" data-id="5-the-atlas-script">5. The Atlas Script</a></li><li><a href="#6-reading-the-two-forms" data-id="6-reading-the-two-forms">6. Reading the Two Forms</a></li><li><a href="#7-the-word-for-a-phase-that-waits" data-id="7-the-word-for-a-phase-that-waits">7. The Word for a Phase That Waits</a></li><li><a href="#8-skill-deltas" data-id="8-skill-deltas">8. Skill Deltas</a></li><li><a href="#9-compatibility-and-upgrade" data-id="9-compatibility-and-upgrade">9. Compatibility and Upgrade</a></li><li><a href="#10-rulings-and-calls" data-id="10-rulings-and-calls">10. Rulings and Calls</a></li></ol></nav>
+    <main id="main" tabindex="-1"><header class="doc-head">
+      <p class="eyebrow">Specification · v0.19 delta</p>
+      <h1>HSDD: Hierarchical Spec-Driven Development (v0.19 delta: readable management files)</h1>
+      
+      <ul class="chips"><li class="chip flow">Version 0.19.0</li><li class="chip">For review</li><li class="chip">2026-12-17</li></ul>
+      <p class="source">Source: <a href="https://github.com/mpurbo/hsdd/blob/main/spec/hsdd-spec-v0_19.md"><code>spec/hsdd-spec-v0_19.md</code></a> on GitHub</p>
+    </header>
+    <article class="prose"><blockquote>
+<p>Delta specification. It changes how the four management files are
+written. The progress report, the execution plan and the milestone
+document are written from template files that hold their fixed wording,
+so a model writes only the parts that need judgement. The atlas is
+written by a script, and no model writes any part of it. The header of
+each file is a list. A generated document says that a phase &quot;waits on&quot; an
+open question, and no longer uses the older word for it (chapter 7).
+Every script that reads these files reads the v0.18 form and the v0.19
+form, and an upgrade rewrites no existing document. Read it against v0.10.2,
+v0.11.0, v0.12.0, v0.13.1, v0.14.0, v0.15.2, v0.17.0 and v0.18.0; only
+the changes are stated here. Everything in those documents not touched
+below still stands.</p>
+</blockquote>
+<p><strong>Version:</strong> 0.19.0<br><strong>Status:</strong> For review<br><strong>Date:</strong> 2026-12-17<br><strong>Owner:</strong> Purbo Mohamad<br><strong>Drafted from:</strong> the owner&#39;s review of 2026-12-17 of a generated progress
+report, execution plan, milestone document and atlas; his direction of the
+same day (a template per document, with the text that is the same in every
+document fixed, and the templates confirmed by him before they are built);
+the four drafts in <code>review/2026-12-17-management-templates/</code>, which he
+confirmed on 2026-12-17, before the changes that §10.2 lists; his words &quot;Let&#39;s render atlas by
+script&quot;; his ruling on one word (§1.1); and the design record
+<code>docs/superpowers/specs/2026-12-17-readable-management-files-design.md</code>,
+whose rulings and calls chapter 10 separates. This document is written
+before the build. Where the build states a rule more exactly than this
+document, chapter 10 gains a line. No project has used the templates or the
+script yet. This document and the eight named above are the whole input for
+implementing the release.<br><strong>Supersedes (in part):</strong> v0.10.0 §7.1 (the marker of a phase that waits on
+an open question), §8.2 (one label of a <code>request</code> entry), §12.2 (the form
+of a header; the stamp of the atlas), §12.3 to §12.6 (the shape of each
+management file), §12.7 (who writes the atlas; the name of the section for
+phases that wait on an external answer), §13.3 (one label and one message
+of the plan page), §13.4 (the forms that the extraction reads), §14.1 (one
+path added), §15.1 (rows added), §15.3 (the exceptions of §9.2 here),
+chapter 18 (rows added) and chapter 19 (terms added); v0.11.0 §12.1 (one
+row of <code>hsdd-phase-plan</code>&#39;s unattended table, reworded); v0.12.0 §4.7 (where
+the <code>Sealed</code> line goes in a list header); v0.14.0 §3.5 and §16.2 (the
+management files get rules for their reader) and §6.3 (one sentence,
+reworded). All other provisions are unchanged.</p>
+<hr>
+<h2 id="1-what-019-changes-and-why"><a class="anchor" href="#1-what-019-changes-and-why" aria-hidden="true" tabindex="-1">#</a>1. What 0.19 Changes and Why</h2>
+<h3 id="11-the-problem"><a class="anchor" href="#11-the-problem" aria-hidden="true" tabindex="-1">#</a>1.1 The problem</h3>
+<p>The owner read a generated progress report, execution plan, milestone
+document and atlas on 2026-12-17 and found four problems:</p>
+<ol>
+<li><strong>The header runs together.</strong> It is a run of <code>**Field:** value</code> lines,
+and a Markdown renderer joins them into one paragraph.</li>
+<li><strong>The documents explain the method to a reader who knows it.</strong> A
+milestone document opened with &quot;A milestone is something a stakeholder
+can watch work&quot;, then said who ticks a gate and how a campaign is
+sealed. An execution plan said which team owns the nodes and where a
+prompt is run.</li>
+<li><strong>Sentences are compressed, or are not what a person would say.</strong> One
+document said &quot;one writer per rhythm&quot;. A section was named &quot;Operating
+model preamble&quot;. A document said &quot;This skill writes the gates&quot;.</li>
+<li><strong>Text that is the same in every document is written again by the model
+at every run.</strong> That costs output, and the wording differs from run to
+run.</li>
+</ol>
+<p>The cause of 2 and 3 is in the skills. <code>hsdd-checkpoint</code> and
+<code>hsdd-milestone</code> describe each document as a list of required sections in
+instruction prose, and the model copies that prose into the document.
+v0.14.0 gave five authoring skills a section on writing for the reader and
+deferred these two skills, because nobody had complained about their
+documents (v0.14.0 §16.2). Their reader has now complained.</p>
+<p>The owner also ruled on one word. The documents say that a phase is
+&quot;contingent&quot; on an open question. His ruling of 2026-12-17: &quot;reading it is
+fine, I just want the document generated (from now on) avoids that word.&quot;</p>
+<h3 id="12-what-this-release-changes"><a class="anchor" href="#12-what-this-release-changes" aria-hidden="true" tabindex="-1">#</a>1.2 What this release changes</h3>
+<ul>
+<li><strong>The header is a list</strong> (chapter 2): one field per item, so a renderer
+shows one field per line.</li>
+<li><strong>Three templates</strong> (§3.1 to §3.3): one file for the progress report, one
+for the execution plan and one for the milestone document. A template
+holds the fixed text, which the owner confirmed in draft (§10.2), a slot
+for each value that the tree gives, and a note for each part that the
+model writes.</li>
+<li><strong>The atlas is written by a script</strong> (§3.4, chapter 5). It has no part
+that needs judgement, so no model writes any of it.</li>
+<li><strong>Rules for the written parts</strong> (chapter 4): one section, the same in
+<code>hsdd-checkpoint</code> and <code>hsdd-milestone</code>, in the manner of v0.14.0&#39;s
+<code>## Writing for the Reader</code>.</li>
+<li><strong>Both forms are read</strong> (chapter 6): each script that reads a management
+file or a phase plan reads the v0.18 form and the v0.19 form.</li>
+<li><strong>A phase &quot;waits on&quot; an open question</strong> (chapter 7), in every document
+that is generated from this release on.</li>
+</ul>
+<h3 id="13-what-it-does-not-change"><a class="anchor" href="#13-what-it-does-not-change" aria-hidden="true" tabindex="-1">#</a>1.3 What it does not change</h3>
+<ul>
+<li><strong>What a checkpoint finds.</strong> The evidence pass of <code>hsdd-checkpoint</code>, the
+definition of done, the findings loop and every rule about when a
+document is superseded stay as they are.</li>
+<li><strong>Who writes the three documents.</strong> No script writes the progress
+report, the execution plan or the milestone document. The model fills
+their templates.</li>
+<li><strong>Any existing document.</strong> No management file, phase plan, earlier
+specification or past changelog entry is edited. The tutorials are the
+one exception: on the owner&#39;s request of 2026-12-18, their progress
+reports, execution plans and atlases are written again in the v0.19
+form, and every other tutorial file stays as recorded (§8.5). The
+scripts keep reading the forms those documents use.</li>
+<li><strong>Intake records, sweep records and seal plans.</strong> Their headers are lists
+already.</li>
+<li><strong>Identifiers in the scripts</strong>, and the schema of the plan model (§7.4).</li>
+</ul>
+<h3 id="14-versions"><a class="anchor" href="#14-versions" aria-hidden="true" tabindex="-1">#</a>1.4 Versions</h3>
+<p>The release is 0.19.0. Upgrading means reinstalling the fourteen skills,
+copying one new script directory, and copying the changed script
+directories again (§9.1). No existing artifact is rewritten.</p>
+<h3 id="15-words-used-in-this-document"><a class="anchor" href="#15-words-used-in-this-document" aria-hidden="true" tabindex="-1">#</a>1.5 Words used in this document</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Management file</strong></td>
+<td>One of the four files under <code>hsdd/management/</code> that this release changes: the progress report, the execution plan, the milestone document and the atlas.</td>
+</tr>
+<tr>
+<td><strong>Written document</strong></td>
+<td>The progress report, the execution plan or the milestone document: a management file that a model writes from a template.</td>
+</tr>
+<tr>
+<td><strong>Template</strong></td>
+<td>A file in a skill&#39;s <code>templates/</code> directory that holds the shape of one written document.</td>
+</tr>
+<tr>
+<td><strong>Fixed text, slot, written part, comment</strong></td>
+<td>The four kinds of text in a template (chapter 3).</td>
+</tr>
+<tr>
+<td><strong>v0.18 form, v0.19 form</strong></td>
+<td>A management file or a phase plan as it was written before this release, and as it is written from this release on.</td>
+</tr>
+<tr>
+<td><strong>Waiting phase</strong></td>
+<td>A phase that must not start before an open question is answered (chapter 7).</td>
+</tr>
+</tbody></table></div>
+<h3 id="16-how-to-read-this-document"><a class="anchor" href="#16-how-to-read-this-document" aria-hidden="true" tabindex="-1">#</a>1.6 How to read this document</h3>
+<p>Chapters 2 to 9 are normative. Chapter 10 separates the owner&#39;s rulings
+from the calls that he has not ruled on. <strong>Must</strong> and <strong>never</strong> are
+requirements; <strong>should</strong> is a default. A section number without a version
+prefix refers to this document; &quot;v0.10.0 §n&quot; reads that section&#39;s 0.10.2
+text. This document has no acceptance chapter. A test is named where the
+rule it holds is stated, and the trials are in section 10 of the design
+record.</p>
+<hr>
+<h2 id="2-the-header-of-a-management-file"><a class="anchor" href="#2-the-header-of-a-management-file" aria-hidden="true" tabindex="-1">#</a>2. The Header of a Management File</h2>
+<h3 id="21-the-form"><a class="anchor" href="#21-the-form" aria-hidden="true" tabindex="-1">#</a>2.1 The form</h3>
+<p>The header of a management file is the list that follows the title. Each
+item holds one field: the field&#39;s name in bold with its colon, then the
+value.</p>
+<ul>
+<li>No two fields share a line. A v0.18 header may join fields with <code>·</code>.</li>
+<li>A field with several values holds them as a nested list, one value per
+item. <code>Repo baselines</code> is such a field, and so is the atlas&#39;s
+<code>Baselines</code>: one repository per item.</li>
+<li>The header ends at the first line that is neither a list item, nor an
+indented continuation of one, nor blank. In the atlas that line is the
+fixed line under the list (§3.4).</li>
+</ul>
+<p>A header in the v0.18 form:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">**Date:** 2026-12-16
+**Supersedes:** none (first checkpoint)
+**Repo baselines:** `acme-api@a1b2c3d` (branch `main`) · `acme-web@d4e5f6a` (branch `main`)</code></pre></div>
+<p>The same header in the v0.19 form:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- **Date:** 2026-12-16
+- **Supersedes:** none
+- **Repo baselines:**
+  - `acme-api@a1b2c3d` (branch `main`)
+  - `acme-web@d4e5f6a` (branch `main`)</code></pre></div>
+<h3 id="22-the-fields"><a class="anchor" href="#22-the-fields" aria-hidden="true" tabindex="-1">#</a>2.2 The fields</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Management file</th>
+<th>Fields, in order</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Progress report</td>
+<td><code>Date</code>, <code>Supersedes</code>, <code>Mode</code>, <code>Repo baselines</code>, <code>Companion docs</code>, and <code>Stale summaries</code> when <code>hsdd/summary/</code> exists</td>
+</tr>
+<tr>
+<td>Execution plan</td>
+<td><code>Date</code>, <code>Supersedes</code>, <code>Repo baselines</code>, <code>Companion docs</code></td>
+</tr>
+<tr>
+<td>Milestone document</td>
+<td><code>Date</code>, <code>Campaign</code>, <code>Basis</code>, <code>Rate</code>, <code>Companion docs</code>, and <code>Supersedes</code> when the document replaces an older one</td>
+</tr>
+<tr>
+<td>Atlas</td>
+<td><code>Generated</code>, <code>Baselines</code></td>
+</tr>
+</tbody></table></div>
+<p>Chapter 3 gives the form of each value.</p>
+<h3 id="23-the-chain-rules"><a class="anchor" href="#23-the-chain-rules" aria-hidden="true" tabindex="-1">#</a>2.3 The chain rules</h3>
+<p>The chain rules of v0.10.0 §12.2 are unchanged. Only the form of the
+fields changes. <code>Supersedes</code> links the previous document of its kind by
+exact filename, and reads <code>none</code> in the first document of a chain. A
+document of an evidence pass carries <code>Repo baselines</code>. A milestone
+document names its progress report in <code>Basis</code> and states no commit of its
+own.</p>
+<h3 id="24-documents-written-before-v019"><a class="anchor" href="#24-documents-written-before-v019" aria-hidden="true" tabindex="-1">#</a>2.4 Documents written before v0.19</h3>
+<p>A management file written before v0.19 keeps its header as it is. That
+header is valid, and no skill rewrites it: v0.10.0 §12.2 says that
+historical documents are never rewritten. The chain integrity check of
+<code>hsdd-checkpoint</code> accepts both forms, and a <code>Supersedes</code> item of a v0.19
+document may link a v0.18 document.</p>
+<p>One header may hold both forms. A seal adds <code>- **Sealed:** YYYY-MM-DD</code> as a
+list item, also under a v0.18 header, where it stands after a blank line,
+before the first <code>##</code> heading, as before this release. Every reader reads such a header
+whole (§6.2).</p>
+<h3 id="25-the-sealed-line"><a class="anchor" href="#25-the-sealed-line" aria-hidden="true" tabindex="-1">#</a>2.5 The <code>Sealed</code> line</h3>
+<p>In a v0.19 header a seal adds <code>- **Sealed:** YYYY-MM-DD</code> as the last item
+of the list, with no blank line before it. This holds for a checkpoint that
+seals a milestone document and for <code>hsdd-seal</code> (§6.3).</p>
+<hr>
+<h2 id="3-the-document-shapes"><a class="anchor" href="#3-the-document-shapes" aria-hidden="true" tabindex="-1">#</a>3. The Document Shapes</h2>
+<p>Each written document has a template file:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Document</th>
+<th>Template file</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Progress report</td>
+<td><code>skills/hsdd-checkpoint/templates/progress.md</code></td>
+</tr>
+<tr>
+<td>Execution plan</td>
+<td><code>skills/hsdd-checkpoint/templates/execution-plan.md</code></td>
+</tr>
+<tr>
+<td>Milestone document</td>
+<td><code>skills/hsdd-milestone/templates/milestones.md</code></td>
+</tr>
+</tbody></table></div>
+<p>A template holds four kinds of text:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>In the template</th>
+<th>What it is</th>
+<th>In the document</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>{name}</code></td>
+<td>A slot: a value read from the tree, or from what the run read and counted. A slot that starts with <code>diagram:</code> is a Mermaid diagram of what the slot describes.</td>
+<td>The value, and nothing around it.</td>
+</tr>
+<tr>
+<td><code>«write: ...»</code></td>
+<td>A written part. The note inside the marks gives its content and its limit.</td>
+<td>The text that the model writes. The note and the marks are not copied.</td>
+</tr>
+<tr>
+<td><code>&lt;!-- ... --&gt;</code></td>
+<td>A comment. It gives another form of a line, or says when a line or a section is written.</td>
+<td>Nothing. A comment is never copied.</td>
+</tr>
+<tr>
+<td>Everything else</td>
+<td>Fixed text.</td>
+<td>The same text, word for word.</td>
+</tr>
+</tbody></table></div>
+<p>The slot <code>{project}</code> is the id of the root node, in every document of this
+chapter, the atlas included: <code>acme · Atlas</code>, not the name in the root
+spec&#39;s title.</p>
+<p>The block in each of §3.1 to §3.3 is the template, and the template file is
+that block byte for byte with one newline at its end.
+<code>test/management-text.test.mjs</code> holds each file equal to its block. The
+fixed text is the owner&#39;s. A change to it is made here first and needs his
+confirmation. §10.2 lists the changes made after he confirmed the drafts,
+and §10.5 those of 2026-12-18, which he asked the author to decide for him.</p>
+<p>The atlas has no template file. The block of §3.4 is the shape of what the
+script of chapter 5 writes.</p>
+<p>After each block, one list says what differs from v0.18 and a second list
+says what was kept because a script reads it. The rules that decide the
+content of a document are unchanged (v0.10.0 §12.3 to §12.7, v0.17.0
+chapter 5). Each skill keeps the ones that a template cannot show (chapter
+8).</p>
+<h3 id="31-progress-report"><a class="anchor" href="#31-progress-report" aria-hidden="true" tabindex="-1">#</a>3.1 Progress report</h3>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># {project} · Progress report ({date})
+
+- **Date:** {date}
+- **Supersedes:** [{old-progress-file}]({old-progress-file})
+- **Mode:** full
+- **Repo baselines:**
+  - `{repo}@{sha}` (branch `{branch}`)
+  - `{repo}@{sha}` (branch `{branch}`)
+- **Companion docs:** [{plan-file}]({plan-file}) · [atlas.md](atlas.md)
+- **Stale summaries:** none
+
+&lt;!-- variants of the header lines
+Supersedes, for the first report:                                   - **Supersedes:** none
+Mode, for a scoped run:                                             - **Mode:** scoped to {commits or documents}. Every other number is carried from the previous report.
+Repo baselines, for a project of one repository:                    one item
+Repo baselines, for a repository that holds hsdd/ as a submodule:   - `{repo}@{sha}` (branch `{branch}`, `hsdd` at `{sha}`)
+Stale summaries:                                                    written only when hsdd/summary/ exists
+Stale summaries, when a page is stale:                              - **Stale summaries:** {pages}
+--&gt;
+
+## Bottom line
+
+«write: one sentence that a manager can repeat: where the project stands and
+the main risk»
+
+| | |
+|---|---:|
+| **Phases planned** | {planned} |
+| **Phases done** | {done} ({percent} %) |
+| **Phases remaining** | {remaining} |
+| **Waiting on an external answer** | {count} |
+| **Claimed, not verified** | {count} |
+| **Dropped** | {count}: {phase-ids} |
+| **Observed rate** | {lane}: {rate} PE per manday · {lane}: {rate} PE per manday |
+| **Remaining effort** | {pe} PE |
+| **Expected finish** | {date, or the reason there is no date} |
+| **Grandfathered contracts** | {count} (previous: {count}) · set source: {source} |
+
+&lt;!-- variants
+Observed rate, for a lane with no measured rate:   {lane}: not measured
+--&gt;
+
+## Milestone gate status
+
+| Milestone | Gate | Not met yet |
+|---|---|---|
+| M{n} · {name} ({target date}) | {met} / {total} | ☐ `{phase-id}`, waits on {phase-id or OQ-id} · ☐ `{phase-id}`, waits on {phase-id or OQ-id} |
+| M{n} · {name} ({target date}) | {total} / {total}, reached | |
+
+- **Late for two reports in a row:** {milestones, or none}
+- **Dates need a new plan:** no
+
+&lt;!-- variants
+No milestone document:                                      the section holds one line: No milestone document yet.
+A phase that is in progress:                                ☐ `{phase-id}`, in progress
+A phase that can start now:                                 ☐ `{phase-id}`, not started
+An item that is not a phase:                                ☐ {item}, waits on {who or what}
+Until two reports have evaluated this milestone document:   - **Late for two reports in a row:** cannot be checked before the second report.
+The dates need a new plan:                                  - **Dates need a new plan:** yes. Run `hsdd-milestone`. Reason: {reason}
+--&gt;
+
+## What is done
+
+A phase is done when its verification document is merged to `{main-branch}` with a sign-off.
+
+### {node-id}
+
+| Phase | Tier | Verification document | Sign-off |
+|---|---|---|---|
+| `{phase-id}` {phase title} | {tier} | `{path}` | {person} |
+| `{phase-id}` {phase title} | {tier} | claimed, no document | none |
+
+## Velocity
+
+| Lane | Phases done | PE done | Mandays | Observed rate | Rate used for planning |
+|---|---:|---:|---:|---:|---:|
+| {lane} | {count} | {pe} | {mandays} | {rate} | {rate} |
+
+- **Left out of the rate:** {count} retro phases.
+- «write: one item per reason that the rate may be wrong, one sentence each. No item when there is none.»
+
+&lt;!-- variants
+A lane with no measured rate:    | {lane} | {count} | {pe} | not measured | not measured | not measured |
+--&gt;
+
+## Blockers
+
+1. **«write: the blocker, one sentence».** Blocks {phase-ids, step-ids or milestones}. Fix: step {step-id}.
+
+&lt;!-- most urgent first; when there is no blocker, the section holds one word: None.
+For more than one step, the item ends with Fix: steps {step-ids}.
+A problem that blocks no phase, no step and no milestone is a finding, not a blocker. --&gt;
+
+## Findings register
+
+| ID | Severity | Area | Finding |
+|---|---|---|---|
+| F-{n} | {severity} | {area} | **«write: what is wrong, one short sentence».** «write: where it is and what it affects, one sentence» |
+
+&lt;!-- {severity}: High, Medium or Low --&gt;
+
+## Verdict
+
+«write: at most three sentences. Is the way of working holding, and what is
+the biggest threat to the dates.»
+
+## Change log
+
+- {date}: created.</code></pre></div>
+<p>What differs from v0.18 (v0.10.0 §12.3):</p>
+<ul>
+<li><strong>Header.</strong> <code>Method</code> becomes <code>Mode</code>, and its value is <code>full</code> or
+<code>scoped to ...</code>. The repositories that the pass reviewed are the items of
+<code>Repo baselines</code>.</li>
+<li><strong>Bottom line.</strong> The section opens with one sentence that has no label.
+Reports in the field label that sentence <code>**The one-sentence read:**</code>.
+The table has ten rows with fixed labels in a fixed order. The table
+below says what each row counts.</li>
+<li><strong>Milestone gate status.</strong> The table has three columns and lists only
+the items that are not met. It has no Movement column, because the
+checkpoint page computes the movement from the previous report. The
+section ends with two fixed lines, one for each reason that the dates
+need a new plan.</li>
+<li><strong>What is done.</strong> The section opens with one fixed sentence that states
+the rule. Each node has one table with fixed columns. A phase that is
+claimed and has no verification document is a row that says so.</li>
+<li><strong>Velocity.</strong> One table, one row per lane. The calibrated rate is the
+column <code>Rate used for planning</code>. A reason that the rate may be wrong is
+written only when the run found one.</li>
+<li><strong>Blockers.</strong> The section holds the one word <code>None.</code> when there is no
+blocker.</li>
+<li><strong>Verdict.</strong> At most three sentences.</li>
+</ul>
+<p>What each row of the Bottom line counts:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Row</th>
+<th>What it counts</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Phases planned</td>
+<td>Every phase that is not dropped.</td>
+</tr>
+<tr>
+<td>Phases done</td>
+<td>The phases that meet the rule for done in step 3 of <code>hsdd-checkpoint</code>&#39;s process. v0.18 calls this row code-complete.</td>
+</tr>
+<tr>
+<td>Phases remaining</td>
+<td>Planned minus done. It includes the phases that are in progress, waiting or claimed.</td>
+</tr>
+<tr>
+<td>Waiting on an external answer</td>
+<td>Of the remaining phases, those that wait on an open question that is marked <code>ext:</code> and is not resolved.</td>
+</tr>
+<tr>
+<td>Claimed, not verified</td>
+<td>Of the remaining phases, those that are reported done and do not meet the rule for done.</td>
+</tr>
+<tr>
+<td>Dropped</td>
+<td>The number and the ids of the dropped phases. They are in no other row.</td>
+</tr>
+<tr>
+<td>Observed rate, Remaining effort, Expected finish, Grandfathered contracts</td>
+<td>The rules of v0.18 for the observed velocity per lane, the calibrated remaining effort, the calendar outlook and the grandfathered-contracts row, unchanged. The rate stays in PE per manday. At the upgrade run, the Grandfathered contracts row gives <code>none</code> as its previous count.</td>
+</tr>
+</tbody></table></div>
+<p>What was kept, because the checkpoint page reads it:</p>
+<ul>
+<li>The headings <code>Bottom line</code>, <code>Milestone gate status</code>, <code>What is done</code>,
+<code>Velocity</code>, <code>Blockers</code>, <code>Findings register</code> and <code>Verdict</code>.</li>
+<li>The Bottom line table as the first table of its section, with the label
+in the first column and the value in the second.</li>
+<li>In the gate status table: the milestone cell <code>M{n} · {name} ({date})</code>,
+the gate cell <code>{met} / {total}</code>, the word <code>reached</code>, and each unmet item
+after a <code>☐</code> in the last column.</li>
+<li>The Blockers as a numbered list, each item with a bold first sentence.</li>
+<li>The Findings register with the columns <code>ID</code>, <code>Severity</code>, <code>Area</code> and
+<code>Finding</code>, each finding with a bold first sentence. The register has no
+column for the plan step: the step cites its finding (§3.2).</li>
+</ul>
+<h3 id="32-execution-plan"><a class="anchor" href="#32-execution-plan" aria-hidden="true" tabindex="-1">#</a>3.2 Execution plan</h3>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># {project} · Execution plan ({date})
+
+- **Date:** {date}
+- **Supersedes:** [{old-plan-file}]({old-plan-file})
+- **Repo baselines:**
+  - `{repo}@{sha}` (branch `{branch}`)
+  - `{repo}@{sha}` (branch `{branch}`)
+- **Companion docs:** [{progress-file}]({progress-file}) · [atlas.md](atlas.md)
+
+&lt;!-- variants of the header lines
+Supersedes, for the first plan:                                     - **Supersedes:** none
+Repo baselines, for a project of one repository:                    one item
+Repo baselines, for a repository that holds hsdd/ as a submodule:   - `{repo}@{sha}` (branch `{branch}`, `hsdd` at `{sha}`)
+--&gt;
+
+## Legend
+
+| Code | Name | Meaning | Defined in |
+|---|---|---|---|
+| {prefix}-n | Step | One piece of work in this plan. | [Step tables](#step-tables) below, group &quot;{group name}&quot; |
+| D-n | Decision | A question that a sync must answer. | The Agenda of its sync section below |
+| E-n | External track | An answer that the project waits for from outside the team. | [External tracks](#external-tracks) below |
+| F-n | Finding | A problem that the checkpoint found. | Findings register in [{progress-file}]({progress-file}) |
+| Mn | Milestone | A demo for stakeholders, with the phases it needs. | [{milestones-file}]({milestones-file}) |
+| OQn, OQ-Xn | Open question | A question that nobody has answered yet. | Open questions in the spec of its node, under `hsdd/spec/` |
+| ADR-nnn | Architecture decision record | A decision that applies to several nodes. | `hsdd/adr/` |
+| PE | Phase Equivalent | The size of one phase: about half a working day, with one review. | none, it is a unit |
+
+&lt;!-- the Code table
+A row is written only for a code that this plan uses.
+Step: one row per prefix letter that the step tables use (S-n, C-n, H-n ...), with the name of its group.
+A step carried from an older plan keeps its ID even when its prefix is a letter that the plan&#39;s decisions use, E, F or M. The row of that prefix then lists the IDs one by one (F-1), not as F-n.
+Decision: the row shows the form that the plan&#39;s decisions have, D-n unless the previous plan uses another letter.
+The letter n is written as it is: a code cell shows the form of the code, not one code.
+Outside the code cells, the file names in the Finding row and the Milestone row and the group name in a Step row are slots, and every other cell is fixed text.
+--&gt;
+
+How a step is run:
+
+- 🤖 delegate: paste the prompt into a new agent session, then check its Validate line.
+- 🤝 interactive: run the prompt with a person present. The person answers the agent&#39;s questions.
+- 👤 human-only: a person does the work from the briefing. There is no prompt.
+
+## Current state
+
+«write: what changed since the previous plan, as a list. At most six items,
+one sentence each, with the number where there is one. The first plan lists
+the state instead of the changes. Nothing that a table or the graph below
+already shows.»
+
+- {done} of {planned} phases are done.
+- «item»
+
+## Ownership split
+
+| | {lane} | {lane} |
+|---|---|---|
+| **Nodes** | {node-ids} | {node-ids} |
+| **Contracts** | {contract-ids} | {contract-ids} |
+| **External tracks** | {E-ids} | {E-ids} |
+
+## Sync points
+
+| Sync | When | Who | Agenda |
+|---|---|---|---|
+| Sync {id} | {date}, {minutes} min | {people} | «write: one line» |
+| Weekly | {weekday} | everyone | review of the newest plan |
+
+## Plan graph
+
+{diagram: one node per sync and per batch of steps, drawn from the Depends
+column and the Unblocks lines}
+
+&lt;!-- one section per sync that a step, a decision or a lane waits on --&gt;
+
+## Sync {id} · {name}, {date} (gating)
+
+### Entry
+
+- [ ] {step-id} is done.
+- [ ] «write: what a person brings to the sync, one sentence»
+
+### Agenda
+
+**{D-id} · «write: the question, one sentence»**
+
+- (a) «write: one option, one line»
+- (b) «write: one option, one line»
+
+**Lands in:** {artifact}
+
+### Exit
+
+- [ ] {D-id} is decided and written in {artifact}.
+
+### Unblocks
+
+- **{lane}:** {step-ids} can start.
+
+&lt;!-- a step that also waits on another step is not listed here: its Depends cell names this sync and that step --&gt;
+
+## Step tables
+
+### {lane or group}
+
+| ID | Owner | Action | Depends | Finding | Done |
+|---|---|---|---|---|---|
+| {step-id} | {owner} 🤖 | «write: one sentence that starts with a verb» | {step-ids or sync} | {F-ids} | ☐ |
+
+### Waived
+
+| Finding | Reason |
+|---|---|
+| {F-id} | «write: one sentence» |
+
+&lt;!-- Waived: left out when no finding is waived --&gt;
+
+## Step details
+
+&lt;!-- one block per step; the first form for 🤖 and 🤝, the second for 👤 --&gt;
+
+### {step-id} · {title} 🤖 ({owner})
+
+**When:** «write: the condition under which the step runs, one sentence»
+
+**Prompt:**
+
+```
+/{skill} {arguments}
+```
+
+**Validate:** «write: one thing a person can check, one sentence»
+
+### {step-id} · {title} 👤 ({owner})
+
+**When:** «write: the condition under which the step runs, one sentence»
+
+**Why:** «write: one or two sentences» ({F-ids})
+
+**Do:**
+
+- [ ] «write: one action, with the file, branch or person it applies to»
+
+**Done when:** «write: one thing a person can check, one sentence»
+
+&lt;!-- variants of a step detail
+When:                                                 left out when the step runs as soon as its Depends cell is met
+Prompt, for a step that needs more than one prompt:   one code block, one prompt on each line, in the order to run them
+--&gt;
+
+## External tracks
+
+| Track | Owner | Status | Waits on | When the answer arrives | Phases waiting |
+|---|---|---|---|---|---|
+| E-{n} | {owner} | {status} | {OQ-id}, {who answers} | «write: one sentence» | {phase-ids} |
+
+&lt;!-- when there is no external track, the section holds one word: None. --&gt;
+
+## Timeline
+
+| Week | {lane} | {lane} |
+|---|---|---|
+| {week} ({date}) | {step-ids} | {step-ids} |
+
+## Guardrails
+
+1. {rule copied from the previous plan, same number}
+2. Proposed: «write: one rule, one sentence, and the finding it comes from»
+
+## Change log
+
+- {date}: created by the checkpoint of {date}.</code></pre></div>
+<p>What differs from v0.18 (v0.10.0 §12.4):</p>
+<ul>
+<li><strong>Header.</strong> The date field is <code>Date</code>. v0.10.0 §12.4 says &quot;created
+date&quot;, and documents in the field use both <code>Date</code> and <code>Created</code>.</li>
+<li><strong>Legend.</strong> It replaces the operating-model preamble. It holds a table
+of the codes that the plan uses (the code, its name, its meaning and
+where it is defined), then the three ways to run a step as a list. The
+plan no longer says who executes, which the Ownership split shows, or
+where a prompt is run.</li>
+<li><strong>Current state.</strong> A list of at most six items, one sentence each. The
+first item is fixed.</li>
+<li><strong>Step tables and step details.</strong> Each has one section: <code>## Step tables</code>
+with one <code>###</code> heading per lane or group, and <code>## Step details</code>. v0.10.0
+§12.4 also allows a detail block under its sync section, which the
+checkpoint page does not read. A detail block opens with a <code>When</code> line
+when the step does not run as soon as its Depends cell is met, and its
+code block may hold several prompts, one on each line.</li>
+<li><strong>Waived.</strong> The second column of the table is <code>Reason</code>. The table is
+left out when no finding is waived.</li>
+<li><strong>External tracks.</strong> The columns are fixed. The section holds the one
+word <code>None.</code> when there is no external track.</li>
+<li><strong>Guardrails.</strong> A rule that this run proposes starts with <code>Proposed:</code>.</li>
+</ul>
+<p>What was kept, because the checkpoint page reads it:</p>
+<ul>
+<li>The Ownership split as a table whose column headings are the lanes.</li>
+<li>The Sync points table, with the agenda in its last column.</li>
+<li>The heading of a sync section, <code>## Sync {id} · ...</code>, with the word
+<code>gating</code>, and its parts <code>Entry</code>, <code>Agenda</code>, <code>Exit</code> and <code>Unblocks</code>.</li>
+<li>A decision as a paragraph that starts with its bold id and question,
+followed by its options and a <code>**Lands in:**</code> line.</li>
+<li>The columns of a step table: <code>ID</code>, <code>Owner</code> with the sign of the run mode,
+<code>Action</code>, <code>Depends</code>, <code>Finding</code>, and the tick in the last column.</li>
+<li><code>## Step details</code> with one <code>###</code> heading per step. A step for an agent
+has <code>**Prompt:**</code> with a code block and <code>**Validate:**</code>. A step for a
+person has the paragraphs <code>**Why:**</code>, <code>**Do:**</code> with a checklist, and
+<code>**Done when:**</code>.</li>
+<li>The External tracks table and the Timeline table, each the first table
+of its section.</li>
+</ul>
+<h3 id="33-milestone-document"><a class="anchor" href="#33-milestone-document" aria-hidden="true" tabindex="-1">#</a>3.3 Milestone document</h3>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># {project} · Milestones ({date})
+
+- **Date:** {date}
+- **Campaign:** «write: the name of the campaign, one line»
+- **Basis:** [{progress-file}]({progress-file})
+- **Rate:** {rate} PE per manday, the rate used for planning in the Basis report
+- **Companion docs:** [{plan-file}]({plan-file}) · [atlas.md](atlas.md)
+- **Supersedes:** [{old-file}]({old-file})
+
+&lt;!-- variants of the header lines
+Basis, when no progress report exists:            - **Basis:** none. No progress report exists yet.
+Rate, when no rate was observed:                  - **Rate:** {rate} PE per manday, assumed from the phase plans
+Rate, with more than one lane:                    - **Rate:** {lane} {rate}, {lane} {rate} PE per manday, the rate used for planning in the Basis report
+Companion docs, when no checkpoint has run yet:   left out
+Supersedes:                                       written only when the dates moved and this document replaces an older one
+--&gt;
+
+## Launch window
+
+- **Launch gate:** M1 to M{n}, {count} phases.
+- **Slip tolerance:** {days} days. A milestone that misses its target by more than this is late.
+- **Previous window:** base week {week} ({date}), in [{old-file}]({old-file}).
+- **Why it moved:** «write: one or two sentences»
+
+&lt;!-- Previous window and Why it moved: written only in a document that has a Supersedes line --&gt;
+
+| Case | Week | Date | Assumes |
+|---|---|---|---|
+| Optimistic | {week} | {date} | «write: one sentence» |
+| Base | {week} | {date} | «write: one sentence» |
+| Pessimistic | {week} | {date} | «write: one sentence» |
+
+## Milestones
+
+A box is ticked when the verification document of its phase is merged to `{main-branch}`.
+
+| Milestone | Target | Phases |
+|---|---|---:|
+| M1: {name} | week {week} ({date}) | {count} |
+| M2: {name} | week {week} ({date}) | {count} |
+| Waiting on an external answer | after its answer | {count} |
+| **Total** | | **{count}** |
+
+&lt;!-- Waiting on an external answer: when no phase waits on an external answer, leave this row out. --&gt;
+
+&lt;!-- one section per milestone --&gt;
+
+### M{n}: {name}
+
+- **Target:** week {week} ({date})
+- **Demo:** «write: what a stakeholder sees working, and where. One to three
+  sentences. Example: &quot;On staging, a merchant publishes a page through the
+  API and opens the public link.&quot;»
+
+**Gate:**
+
+- [ ] `{phase-id}` {phase title}
+- [ ] `{phase-id}` {phase title}
+- [ ] {decision}: {owner} decides by {date}
+
+&lt;!-- the decision line: only for a decision of our own organisation that a
+phase in this gate waits on. {decision} is the id of its open question and
+the decision in a few words. The box is ticked when that question is
+RESOLVED in its spec. --&gt;
+
+## Waiting on an external answer
+
+These phases are outside the launch gate. Each one starts when its answer arrives.
+
+| Phase | Waits on | Starts when | Estimate | What ships without it |
+|---|---|---|---:|---|
+| `{phase-id}` {phase title} | {OQ-id}, {who answers} | «write: one sentence» | {pe} PE | «write: one or two sentences» |
+
+&lt;!-- when no phase waits on an external answer, the section holds one word: None. --&gt;
+
+## Change log
+
+- {date}: created from [{progress-file}]({progress-file}).
+- {date}: finding, not fixed here: «write: one or two sentences». The next checkpoint takes it.
+
+&lt;!-- the first line, when no progress report exists:   - {date}: created from the phase plans.
+the finding line is written only when the run found a problem that it does not fix. --&gt;</code></pre></div>
+<p>What differs from v0.18 (v0.10.0 §12.5):</p>
+<ul>
+<li><strong>Header.</strong> <code>Audience</code> and <code>Execution detail</code> are gone. The execution
+plan is linked in <code>Companion docs</code>. A <code>Rate</code> line says which rate the
+dates were computed from: the rate used for planning in the Basis report,
+or the rate that the phase plans assume.</li>
+<li><strong>Launch window.</strong> It replaces <code>## How to read this</code>. It holds the launch
+gate with its count of phases, the slip tolerance, and the three launch
+cases as a table. A document that replaces an older one also states the
+previous window and why it moved.</li>
+<li><strong>Milestones.</strong> One fixed sentence says when a box is ticked. One table
+lists the milestones with their targets and phase counts. A gate line
+carries the phase&#39;s title after its id. The overview diagram is no longer
+written, because the table shows the sequence.</li>
+<li><strong>Waiting on an external answer.</strong> This is the new heading of the
+section for phases that wait on an external answer (§7.2). Its table has
+fixed columns: the entry criterion is the column <code>Starts when</code>, and the
+agreed fallback is the column <code>What ships without it</code>.</li>
+<li><strong>Tracking.</strong> The section is gone. What it said about the method is in
+the user&#39;s guide (§8.5).</li>
+</ul>
+<p>What was kept, because <code>hsdd-seal</code> and <code>hsdd-checkpoint</code> read it:</p>
+<ul>
+<li>The heading <code>## Milestones</code>, and inside it each gate item as a checkbox
+line that holds the id of its phase. <code>hsdd-seal</code> finds the gates this
+way.</li>
+<li>The <code>Sealed</code> line that a seal adds, which <code>hsdd-seal</code> reads, and the
+field <code>Basis</code>, which the chain integrity check of <code>hsdd-checkpoint</code>
+reads.</li>
+<li>The heading <code>## Change log</code>, where a seal appends its line.</li>
+</ul>
+<h3 id="34-atlas"><a class="anchor" href="#34-atlas" aria-hidden="true" tabindex="-1">#</a>3.4 Atlas</h3>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># {project} · Atlas
+
+- **Generated:** {date} by `hsdd-checkpoint`
+- **Baselines:**
+  - `{repo}@{sha}` (branch `{branch}`)
+  - `{repo}@{sha}` (branch `{branch}`)
+  - main branch: `{ref}@{sha}`
+
+This file is generated. Do not edit it. To refresh it, run a checkpoint.
+
+## The tree
+
+{diagram: the nodes from the root down to the leaf-parents, each with its
+status and its count of done phases}
+
+| Node | Phases | Done | In progress | Planned | Waiting |
+|---|---:|---:|---:|---:|---:|
+| `{node-id}` | {count} | {count} | {count} | {count} | {count} |
+| **Total** | **{count}** | **{count}** | **{count}** | **{count}** | **{count}** |
+
+### {node-id}
+
+| Phase | Status |
+|---|---|
+| `{phase-id}` {phase title} | planned |
+| `{phase-id}` {phase title} | in progress |
+| `{phase-id}` {phase title} | done |
+| `{phase-id}` {phase title} | waits on {OQ-id} |
+
+### Retired
+
+- `{node-id}`
+
+&lt;!-- Retired: left out when no node is retired --&gt;
+
+## Contracts
+
+{diagram: one node per subsystem, one arrow per contract from its producer to
+each consumer}
+
+| Contract | Status | Producer | Consumers |
+|---|---|---|---|
+| `{contract-id}@{version}` | {status} | `{node-id}` | `{node-ids}` |
+
+### {parent-node-id}
+
+{diagram: the contracts between the children of this node}
+
+&lt;!-- one detail diagram per parent node; a diagram that would have more than 20 nodes is not drawn, and a sentence says so --&gt;
+
+## ADR coverage
+
+| ADR | Title | Governs |
+|---|---|---|
+| ADR-{nnn} | {title} | `{node-ids}`, `{contract-ids}` |</code></pre></div>
+<p>What differs from v0.18 (v0.10.0 §12.2 and §12.6):</p>
+<ul>
+<li><strong>A script writes the file</strong> (chapter 5). No model writes or edits any
+part of it.</li>
+<li><strong>Header.</strong> <code>Generated</code> gives the date. <code>Baselines</code> lists each
+repository and, as its last item, the main branch that the script read
+with its commit. The <code>Derived from</code> line is gone. One fixed line says
+that the file is generated and how to refresh it.</li>
+<li><strong>The summary table.</strong> It has the columns <code>Node</code>, <code>Phases</code>, <code>Done</code>,
+<code>In progress</code>, <code>Planned</code> and <code>Waiting</code>, and a Total row. A v0.18 atlas
+has no fixed columns.</li>
+<li><strong>Phase status.</strong> The words are <code>planned</code>, <code>in progress</code>, <code>done</code> and
+<code>waits on {OQ-id}</code> (§7.2). A dropped phase is listed as <code>dropped</code>.</li>
+<li><strong>ADR coverage.</strong> The <code>Governs</code> column comes from each ADR&#39;s <code>affects</code>.
+The section has no diagram.</li>
+</ul>
+<p>What was kept:</p>
+<ul>
+<li>The filename <code>hsdd/management/atlas.md</code>, with no date, and the rule that
+each checkpoint overwrites the file whole.</li>
+<li>The <code>Node</code> and <code>Done</code> columns of the summary table. The checkpoint page
+reads them, and in a v0.18 atlas also the <code>Live</code> and <code>Planned</code> columns.
+§6.2 says what it takes from the table of this section in their place.</li>
+<li>The three parts: the tree, the contracts and the ADR coverage.</li>
+<li>The rule for <code>done</code> (§5.4), the <code>Retired</code> list, and the marks
+<code>(as-built)</code> and <code>(promoted)</code> after a node&#39;s id.</li>
+<li>The limit of 20 nodes per diagram.</li>
+</ul>
+<hr>
+<h2 id="4-writing-rules"><a class="anchor" href="#4-writing-rules" aria-hidden="true" tabindex="-1">#</a>4. Writing Rules</h2>
+<h3 id="41-writing-a-management-file"><a class="anchor" href="#41-writing-a-management-file" aria-hidden="true" tabindex="-1">#</a>4.1 Writing a Management File</h3>
+<p>The block below is the section, heading included. <code>hsdd-checkpoint</code> and
+<code>hsdd-milestone</code> carry it without any change.</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">## Writing a Management File
+
+The reader is a manager or a developer of this project. They know the
+project, its teams and HSDD, and they may read English as a second
+language. They open the document to learn what changed, what is late and
+what they must do next. They must understand each sentence on the first
+reading.
+
+Each document that you write has a template file. A template holds four
+kinds of text:
+
+- **A slot** is a name in braces: `{date}`, `{phase-id}`. You take its
+  value from the tree, or from what you read and counted in this run. A
+  slot that starts with `diagram:` is a Mermaid diagram of what the slot
+  describes.
+- **A written part** is a note in guillemets: `«write: one sentence»`. You
+  write the text. The note says what the text holds and how long it may be.
+- **A comment** is `&lt;!-- ... --&gt;`. It gives another form of a line, or says
+  when a line or a section is written.
+- **Fixed text** is everything else: each heading, label, table header and
+  sentence.
+
+Rules:
+
+- **Copy fixed text word for word.** A person approved this wording once,
+  so that no run has to write it again, and scripts find a section by its
+  heading and a column by its label. Add no heading, no header field, no
+  column and no label of your own. A fact that has no place in the
+  template goes where the template takes free text: the Findings register
+  of a progress report, the Current state list of an execution plan, the
+  change log of a milestone document.
+- **Fill a slot with its value and nothing else.** The braces, the
+  guillemets, the notes and the comments of a template never appear in a
+  document. Write each header item, and each item of a list under it, on
+  one line, however long it is. A row, a list item or a section that holds
+  a slot is written once for each thing it stands for: each repository,
+  each phase, each milestone. When a section has nothing to hold, a comment
+  or a note says what to write. When neither covers the case, keep the
+  heading and write the one word `None.` under it.
+- **Add nothing about the method.** Do not define a milestone, a gate, a
+  phase or any other word of HSDD. Do not say which skill writes, ticks or
+  seals what. Do not say how the document was made, or who or what made
+  it. The reader knows the method, and the fixed text already holds the
+  little that a document says about it. The instructions around this
+  section are written for you: copy none of their sentences into a
+  document, in their words or in your own. This holds for text that you
+  carry from an older document too. Write a carried decision, track,
+  waiver or guardrail again without such sentences, and keep its ID.
+- **State a fact once, and only a fact the reader lacks.** No sentence
+  repeats a header field, a table, a diagram or another section. No
+  sentence states what the conventions or a spec already hold: which team
+  owns a node, which teams are outside the project, where a prompt is run.
+  Test each sentence: does a developer of this project learn something
+  from it? Delete a sentence that fails the test.
+- **Keep a written part inside its note.** &quot;One sentence&quot; means one
+  sentence, and &quot;at most six items&quot; means six or fewer, because the limit
+  is what keeps the document short enough to be read. Write full
+  sentences, in the words a developer writes in a ticket. Name who acts
+  and what they do: &quot;The billing team answers OQ-B3 by 14 January&quot;, never
+  &quot;OQ-B3 pending&quot;. A phrase that drops its subject or its verb to save
+  words costs the reader a second reading.
+- **Use these words.** They are the words of the templates, and one thing
+  has one name in every document.
+  - A phase or a step that cannot start before something else **waits on**
+    it: &quot;`acme.web.checkout.4` waits on OQ-B3&quot;, &quot;S-4 waits on Sync A&quot;.
+  - A check that needs a record that does not exist yet **cannot be
+    checked**, and the sentence says until when: &quot;cannot be checked before
+    the second report&quot;.
+  - Dates that no longer hold **need a new plan**: &quot;the dates need a new
+    plan&quot;. The instructions call that operation a re-baseline. A document
+    does not.
+
+  Write these words also when a phase plan or an older document uses
+  another word for the same thing.
+
+Before, the `Current state` of an execution plan:
+
+&gt; One web team owns every node in this tree (single-team in
+&gt; `hsdd/conventions.md`), and the acme billing team is external. The
+&gt; checkpoint counted 3 of 37 phases as done. Work runs in two lanes with
+&gt; the same people: the first lane merges the evidence of the retro phases,
+&gt; then the second lane builds the other phases. OQ-B3 unanswered, checkout
+&gt; blocked.
+
+After:
+
+&gt; - 3 of 37 phases are done.
+&gt; - The billing team has not answered OQ-B3, so `acme.web.checkout.4` waits
+&gt;   on it.
+
+The teams are gone because the conventions hold them, and the lanes are
+gone because the Ownership split and the plan graph show them. The count
+no longer says who counted. The last item names who must answer and which
+phase waits.</code></pre></div>
+<h3 id="42-where-the-section-stands"><a class="anchor" href="#42-where-the-section-stands" aria-hidden="true" tabindex="-1">#</a>4.2 Where the section stands</h3>
+<p><code>hsdd-checkpoint</code> carries the section directly before <code>## Document Shapes</code>,
+and <code>hsdd-milestone</code> directly before its <code>## Document Shape</code> section. No
+harness that HSDD installs on resolves an include between skills, so the
+copies stay inline, as in v0.14.0 §3.1. <code>test/management-text.test.mjs</code>
+holds both copies equal to the block of §4.1.</p>
+<h3 id="43-the-gate"><a class="anchor" href="#43-the-gate" aria-hidden="true" tabindex="-1">#</a>4.3 The gate</h3>
+<p>Each of the two skills carries this item in its quality gates:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">- [ ] Each document is its template: the fixed text word for word, every
+      slot filled, every written part inside its note, no mark, note or
+      comment of the template left, and nothing added about the method.</code></pre></div>
+<h3 id="44-where-the-rules-do-not-apply"><a class="anchor" href="#44-where-the-rules-do-not-apply" aria-hidden="true" tabindex="-1">#</a>4.4 Where the rules do not apply</h3>
+<ul>
+<li>The atlas. A script writes it (chapter 5).</li>
+<li>Intake records, sweep records and seal plans. This release does not
+touch them.</li>
+<li>A management file written before v0.19. It is a record.</li>
+</ul>
+<p>v0.14.0 §3.5 lists the management documents among the places where
+<code>## Writing for the Reader</code> does not apply. That still holds: the three
+written documents follow the section of §4.1 instead.</p>
+<hr>
+<h2 id="5-the-atlas-script"><a class="anchor" href="#5-the-atlas-script" aria-hidden="true" tabindex="-1">#</a>5. The Atlas Script</h2>
+<h3 id="51-where-it-lives"><a class="anchor" href="#51-where-it-lives" aria-hidden="true" tabindex="-1">#</a>5.1 Where it lives</h3>
+<p>The script is in <code>skills/hsdd-checkpoint/scripts/</code>, and the Setup of
+<code>hsdd-checkpoint</code> copies that directory verbatim to
+<code>hsdd/scripts/checkpoint/</code> (§8.1). This follows <code>hsdd-seal</code>, <code>hsdd-intake</code>
+and <code>hsdd-jira</code>. <code>hsdd-summary</code> is not its home, because a project may run
+checkpoints without <code>hsdd/summary/</code>.</p>
+<ul>
+<li><code>atlas.mjs</code> is the command. The modules it uses are under <code>lib/</code>.</li>
+<li><code>md.mjs</code> and <code>extract-plan.mjs</code> are copies of <code>hsdd-summary</code>&#39;s files,
+byte for byte. <code>test/atlas-vendor.test.mjs</code> holds them equal, as
+<code>test/seal-vendor.test.mjs</code> does for <code>hsdd-seal</code>.</li>
+<li>The script uses Node&#39;s standard library and git. It makes no network
+call and has no other dependency.</li>
+</ul>
+<h3 id="52-the-command"><a class="anchor" href="#52-the-command" aria-hidden="true" tabindex="-1">#</a>5.2 The command</h3>
+<div class="code"><div class="code-tab"><span>text</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code>node hsdd/scripts/checkpoint/atlas.mjs --date YYYY-MM-DD [--repo PATH]... [--main-ref REF] [--out PATH]</code></pre></div>
+<ul>
+<li>Run it from the directory that holds <code>hsdd/</code>, in an implementation
+repository, like the checkpoint itself. That directory may be below the
+top level of its git repository; the script takes the path prefix from
+git.</li>
+<li><code>--date</code> is required and is a calendar date. It is the <code>Generated</code> date.
+Because the date is an argument, the same tree, repositories and date
+give the same bytes.</li>
+<li><code>--repo</code> names one other implementation repository, once per repository.
+The working directory is always one.</li>
+<li><code>--main-ref</code> names the ref to read in place of the one §5.3 finds.</li>
+<li><code>--out</code> names the output file. The default is
+<code>hsdd/management/atlas.md</code>. The file is written whole.</li>
+</ul>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Exit code</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>The atlas was written.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>An error of §5.6. The script prints one line and writes nothing.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The arguments cannot be read: <code>--date</code> is missing or is not a calendar date, an argument is unknown, or an option has no value. The script prints its usage line and writes nothing.</td>
+</tr>
+</tbody></table></div>
+<p>A warning is printed to standard error and never changes the exit code.</p>
+<h3 id="53-what-it-reads"><a class="anchor" href="#53-what-it-reads" aria-hidden="true" tabindex="-1">#</a>5.3 What it reads</h3>
+<ul>
+<li><strong>Nodes, phases, contracts and ADRs:</strong> the plan model of <code>extractPlan</code>,
+which also holds the open questions that each phase waits on (§7.3) and
+what governs each node and phase.</li>
+<li><strong>Dropped phases:</strong> the line <code>- **Status:** dropped</code> in a phase&#39;s record,
+read from the spec file as the scan of <code>hsdd-seal</code> reads it. The plan
+model does not hold it, and <code>extract-plan.mjs</code> stays byte for byte.</li>
+<li><strong>The main branch:</strong> the branch that the conventions&#39; <code>**Main line:**</code>
+names, <code>main</code> when the line is absent. The script reads <code>origin/{main}</code>
+of the spec repository when that ref exists, and the local <code>{main}</code>
+otherwise. It does not fetch. The skill tells the agent to fetch first.</li>
+<li><strong>Baselines:</strong> for each repository, the short hash of <code>HEAD</code> and the
+branch name, or <code>(detached)</code> in place of the branch on a detached
+<code>HEAD</code>. The repositories are the one of the working directory, then the
+spec repository when <code>hsdd/</code> is a submodule, then each <code>--repo</code>. The last
+item states the main ref and its commit.</li>
+<li><strong>Verification documents:</strong> the files <code>verify/{phase-id}.verification.md</code>
+in the tree of the main ref of the spec repository, read through git, and
+the same files in the working tree. The path is relative to <code>hsdd/</code>, so
+from the project root it is <code>hsdd/verify/...</code>. This holds whether or not
+<code>hsdd/</code> is a submodule, and wherever the project root sits in its git
+repository.</li>
+<li><strong>Started work:</strong> a file <code>hsdd-context/{phase-id}.md</code> or
+<code>hsdd-context/{method}/{phase-id}.md</code>, and an entry for the phase under
+<code>openspec/changes/</code> that is not archived. The script looks for both in
+the project root and in each <code>--repo</code> directory. How an entry under
+<code>openspec/changes/</code> is matched to a phase id is left to the builder of
+the script, who takes the rule from <code>hsdd-config</code> and records it in a
+comment of the script and in its test.</li>
+</ul>
+<h3 id="54-the-status-of-a-phase"><a class="anchor" href="#54-the-status-of-a-phase" aria-hidden="true" tabindex="-1">#</a>5.4 The status of a phase</h3>
+<p>The first rule that matches gives the status:</p>
+<ol>
+<li><code>dropped</code>: the phase&#39;s record holds <code>- **Status:** dropped</code>.</li>
+<li><code>done</code>: the phase&#39;s verification document is in the main ref of the
+spec repository. The working tree does not count. This is the rule the
+atlas has in v0.18. Whether the sign-off names a person stays a matter
+for the progress report, so the atlas may count a phase done that the
+progress report lists as claimed.</li>
+<li><code>in progress</code>: the phase has started work (§5.3), or a verification
+document in the working tree that is not in the main ref.</li>
+<li><code>waits on {OQ-id}</code>: the phase waits on an open question (§7.3) that is
+not <code>RESOLVED</code> in its spec. This is the rule of <code>checks-plan.mjs</code>, with
+one addition: a question that no spec defines counts as not resolved, so
+the atlas still shows the wait.</li>
+<li><code>planned</code>: every other phase.</li>
+</ol>
+<p>A dropped phase is listed in its node&#39;s table and is in no count. A phase
+that waits on several open questions names each one.</p>
+<h3 id="55-what-it-writes"><a class="anchor" href="#55-what-it-writes" aria-hidden="true" tabindex="-1">#</a>5.5 What it writes</h3>
+<p>The document has the shape of §3.4.</p>
+<ul>
+<li><strong>The summary table</strong> has one row per node that has a phase, and a
+Total row. <code>Phases</code> is the number of phases that are not dropped. No
+cell carries a warning sign.</li>
+<li><strong>A node section</strong> (<code>### {node-id}</code>) follows for each node that has a
+phase, with one row per phase and its status.</li>
+<li><strong>Retired nodes</strong> are in no diagram and no table. <code>### Retired</code> lists
+their ids, and is left out when no node is retired. A contract or ADR
+table leaves out the ids of retired nodes.</li>
+<li><strong>An as-built node</strong> shows <code>(as-built)</code> after its id, and a promoted
+node <code>(promoted)</code>. The mark stands in the tree diagram and in the
+heading of the node&#39;s section, not in the summary table, whose <code>Node</code>
+cell holds the bare id.</li>
+<li><strong>Diagrams</strong> are Mermaid flowcharts with a palette that is fixed inside
+the script: indigo for the root and for <code>external</code>, green for a node
+whose phases are all done, blue for every other node. No diagram has
+more than 20 nodes.</li>
+<li><strong>The tree diagram</strong> goes from the root down to the leaf-parents, and
+each node shows its status and its count of done phases. When it would
+have more than 20 nodes, the script draws the root with its children,
+then one diagram per child that has children. A parent with more than 19
+children is drawn in groups of at most 19 children, in the order of the
+tree, each group in a diagram of its own that repeats the parent. The
+headings of those diagrams are <code>{parent-id} (1 of {n})</code>,
+<code>{parent-id} (2 of {n})</code> and so on, for the root as well.</li>
+<li><strong>The contract overview</strong> has one node per child of the root, whether or
+not the child takes part in a contract, and one arrow per pair of
+producer and consumer, labelled with the ids of the contracts between
+them. When that is more than 20 nodes, it draws only the children that
+are an end of an arrow. A contract with no producer among the active
+nodes comes from a node <code>external</code>. A detail diagram follows for each
+parent node whose children exchange contracts, drawn the same way over
+its children, with no <code>external</code> node: only a contract whose producer and
+consumer are both under the children of that parent is drawn. A contract
+diagram that would still have more than 20 nodes is not drawn, and the
+document says so in a sentence that the script fixes: &quot;The diagram is
+left out because it would have more than 20 nodes. The table lists every
+contract.&quot;</li>
+<li><strong>The colours of a tree diagram</strong> are indigo for the root, green for a
+node whose phases are all done and blue for every other node. In a
+contract diagram every node is blue and <code>external</code> is indigo.</li>
+<li><strong><code>## Contracts</code> and <code>## ADR coverage</code></strong> hold the one word <code>None.</code> when
+the tree has no contract or no ADR.</li>
+</ul>
+<p>A golden file, <code>test/fixtures/atlas/expected.md</code>, fixes the layout that
+this section leaves open.</p>
+<h3 id="56-errors-and-warnings"><a class="anchor" href="#56-errors-and-warnings" aria-hidden="true" tabindex="-1">#</a>5.6 Errors and warnings</h3>
+<p>In each of these cases the script prints one line that says what is
+missing, exits with code 1 and writes nothing:</p>
+<ul>
+<li>Neither <code>origin/{main}</code> nor <code>{main}</code> is a commit, or <code>--main-ref</code> names a
+ref that is not one.</li>
+<li><code>hsdd/spec/</code> does not exist or holds no root.</li>
+<li>A <code>--repo</code> path is not a directory.</li>
+</ul>
+<p>Each entry that <code>extractPlan</code> reports as unparsed is printed as a warning,
+and the atlas is still written.</p>
+<h3 id="57-what-the-skill-does-with-it"><a class="anchor" href="#57-what-the-skill-does-with-it" aria-hidden="true" tabindex="-1">#</a>5.7 What the skill does with it</h3>
+<p><code>hsdd-checkpoint</code> fetches the main branch of the spec repository, runs the
+command, and never edits the output. Something in the atlas that looks
+wrong is a finding in the progress report, and its fix is in the tree. A
+remark that a model used to add to the atlas, such as an ADR whose
+<code>affects</code> and <code>Governed by</code> disagree, is a finding too.</p>
+<hr>
+<h2 id="6-reading-the-two-forms"><a class="anchor" href="#6-reading-the-two-forms" aria-hidden="true" tabindex="-1">#</a>6. Reading the Two Forms</h2>
+<h3 id="61-the-rule"><a class="anchor" href="#61-the-rule" aria-hidden="true" tabindex="-1">#</a>6.1 The rule</h3>
+<p>Each script and each skill that reads a management file or a phase plan
+reads the v0.18 form and the v0.19 form. No run converts a document from
+one form to the other.</p>
+<p>The scripts below work today, and the owner&#39;s rule is that a path that
+works is left alone. Each change is therefore limited to reading a second
+form, and each has a fixture in the v0.18 form that must still pass.</p>
+<h3 id="62-the-checkpoint-page"><a class="anchor" href="#62-the-checkpoint-page" aria-hidden="true" tabindex="-1">#</a>6.2 The checkpoint page</h3>
+<p><code>extract-checkpoint.mjs</code> of <code>hsdd-summary</code> changes in four places:</p>
+<ul>
+<li><strong>Header fields.</strong> A field is read from a list item (<code>- **Field:** value</code>) as well as from a paragraph line (<code>**Field:** value</code>). A nested
+list under a field with no value is that field&#39;s value, with the items
+joined by <code>·</code>. A header that holds both forms is read whole (§2.4).</li>
+<li><strong>The atlas.</strong> The summary table of §3.4 is read. When the table has no
+<code>Live</code> column, the count of live phases of a node is its <code>Phases</code> cell,
+and what remains is the number <code>Phases</code> minus <code>Done</code>, written as a
+string, or the empty string when either cell holds no number. When the
+table has a <code>Live</code> column, the extractor does what it
+does today: the live count is the <code>Live</code> cell, and what remains is the
+text of the <code>Planned</code> cell. The script of chapter 5 writes no warning
+sign in the <code>Done</code> cell, so the page shows no warning for an atlas that
+the script wrote.</li>
+<li><strong>Waivers.</strong> The table is read with a <code>Reason</code> column as well as with a
+<code>Disposition</code> column.</li>
+<li><strong>Decision ids</strong> (§10.5). A decision id is one or two capital letters, a
+hyphen and a number, such as <code>D-1</code> or <code>A-1</code>. An Agenda paragraph that
+starts with such an id in bold is a decision; before, only <code>D-n</code> was
+read. A plan that <code>hsdd-auto</code> started names its decisions by the letter
+of the sync, and a carried decision keeps its id (§8.1).</li>
+</ul>
+<p>The extractor changes in these four places only. The templates keep
+every other form it reads (chapter 3). These differences need no code:</p>
+<ul>
+<li><code>Mode</code> for <code>Method</code>, and <code>Date</code> for <code>Created</code>. No script reads any of
+these fields by its name.</li>
+<li>The first sentence of the Bottom line without its label. The extractor
+already takes the first paragraph when no label is found.</li>
+<li>The gate status table without a Movement column and with the unmet
+items only.</li>
+<li>The Legend section, whose table has no <code>ID</code> column.</li>
+</ul>
+<p>Two views of the checkpoint page change, because the v0.19 form shows
+badly in them:</p>
+<ul>
+<li><strong>A decision&#39;s options.</strong> A part of a decision&#39;s text whose lines all
+start with <code>- </code> is shown as a list. Every other part is shown as a
+paragraph, as before.</li>
+<li><strong>A reached milestone with no items.</strong> The gate status table lists only
+the unmet items, so a reached milestone has none. Its page says
+<code>Every gate item is met.</code> A milestone that is not reached and has no
+items shows its row of the table, as before.</li>
+</ul>
+<p>No other view, check or schema changes, except the label and the message
+of §7.2 and the decision ids. For the decision ids, <code>dependsRefs</code> in
+<code>graph.mjs</code> reads an id in a Depends cell as a decision when an Agenda
+defines it, and the schema of the checkpoint model takes the id of the
+form above. A <code>D-n</code> id is read as before.</p>
+<p><code>test/management-forms.test.mjs</code> holds the fixture tree&#39;s progress report
+and execution plan of 2026-10-02 in the v0.19 form, and compares the model
+they give with the model of the same documents in the v0.18 form:</p>
+<ul>
+<li>It compares strictly everything that the template leaves to the
+document: ids, owners, lanes, ticks, finding links, severities,
+fractions, dates and waivers.</li>
+<li>Text that the template words itself cannot equal the v0.18 text: the
+heading of a sync and its Entry, Exit and Unblocks lines, a decision&#39;s
+options, a prompt, a <code>Why</code> line, the fixed rows and columns of the
+Ownership split, External tracks and Timeline, and the weekly sync
+point. The test compares such text by its ids, lanes and ticks. A v0.19
+step always shows its run mode, and the v0.18 fixture shows none for two
+steps, so the test leaves out their mode. It names each exclusion in one
+place, with the template text that causes it, and checks the v0.19 text
+as written.</li>
+<li>It proves that the checks of the checkpoint page and the plan graph give
+the same result for both forms, and that the v0.19 documents add no
+unparsed entry.</li>
+</ul>
+<h3 id="63-hsdd-seal"><a class="anchor" href="#63-hsdd-seal" aria-hidden="true" tabindex="-1">#</a>6.3 <code>hsdd-seal</code></h3>
+<p>When the header of the milestone document is a list, <code>close.mjs</code> adds the
+<code>Sealed</code> line directly after the last item of that list, with no blank
+line before it (§2.5). The header is found as §2.1 defines it, so a line
+that is not a list item after the list does not move the item. Under a v0.18 header it does what it does today.</p>
+<h3 id="64-the-phase-plan"><a class="anchor" href="#64-the-phase-plan" aria-hidden="true" tabindex="-1">#</a>6.4 The phase plan</h3>
+<p><code>extract-plan.mjs</code> reads both markers of a waiting phase (§7.3).</p>
+<h3 id="65-the-skills-as-readers"><a class="anchor" href="#65-the-skills-as-readers" aria-hidden="true" tabindex="-1">#</a>6.5 The skills as readers</h3>
+<ul>
+<li><code>hsdd-checkpoint</code> reads the gate status of the previous progress report
+to see whether a milestone is late for two reports in a row. That report
+may be in the v0.18 form, which lists the met items too and may have a
+Movement column.</li>
+<li><code>hsdd-checkpoint</code> ticks and seals a milestone document in either form,
+and never moves one to the v0.19 form.</li>
+<li><code>hsdd-milestone</code> takes a progress report in either form as its Basis,
+and its new document may replace a v0.18 document.</li>
+</ul>
+<h3 id="66-copies"><a class="anchor" href="#66-copies" aria-hidden="true" tabindex="-1">#</a>6.6 Copies</h3>
+<p><code>extract-plan.mjs</code> and <code>md.mjs</code> are the same bytes in <code>hsdd-summary</code>,
+<code>hsdd-seal</code>, <code>hsdd-intake</code>, <code>hsdd-jira</code> and <code>hsdd-checkpoint</code>. A change is
+made in <code>hsdd-summary</code>&#39;s file and copied to the others, and the vendor
+tests hold the copies equal.</p>
+<hr>
+<h2 id="7-the-word-for-a-phase-that-waits"><a class="anchor" href="#7-the-word-for-a-phase-that-waits" aria-hidden="true" tabindex="-1">#</a>7. The Word for a Phase That Waits</h2>
+<h3 id="71-the-replacement"><a class="anchor" href="#71-the-replacement" aria-hidden="true" tabindex="-1">#</a>7.1 The replacement</h3>
+<p>The owner&#39;s ruling (§1.1) is about what a person reads in a generated
+document. The replacement for &quot;contingent&quot; is &quot;waits on&quot;: a phase waits on
+an open question. A <strong>waiting phase</strong> is the short name for such a phase.</p>
+<p>The table of open questions already has a <code>Waits on</code> column, which names
+who answers the question. The two uses agree: the phase waits on the
+question, and the question waits on the person or the team that answers
+it.</p>
+<p>A phase may wait on any open question. A phase waits on an external answer
+when its question carries <code>ext:</code> in that column. Only those phases are in
+the <code>Waiting on an external answer</code> section of a milestone document and in
+the row of that name in a progress report. The atlas shows <code>waits on</code> for
+every waiting phase.</p>
+<h3 id="72-what-is-written-from-this-release-on"><a class="anchor" href="#72-what-is-written-from-this-release-on" aria-hidden="true" tabindex="-1">#</a>7.2 What is written from this release on</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Where</th>
+<th>v0.18</th>
+<th>v0.19</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The Dependencies line of a phase</td>
+<td><code>contingent (OQ-B7)</code></td>
+<td><code>waits on OQ-B7</code></td>
+</tr>
+<tr>
+<td>A <code>request</code> entry of the pending section</td>
+<td><code>contingent phases:</code></td>
+<td><code>waiting phases:</code></td>
+</tr>
+<tr>
+<td>The status of a phase in the atlas</td>
+<td><code>contingent (OQ-id)</code></td>
+<td><code>waits on {OQ-id}</code></td>
+</tr>
+<tr>
+<td>The section of a milestone document</td>
+<td><code>## Contingent tail</code></td>
+<td><code>## Waiting on an external answer</code></td>
+</tr>
+<tr>
+<td>The row of a progress report&#39;s Bottom line</td>
+<td>the &quot;externally-contingent&quot; count</td>
+<td><code>Waiting on an external answer</code></td>
+</tr>
+<tr>
+<td>The plan page, the label of a phase&#39;s open questions</td>
+<td>&quot;Contingent on&quot;</td>
+<td>&quot;Waits on&quot;</td>
+</tr>
+<tr>
+<td>The plan page, the message of the check</td>
+<td>&quot;{phase} is contingent on {OQ-id} ({status})&quot;</td>
+<td>&quot;{phase} waits on {OQ-id} ({status})&quot;</td>
+</tr>
+<tr>
+<td>Skill text</td>
+<td>&quot;a contingent phase&quot;</td>
+<td>&quot;a phase that waits on an open question&quot;, or &quot;a waiting phase&quot;</td>
+</tr>
+<tr>
+<td>Skill text</td>
+<td>&quot;a contingency&quot;</td>
+<td>&quot;a wait&quot;</td>
+</tr>
+</tbody></table></div>
+<p>A phase that waits on several open questions names them after the one
+<code>waits on</code>, separated by commas: <code>waits on OQ-B7, OQ-B9</code>.</p>
+<p>The text of the skills changes because the model copies it into the
+documents. The skills are <code>hsdd-phase-plan</code>, <code>hsdd-reconcile</code>,
+<code>hsdd-config</code>, <code>hsdd-milestone</code>, <code>hsdd-checkpoint</code> and <code>hsdd-summary</code>
+(chapter 8). <code>README.md</code>, the user&#39;s guide and the interactive guide follow
+(§8.5). <code>hsdd-jira</code> already uses the label &quot;Waits on&quot;.</p>
+<p>v0.14.0 §6.3 ends with a sentence that <code>hsdd-phase-plan</code> carries. From
+this release on it reads: &quot;A phase that must not start before the answer
+is still a waiting phase&quot;.</p>
+<h3 id="73-what-is-read"><a class="anchor" href="#73-what-is-read" aria-hidden="true" tabindex="-1">#</a>7.3 What is read</h3>
+<p><code>extract-plan.mjs</code> takes the open questions that a phase waits on from
+each line of the phase&#39;s record that holds one of these:</p>
+<ul>
+<li>the word <code>contingent</code>, in upper or lower case, as today;</li>
+<li><code>waits on</code> directly followed by an open-question id.</li>
+</ul>
+<p>Every open-question id on such a line is taken. Markup around the id (a
+code span, bold or italic with <code>*</code>, a bracket) does not change the reading.
+An id between underscores, such as <code>__OQ1__</code>, is not read. A sentence that
+holds &quot;waits on&quot; with no open-question id directly after it marks nothing:
+&quot;the page waits on the API (see OQ2)&quot; does not make the phase a waiting
+phase.</p>
+<p>A fixture phase in each form proves that both give the same model.</p>
+<p>No script reads the label of a <code>request</code> entry. The tree reader of
+<code>hsdd-auto</code> counts the top-level item of an entry and treats its sub-items
+as rationale, so both labels give the same result. The skills that read
+the label, <code>hsdd-reconcile</code> and <code>hsdd-config</code>, read both.</p>
+<h3 id="74-what-keeps-its-name"><a class="anchor" href="#74-what-keeps-its-name" aria-hidden="true" tabindex="-1">#</a>7.4 What keeps its name</h3>
+<p>Identifiers inside the scripts keep their names: the field <code>contingentOn</code>
+of the plan model, the check id <code>contingent</code>, and the CSS role
+<code>status-contingent</code>. No person reads them in a generated document, and the
+schema of the plan model does not change.</p>
+<p>Documents that exist keep the word: phase plans in existing trees, the
+tutorials&#39; recorded files other than the management files that §8.5
+names, the specifications of earlier releases and past changelog entries.
+No skill rewrites a marker in a phase plan that exists.</p>
+<h3 id="75-the-sentences-about-older-plans-and-the-guard"><a class="anchor" href="#75-the-sentences-about-older-plans-and-the-guard" aria-hidden="true" tabindex="-1">#</a>7.5 The sentences about older plans, and the guard</h3>
+<p>No <code>SKILL.md</code> holds the word, and there is no exception. A skill that
+tells an agent how to read a phase plan must still say that an older plan
+is written differently, and it says so without printing the old marker.</p>
+<p>A skill that reads the Dependencies line of a phase carries this sentence
+once:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">In a phase plan written before v0.19 another word stands before the id of
+the open question. A Dependencies entry that names an open-question id is a
+wait, whichever word stands before the id.</code></pre></div>
+<p>A skill that reads a <code>request</code> entry carries this sentence once:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">In a `request` entry written before v0.19 the sub-item that lists the
+phases has another label. Read the sub-item that lists phase ids as
+`waiting phases:`, whichever label it has.</code></pre></div>
+<p>These sentences are for an agent. The rule of the scripts is that of §7.3
+and does not change.</p>
+<p>A test fails when the word, or a word that starts with &quot;contingen&quot;,
+appears in any of these places:</p>
+<ul>
+<li>a <code>SKILL.md</code>;</li>
+<li>a template file under <code>skills/</code>;</li>
+<li>a string that a script prints into a document or a page. The test takes
+the names that §7.4 keeps and the pattern that reads the old marker
+(§7.3) out of the whole source of each script, and fails on any form of
+the word that is left, in a string or in a comment.</li>
+</ul>
+<p>The guides may hold the word in one place, the note on upgrading from
+0.18.0 (§8.5).</p>
+<hr>
+<h2 id="8-skill-deltas"><a class="anchor" href="#8-skill-deltas" aria-hidden="true" tabindex="-1">#</a>8. Skill Deltas</h2>
+<p>Each is a change to a skill&#39;s text. The chapter that states the rule is
+named; this chapter says where the text goes. A sentence that another test
+pins in a skill stays word for word.</p>
+<h3 id="81-hsdd-checkpoint"><a class="anchor" href="#81-hsdd-checkpoint" aria-hidden="true" tabindex="-1">#</a>8.1 <code>hsdd-checkpoint</code></h3>
+<ul>
+<li><strong>The Management Layer.</strong> The line for the atlas says that the script
+writes it. The chain rules name the header fields as list items, and say
+that the header of an older document is valid and is never rewritten
+(§2.3, §2.4). They also say that a milestone document carries
+<code>Supersedes</code> only when it replaces an older one, that <code>Repo baselines</code>
+has one item when <code>hsdd/</code> is a plain directory of the project&#39;s one
+repository, and that a document is published when the run commits it at
+step 9, so that the later steps of the same run may complete it.</li>
+<li><strong><code>## Setup (first run in a project)</code></strong>, a new section after
+<code>## Where This Runs, and What It Needs</code>, in the wording of <code>hsdd-seal</code>&#39;s
+Setup: copy this skill&#39;s <code>scripts/</code> directory verbatim to
+<code>hsdd/scripts/checkpoint/</code>. That directory is in the skill&#39;s write
+scope, and the run that copies it commits it with its documents
+(step 9).</li>
+<li><strong>Process, step 1.</strong> A project whose <code>hsdd/</code> is a plain directory of its
+one repository has one baseline.</li>
+<li><strong>Process, step 2.</strong> The counts of open and closed intakes go in the
+closing report (step 8), not in a document.</li>
+<li><strong>Process, steps 3 and 4.</strong> Each points at its template in place of
+&quot;(shape below)&quot;.</li>
+<li><strong>Process, step 5.</strong> Fetch the main branch of the spec repository. Run
+<code>node hsdd/scripts/checkpoint/atlas.mjs --date {YYYY-MM-DD}</code> with one
+<code>--repo {path}</code> for each other implementation repository. On an exit
+code other than 0, report the script&#39;s message and stop the run; the
+progress report and the plan then stay written and uncommitted, and the
+closing report says so. A warning that the script prints is a finding of
+the run, with its step in the plan. Never edit the output (§5.7).</li>
+<li><strong>Process, step 6.</strong> The step writes the two fixed lines of the gate
+status section (§3.1), in the words of the template. With no milestone
+document, the section holds the one line that the template gives. When
+a tick seals the milestone document, the Bottom line sentence of the
+progress report says that the campaign closed, and the closing report
+recommends <code>hsdd-milestone</code>. The step names the two re-baseline triggers
+as <code>hsdd-milestone</code> does, the slip trigger and the scope trigger, and
+carries this sentence (§10.5): &quot;The phase totals moved when the gates of
+the milestone document no longer hold the plan: a planned phase of a
+node that the gates name is in no gate, or a gate names a phase that is
+dropped.&quot;</li>
+<li><strong><code>## Writing a Management File</code></strong>, the block of §4.1, directly before
+<code>## Document Shapes</code>.</li>
+<li><strong><code>## Document Shapes</code>.</strong> The section no longer lists the sections of a
+document. It opens with the paragraph below, then says that <code>{project}</code>
+is the id of the root node and that <code>{main-branch}</code> is the branch that
+step 1 names, and then keeps, for each document, only the rules that
+decide content and that the template cannot show.<ul>
+<li>Progress report: what each row of the Bottom line counts, as the table
+of §3.1 states it; the grandfathered-contracts row and its set source; that the gate status
+section is the record that the next report compares with; the velocity
+rule for retro phases (v0.17.0 chapter 5).</li>
+<li>Execution plan: a row of the Legend table is written only for a code
+that the plan uses; a sync gets a section when a step, a decision or
+the start of a lane waits on it, and the weekly sync gets none; an
+Unblocks line lists only the steps that wait on nothing but the sync,
+and a step that also waits on another step is left out of the line and
+names both in its Depends cell; a decision is defined once, in the
+Agenda of its sync; an Action cell holds one sentence; every step has
+exactly one detail block; the plan graph is drawn from the tables, has
+at most 20 nodes and shows batches of steps, never single phases; an
+accepted guardrail keeps its number and is never deleted, a proposal
+that the sync accepted is copied without <code>Proposed:</code> under the next
+free number, and a rejected one is left out with a line in the Change
+log; a proposal has no number of its own until it is accepted, so the
+list is numbered in order, accepted rules first.</li>
+<li>Atlas: the script writes it. The subsection keeps the status rules of
+§5.4 in short form and says that the script applies them. The stamp
+text of v0.18 is gone.</li>
+</ul>
+</li>
+<li><strong><code>## Document Shapes</code>, after the trials.</strong> Three rules of the execution
+plan gain a sentence:<ul>
+<li>Decisions: a decision carried from the previous plan keeps its ID, and
+a new one takes the next free number in that plan&#39;s form, <code>D-n</code> in a
+first plan. When the previous plan names a decision by the letter of
+its sync (<code>A-n</code> in Sync A), a new decision takes the letter of its own
+sync.</li>
+<li>Step tables: the prefix of a new step is never a letter that the
+Legend gives to another code, a letter that the plan&#39;s decisions use
+(<code>D</code> in a first plan), <code>E</code>, <code>F</code> or <code>M</code>; a carried step keeps its ID,
+and its Legend row lists the IDs one by one.</li>
+<li>Timeline: its week numbers are those of the milestone document; with no
+milestone document, week 1 is the week that holds the plan&#39;s <code>Date</code>.
+The skill adds no sentence for the case after a re-baseline: a plan is
+not rewritten after it is published, so its week numbers stay those of
+the milestone document that was current when it was written, until the
+next checkpoint.</li>
+</ul>
+</li>
+<li><strong><code>## Document Shapes</code>, on 2026-12-18 (§10.5).</strong> The Step details rule
+of the execution plan gains three sentences: a step that does not run as
+soon as its Depends cell is met opens its block with a <code>When</code> line, one
+sentence that states the condition; a condition is never written in the
+Unblocks line of a sync, in the Action cell or after the prompt; a step
+that needs more than one prompt holds them in one code block, one prompt
+on each line, in the order to run them.</li>
+<li><strong>Quality Gates.</strong> The gate of §4.3 is added. The two gates for the
+atlas become one: &quot;The atlas is the script&#39;s output, unedited.&quot; The gate
+on baselines and companion links names the header list.</li>
+<li><strong>Anti-Rationalization.</strong> The row about patching last week&#39;s atlas
+answers: run the script.</li>
+<li><strong>Words.</strong> Each use of the old word is replaced as §7.2 says, and the
+skill carries the first sentence of §7.5 once.</li>
+</ul>
+<p>The opening paragraph of <code>## Document Shapes</code>:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown">A document that you write has a template in this skill&#39;s `templates/`
+directory. Read the template before you write. Copy the fixed text word for
+word, fill each `{slot}`, write each `«write: ...»` part within its note,
+and copy no comment. `## Writing a Management File` above gives the rules.</code></pre></div>
+<h3 id="82-hsdd-milestone"><a class="anchor" href="#82-hsdd-milestone" aria-hidden="true" tabindex="-1">#</a>8.2 <code>hsdd-milestone</code></h3>
+<ul>
+<li><strong>Description.</strong> The v0.18 name of the tail leaves it (§7.2).
+&quot;Re-baseline&quot; stays, as the name of the operation and in the triggers.</li>
+<li><strong>Opening, core principle, the note under When to Use, and the
+precondition note.</strong> Each is rewritten in plain sentences, because the
+model copied their phrasing into documents (§1.1). The note on fewer than
+two gate records says that the check &quot;cannot be checked before the second
+report&quot;.</li>
+<li><strong>When to Use.</strong> The two triggers have one wording, the same two
+conditions as step 6 of <code>hsdd-checkpoint</code>: the slip trigger is a
+milestone late in two progress reports in a row, and the scope trigger
+is a change that moved the phase totals. When to Use carries the
+sentence of §8.1, step 6, that says when the phase totals moved, word for
+word. The opening names no trigger.</li>
+<li><strong>Process, step 2.</strong> The source of the rate goes to the <code>Rate</code> line of
+the header (§3.3).</li>
+<li><strong>Process, step 5.</strong> The step keeps its two rules: the <code>ext:</code> mark
+decides which phases leave the launch gate, and a phase that waits on a
+decision of the project&#39;s own organisation stays in the gate with an
+owner and a date. It names the section <code>Waiting on an external answer</code>,
+and carries the first sentence of §7.5.</li>
+<li><strong>Process, step 6.</strong> A document that replaces an older one carries
+<code>Supersedes</code>, <code>Previous window</code> and <code>Why it moved</code> (§3.3).</li>
+<li><strong>Process, step 7</strong>, a new step. The closing report is the reply to the
+user and is not part of the document. It says what the run wrote or
+changed, the missing plans when step 1 stopped, and each finding that it
+recorded. After a re-baseline it also says what changed, why and what
+was decided, and where that decision is written.</li>
+<li><strong>Findings This Skill Produces.</strong> A finding is a line of the change log
+in the form the template gives.</li>
+<li><strong><code>## Writing a Management File</code></strong>, the block of §4.1, directly before
+the <code>## Document Shape</code> section.</li>
+<li><strong><code>## Document Shape</code>.</strong> The section opens with the paragraph of §8.1,
+names <code>templates/milestones.md</code>, and keeps only the rules that the
+template cannot show.</li>
+<li><strong>Quality Gates and Anti-Rationalization.</strong> The gate of §4.3 is added.
+The rows that name the tail, the <code>How to read this</code> section or the
+<code>Tracking</code> section follow the template.</li>
+</ul>
+<h3 id="83-the-other-skills"><a class="anchor" href="#83-the-other-skills" aria-hidden="true" tabindex="-1">#</a>8.3 The other skills</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Skill</th>
+<th>Edit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hsdd-phase-plan</code></td>
+<td>The Dependencies marker and the label of a <code>request</code> entry (§7.2); &quot;a wait&quot; and &quot;a waiting phase&quot; in its rules, its checklist and its tables; the row of its unattended table reads &quot;A wait on a question with no minted id&quot;; the sentence of v0.14.0 §6.3 as §7.2 gives it; the section of a milestone document by its new name; both sentences of §7.5, once each.</td>
+</tr>
+<tr>
+<td><code>hsdd-reconcile</code></td>
+<td>The label of a <code>request</code> entry and &quot;waiting phases&quot; in its steps and its table (§7.2); the second sentence of §7.5 once.</td>
+</tr>
+<tr>
+<td><code>hsdd-config</code></td>
+<td>&quot;waiting phases&quot; in the reconcile check, the quality gate and the table (§7.2); the second sentence of §7.5 once.</td>
+</tr>
+<tr>
+<td><code>hsdd-summary</code></td>
+<td>&quot;waiting phases&quot; in the list of what the plan page checks (§7.2).</td>
+</tr>
+</tbody></table></div>
+<p><code>hsdd-seal</code>, <code>hsdd-auto</code>, <code>hsdd-intake</code> and <code>hsdd-jira</code> are searched for a
+text that names a section or a header form that this release changes. A
+text that tells an agent what to write gets the v0.19 name. A text that
+tells an agent or a script what to read in an older document stays.</p>
+<h3 id="84-scripts"><a class="anchor" href="#84-scripts" aria-hidden="true" tabindex="-1">#</a>8.4 Scripts</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>File</th>
+<th>Change</th>
+<th>Stated in</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>skills/hsdd-checkpoint/scripts/</code> (new)</td>
+<td>The atlas script and its two vendored files</td>
+<td>chapter 5</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-summary/scripts/extract-checkpoint.mjs</code></td>
+<td>List headers, the atlas table, the <code>Reason</code> column, decision ids</td>
+<td>§6.2</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-summary/scripts/graph.mjs</code> and <code>checkpoint-model.schema.json</code></td>
+<td>Decision ids</td>
+<td>§6.2</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-summary/scripts/views-checkpoint.mjs</code></td>
+<td>A decision&#39;s options as a list, and the gate of a reached milestone with no items</td>
+<td>§6.2</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-summary/scripts/extract-plan.mjs</code> and its copies</td>
+<td>The second marker</td>
+<td>§7.3, §6.6</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-summary/scripts/checks-plan.mjs</code></td>
+<td>The message of the check</td>
+<td>§7.2</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-summary/scripts/views-plan.mjs</code></td>
+<td>The label &quot;Waits on&quot;</td>
+<td>§7.2</td>
+</tr>
+<tr>
+<td><code>skills/hsdd-seal/scripts/lib/close.mjs</code></td>
+<td>The <code>Sealed</code> line in a list header</td>
+<td>§6.3</td>
+</tr>
+</tbody></table></div>
+<h3 id="85-the-guides-the-readme-and-the-changelog"><a class="anchor" href="#85-the-guides-the-readme-and-the-changelog" aria-hidden="true" tabindex="-1">#</a>8.5 The guides, the README and the changelog</h3>
+<ul>
+<li><strong><code>docs/users-guide.md</code>, the section on milestones.</strong> A milestone
+document no longer explains the method, so the guide must. It states, in
+its own plain style: when a gate box is ticked and that the weekly
+checkpoint ticks it; the slip tolerance; what the three launch cases
+mean; the two reasons that the dates get a new plan; that a campaign is
+sealed when its last gate is ticked, and where the document then goes;
+and the section for phases that wait on an external answer.</li>
+<li><strong><code>docs/users-guide.md</code>, the examples of a management file</strong> use the
+list header.</li>
+<li><strong><code>docs/users-guide.md</code>, a note &quot;From 0.18.0 to 0.19.0&quot;.</strong> It tells the
+reader to copy the checkpoint scripts once, and says that older
+documents and plans stay as they are and are read. It names both markers
+of a waiting phase and says that both are read. This note is the one
+place where the guides hold the old word.</li>
+<li><strong><code>docs/guide/guide.js</code>:</strong> the new words, and the list header wherever
+it shows a management file.</li>
+<li><strong><code>README.md</code>:</strong> the row of <code>hsdd-milestone</code> and the list of
+specifications.</li>
+<li><strong><code>CHANGELOG.md</code>:</strong> the entry for 0.19.0, with a note on upgrading from
+0.18.0.</li>
+</ul>
+<p>The tutorials, on the owner&#39;s request of 2026-12-18 (§10.1):</p>
+<ul>
+<li>The progress reports, execution plans and atlases under
+<code>docs/tutorial/simple-login-update/</code> and <code>docs/tutorial/meeting-rooms/</code>
+are written again in the form of this release. Each dated document keeps
+its date, its IDs, its facts, its ticks and its links; only the form
+changes. The atlas of each tree is written by the atlas script, run
+inside this repository, so its Baselines item names this repository&#39;s
+commit.</li>
+<li>Everything else in the tutorials stays as recorded: the specs, the phase
+plans (which keep the older marker of a waiting phase), the intake
+records, the run&#39;s records and the process logs.</li>
+</ul>
+<hr>
+<h2 id="9-compatibility-and-upgrade"><a class="anchor" href="#9-compatibility-and-upgrade" aria-hidden="true" tabindex="-1">#</a>9. Compatibility and Upgrade</h2>
+<h3 id="91-upgrading-to-v0190"><a class="anchor" href="#91-upgrading-to-v0190" aria-hidden="true" tabindex="-1">#</a>9.1 Upgrading to v0.19.0</h3>
+<p>Upgrading means reinstalling the fourteen skills, then copying scripts:</p>
+<ul>
+<li>Once: <code>hsdd-checkpoint</code>&#39;s <code>scripts/</code> to <code>hsdd/scripts/checkpoint/</code>.</li>
+<li>As after any release, for each directory the project has:
+<code>hsdd/scripts/summary/</code>, <code>hsdd/scripts/seal/</code>, <code>hsdd/scripts/sweep/</code> and
+<code>hsdd/scripts/jira/</code>. Each holds a file that this release changes.</li>
+</ul>
+<p>No existing artifact is rewritten. v0.10.0 §15.1&#39;s table gains these rows:</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Change</th>
+<th>Effect on an existing project</th>
+<th>Implemented in v0.19.0 by</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The header as a list (chapter 2)</td>
+<td>From the next management file. A document already written keeps its header and is read.</td>
+<td><code>hsdd-checkpoint</code>, <code>hsdd-milestone</code>, <code>hsdd-seal</code></td>
+</tr>
+<tr>
+<td>The three templates (§3.1 to §3.3)</td>
+<td>From the next checkpoint and the next milestone run. The new document may supersede a document in the v0.18 form.</td>
+<td><code>hsdd-checkpoint</code>, <code>hsdd-milestone</code></td>
+</tr>
+<tr>
+<td>The atlas script (chapter 5)</td>
+<td>The next checkpoint overwrites <code>atlas.md</code> with the script&#39;s output, after the one copy above.</td>
+<td><code>hsdd-checkpoint</code></td>
+</tr>
+<tr>
+<td>The rules for the written parts (chapter 4)</td>
+<td>From the next written document.</td>
+<td><code>hsdd-checkpoint</code>, <code>hsdd-milestone</code></td>
+</tr>
+<tr>
+<td>Reading both forms (chapter 6)</td>
+<td>None on a project&#39;s documents. The checkpoint page renders a chain that holds both forms.</td>
+<td><code>hsdd-summary</code>, <code>hsdd-seal</code></td>
+</tr>
+<tr>
+<td>&quot;Waits on&quot; (chapter 7)</td>
+<td>A new phase and a new <code>request</code> entry carry the new marker and the new label. A phase plan that exists keeps its marker, and both are read.</td>
+<td><code>hsdd-phase-plan</code>, <code>hsdd-reconcile</code>, <code>hsdd-config</code>, <code>hsdd-summary</code></td>
+</tr>
+</tbody></table></div>
+<h3 id="92-artifact-stability"><a class="anchor" href="#92-artifact-stability" aria-hidden="true" tabindex="-1">#</a>9.2 Artifact stability</h3>
+<p>v0.10.0 §15.3 freezes the formats for the 1.0 line: a later release may
+not rename a field, change a heading or move a section. The management
+documents, the phase record and the pending section are in the frozen set.
+This release makes changes of that kind and states why each breaks
+nothing. §15.3 reads with them as its exceptions.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Change</th>
+<th>Why it is safe</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The header of a management file is a list (chapter 2).</td>
+<td>The field names stay, except the two below. The extractor of the checkpoint page and <code>hsdd-seal</code> read both forms, and a test reads a fixture in each form (§6.2, §6.3).</td>
+</tr>
+<tr>
+<td><code>Method</code> becomes <code>Mode</code>, and the plan&#39;s date field is <code>Date</code> (§3.1, §3.2).</td>
+<td>No script reads any of these fields by its name.</td>
+</tr>
+<tr>
+<td>The sections of the three written documents (§3.1 to §3.3): headings renamed, added or removed, and tables with fixed columns.</td>
+<td>Every heading, column and form that a script reads is kept, and chapter 3 lists them after each template.</td>
+</tr>
+<tr>
+<td>The atlas (§3.4): a new header, a summary table with fixed columns, new status words.</td>
+<td>The checkpoint page reads the new table: it takes the live count of a node from <code>Phases</code> and computes what remains from <code>Phases</code> and <code>Done</code> (§6.2). No script reads the status words.</td>
+</tr>
+<tr>
+<td>The marker of a waiting phase (§7.2).</td>
+<td><code>extract-plan.mjs</code> reads both markers and gives the same model (§7.3). The field <code>Dependencies</code> keeps its name.</td>
+</tr>
+<tr>
+<td>The label <code>waiting phases:</code> of a <code>request</code> entry (§7.2).</td>
+<td>No script reads the label, and the two skills that read it read both (§7.3).</td>
+</tr>
+</tbody></table></div>
+<p>No document in the v0.18 form stops being conformant. The shapes of
+chapter 3, the header form of chapter 2 and the markers of §7.2 join the
+frozen set when v0.19.0 is released.</p>
+<h3 id="93-edits-to-earlier-text"><a class="anchor" href="#93-edits-to-earlier-text" aria-hidden="true" tabindex="-1">#</a>9.3 Edits to earlier text</h3>
+<ul>
+<li>v0.10.0 §7.1: a phase that waits on an open question names the id of the
+question, in the form <code>waits on {OQ-id}</code>.</li>
+<li>v0.10.0 §8.2: the sub-item of a <code>request</code> entry is <code>waiting phases:</code>.</li>
+<li>v0.10.0 §12.2: the header fields are list items (chapter 2). The stamp
+of the atlas is the header of §3.4.</li>
+<li>v0.10.0 §12.3, §12.4 and §12.5: the required sections of each document
+are those of its template (§3.1 to §3.3).</li>
+<li>v0.10.0 §12.6: the atlas has the shape of §3.4 and is written by the
+script of chapter 5. The ADR coverage comes from <code>affects</code>.</li>
+<li>v0.10.0 §12.7: <code>hsdd-checkpoint</code> runs the script where it regenerated the
+atlas. <code>hsdd-milestone</code> puts each phase that waits on an external answer
+in the section <code>Waiting on an external answer</code>.</li>
+<li>v0.10.0 §13.3: the label and the message of §7.2.</li>
+<li>v0.10.0 §13.4: the extraction reads both forms (§6.2).</li>
+<li>v0.10.0 §14.1: the layout tree gains <code>hsdd/scripts/checkpoint/</code>.</li>
+<li>v0.10.0 §15.1: the rows of §9.1 are appended. §15.3: the exceptions of
+§9.2.</li>
+<li>v0.10.0 §18.1: the rows of chapter 10 are appended, with the provenance
+<code>reasoned-only</code> until the trials.</li>
+<li>v0.10.0 chapter 19: the terms of §1.5 are appended.</li>
+<li>v0.11.0 §12.1: the row of <code>hsdd-phase-plan</code>&#39;s table reads &quot;A wait on a
+question with no minted id&quot;.</li>
+<li>v0.12.0 §4.7: in a list header the <code>Sealed</code> line is the last item
+(§2.5).</li>
+<li>v0.14.0 §3.5 and §16.2: the reader section of <code>hsdd-checkpoint</code> and
+<code>hsdd-milestone</code> is no longer deferred (chapter 4). That of <code>hsdd-intake</code>
+still is.</li>
+<li>v0.14.0 §6.3: the last sentence reads as §7.2 gives it.</li>
+</ul>
+<hr>
+<h2 id="10-rulings-and-calls"><a class="anchor" href="#10-rulings-and-calls" aria-hidden="true" tabindex="-1">#</a>10. Rulings and Calls</h2>
+<h3 id="101-the-owners-rulings"><a class="anchor" href="#101-the-owners-rulings" aria-hidden="true" tabindex="-1">#</a>10.1 The owner&#39;s rulings</h3>
+<p>Each is the owner&#39;s, of 2026-12-17, except the last row, which is of
+2026-12-18.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Ruling</th>
+<th>His words or his act</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The header of a management file is a list.</td>
+<td>His review: the lines of the header render as one paragraph, and the header of a spec is a list already.</td>
+</tr>
+<tr>
+<td>A document does not explain what its reader knows, and its sentences are ones a person would say. The strategy of v0.14.0 is applied to the management files.</td>
+<td>His review (§1.1).</td>
+</tr>
+<tr>
+<td>Each document has a template. Text that is the same in every document is fixed, a value that the tree gives is a slot, and the model writes only what needs judgement.</td>
+<td>His direction, after the review.</td>
+</tr>
+<tr>
+<td>The templates are confirmed by him before they are built.</td>
+<td>He confirmed the four drafts in <code>review/2026-12-17-management-templates/</code> on 2026-12-17, before the changes that §10.2 lists.</td>
+</tr>
+<tr>
+<td>The first section of an execution plan explains the codes that the plan uses, with where each is defined.</td>
+<td>His request for the Legend table.</td>
+</tr>
+<tr>
+<td>The atlas is written by a script.</td>
+<td>&quot;Let&#39;s render atlas by script.&quot;</td>
+</tr>
+<tr>
+<td>No document that is generated from this release on holds the word that chapter 7 replaces. Reading it stays allowed.</td>
+<td>&quot;reading it is fine, I just want the document generated (from now on) avoids that word.&quot;</td>
+</tr>
+<tr>
+<td>The tutorials&#39; management files are written again in the form of this release (§8.5).</td>
+<td>&quot;regenerate those files&quot;, on 2026-12-18, in the same request that asked the author to make the open decisions for him (§10.5).</td>
+</tr>
+</tbody></table></div>
+<h3 id="102-the-calls-of-the-design-record-and-what-changed-in-the-drafts"><a class="anchor" href="#102-the-calls-of-the-design-record-and-what-changed-in-the-drafts" aria-hidden="true" tabindex="-1">#</a>10.2 The calls of the design record, and what changed in the drafts</h3>
+<p>These are the author&#39;s calls in the design record. The owner has not ruled
+on them; each is open to his correction. On 2026-12-18 he asked the author
+to decide the open points for him, and the calls stand (§10.5) unless he
+corrects one.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Call</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The release number is 0.19.0.</td>
+<td>It is the next minor release, and the documents change shape.</td>
+</tr>
+<tr>
+<td>The atlas script lives in <code>hsdd-checkpoint</code>, not in <code>hsdd-summary</code>.</td>
+<td>A project may run checkpoints without <code>hsdd/summary/</code> (§5.1).</td>
+</tr>
+<tr>
+<td>The atlas counts a phase done when its verification document is in the main branch, with no check of the sign-off.</td>
+<td>It is the rule the atlas has in v0.18. The sign-off is the progress report&#39;s matter (§5.4).</td>
+</tr>
+<tr>
+<td>A verification document that exists only outside the main branch makes the phase <code>in progress</code>.</td>
+<td>Somebody has worked on the phase, and the phase is not done.</td>
+</tr>
+<tr>
+<td>The overview diagram of the milestone document is dropped.</td>
+<td>The new table shows the sequence (§3.3).</td>
+</tr>
+<tr>
+<td><code>Audience</code> and <code>Execution detail</code> leave the header of the milestone document.</td>
+<td>The reader knows the audience, and <code>Companion docs</code> links the plan.</td>
+</tr>
+<tr>
+<td>The table of codes is in the execution plan only. The progress report has none.</td>
+<td>The owner asked for it in the execution plan.</td>
+</tr>
+<tr>
+<td>The tutorials are not regenerated in this release. Reversed by the owner on 2026-12-18 (§10.1, §10.5).</td>
+<td>Their management files are history.</td>
+</tr>
+<tr>
+<td>Where the checkpoint page reads a form, the templates keep the v0.18 form (the lists of &quot;what was kept&quot; in chapter 3). Against the drafts that the owner first confirmed, this changed the step table (no <code>Mode</code> column, a <code>Finding</code> column), the Findings register (no column for the plan step), the Blockers (a numbered list, not a table), the heading of a sync section, and the briefing of a step for a person (paragraphs, not a list).</td>
+<td>The checkpoint page reads these forms, and they are not what made the documents hard to read. A reviewer&#39;s check of the drafts found this.</td>
+</tr>
+<tr>
+<td>The atlas reads <code>origin/{main}</code> before the local <code>{main}</code>.</td>
+<td>A submodule is often on a detached <code>HEAD</code> with no local <code>{main}</code>, and a local branch may be behind the server (§5.3).</td>
+</tr>
+<tr>
+<td>The replacement word is &quot;waits on&quot;, in the forms of §7.2, and the text of the skills changes with it.</td>
+<td>The model copies the skills&#39; text into the documents.</td>
+</tr>
+<tr>
+<td>A phase plan that exists keeps its marker. No skill rewrites it.</td>
+<td>Existing documents are not rewritten (§7.4).</td>
+</tr>
+</tbody></table></div>
+<p>The owner confirmed the four drafts on 2026-12-17. The drafts changed after
+that in the places below, and the owner has not ruled on these changes. On
+2026-12-18 the author decided for him that they stand (§10.5). The
+files in <code>review/2026-12-17-management-templates/</code> hold the text as it is
+now, equal to the blocks of chapter 3.</p>
+<ul>
+<li>The forms that the checkpoint page reads went back to those of v0.18, as
+the table above says.</li>
+<li>The code cells of the Legend table of the execution plan. Each code cell
+holds the form of its code, such as <code>F-n</code>, with the letter n written as it
+is, where the confirmed draft held a slot.</li>
+<li>The rate is in PE per manday, as v0.10.0 §12.3 and the <code>estimate</code>
+command of <code>hsdd-summary</code> have it, and the Velocity table has the column
+<code>Mandays</code>. The confirmed drafts gave the rate per week and had a <code>Weeks</code>
+column, which was a drafting slip.</li>
+<li>The <code>Expected finish</code> row of the Bottom line holds one slot,
+<code>{date, or the reason there is no date}</code>. The confirmed draft had a slot
+followed by text that read as fixed text.</li>
+<li>The <code>Baselines</code> list of the atlas ends with the <code>main branch</code> item.</li>
+<li>The comment under <code>## Contracts</code> of the atlas says that a diagram that would
+have more than 20 nodes is not drawn, and a sentence says so. It said that
+such a diagram is split.</li>
+<li>The comment under the gate status table of the progress report has a
+variant for an unmet item that is not a phase,
+<code>☐ {item}, waits on {who or what}</code>.</li>
+<li>The comment under the header of the progress report and of the execution
+plan has a variant for a repository that holds <code>hsdd/</code> as a submodule,
+<code>`{repo}@{sha}` (branch `{branch}`, `hsdd` at `{sha}`)</code>. The comment of
+the execution plan was one line, and it became a list of variants like
+the progress report&#39;s.</li>
+<li>The comment under the header of the progress report has a variant for a
+stale page, <code>- **Stale summaries:** {pages}</code>.</li>
+<li>The variant of <code>Mode</code> for a scoped run ends with the sentence
+<code>Every other number is carried from the previous report.</code></li>
+<li>The <code>Rate</code> line of the milestone document ends with
+<code>the rate used for planning in the Basis report</code>. It said
+<code>observed in the Basis report</code>. The comment under the header has a
+variant for more than one lane.</li>
+<li>The comment under the header of the milestone document has a variant for
+a run before the first checkpoint: <code>Companion docs</code> is left out.</li>
+<li>A comment under the change log of the milestone document gives the first
+line when no progress report exists,
+<code>- {date}: created from the phase plans.</code></li>
+<li>The comment under the gate of the milestone document says what
+<code>{decision}</code> holds and when its box is ticked.</li>
+<li>The <code>Defined in</code> cell of the open-question row of the Legend is fixed
+text, <code>Open questions in the spec of its node, under `hsdd/spec/` </code>. It
+held the slot <code>{node-id}</code>, and a trial run copied the braces into its plan.</li>
+<li>The comment under the Legend table names the slots outside the code
+cells: the file names in the Finding row and the Milestone row, and the
+group name in a Step row. It said that every other cell is fixed text.</li>
+<li>The comment under the Legend table says that the Decision row shows the
+form of the plan&#39;s decisions, <code>D-n</code> unless the previous plan uses another
+letter.</li>
+<li>The comment under the Legend table says that a step carried from an older
+plan keeps its ID when its prefix is a letter that the plan&#39;s decisions
+use, <code>E</code>, <code>F</code> or <code>M</code>, and that the row of that prefix lists the IDs one by
+one. Before 2026-12-18 it said &quot;the decisions&#39; letter&quot; (§10.5).</li>
+<li>The comment under the gate status table of the progress report has a
+variant for a phase that is in progress, <code>☐ `{phase-id}`, in progress</code>,
+and one for a phase that can start now, <code>☐ `{phase-id}`, not started</code>.</li>
+<li>The blocker item of the progress report reads
+<code>Blocks {phase-ids, step-ids or milestones}</code>. It read
+<code>Blocks {phase-ids or step-ids}</code>. The comment under it gives the end of an
+item with more than one step, <code>Fix: steps {step-ids}.</code>, and says that a
+problem that blocks no phase, no step and no milestone is a finding.</li>
+<li>The Severity cell of the Findings register is the slot <code>{severity}</code>, and a
+comment under the table gives its values: <code>High</code>, <code>Medium</code> or <code>Low</code>. The
+cell held <code>High</code>, which the notation makes fixed text.</li>
+<li>The progress report has a variant for a lane with no measured rate:
+<code>not measured</code> in the Mandays, Observed rate and Rate used for planning
+cells of the Velocity table, and <code>{lane}: not measured</code> in the Observed
+rate row of the Bottom line.</li>
+<li>The comment under the change log of the milestone document says that the
+finding line is written only when the run found a problem that it does
+not fix.</li>
+<li>The comment under the header of the progress report and of the execution
+plan has a variant for a project of one repository: the <code>Repo baselines</code>
+list has one item.</li>
+<li>The label of the variant for the line <code>Late for two reports in a row</code>
+reads <code>Until two reports have evaluated this milestone document:</code>, the
+condition of step 6 of <code>hsdd-checkpoint</code>. It read <code>Fewer than two reports:</code>. The other labels of that comment are padded to the new width.</li>
+<li>A comment under the <code>Unblocks</code> line of the execution plan says that a
+step that also waits on another step is not listed there, and that its
+Depends cell names the sync and that step.</li>
+<li>A comment under the Milestones table of the milestone document says that
+the row <code>Waiting on an external answer</code> is left out when no phase waits
+on an external answer.</li>
+<li>On 2026-12-18 (§10.5): the sentence above the tables of <code>What is done</code>
+ends <code>with a sign-off</code>, where it ended <code>and a person signed it</code>; each form
+of a step detail opens with a <code>When</code> line, and a comment gives its
+variant and the one for several prompts.</li>
+</ul>
+<h3 id="103-the-calls-made-in-this-document"><a class="anchor" href="#103-the-calls-made-in-this-document" aria-hidden="true" tabindex="-1">#</a>10.3 The calls made in this document</h3>
+<p>These were made while this document was written, where the design record
+was silent or left the choice to the builder. The owner has not ruled on
+them. On 2026-12-18 he asked the author to decide the open points for him,
+and the calls stand (§10.5) unless he corrects one.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Call</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The wording of <code>## Writing a Management File</code> (§4.1), with its pair.</td>
+<td>The design record gives six rules and leaves the wording to the builder.</td>
+</tr>
+<tr>
+<td>A section with nothing to write, where no comment and no note covers the case, keeps its heading and holds <code>None.</code> (§4.1).</td>
+<td>The templates do this for Blockers, External tracks and the waiting phases. Without a default, each run would choose its own form.</td>
+</tr>
+<tr>
+<td>One quality gate in both skills (§4.3).</td>
+<td>Each skill checks its other outputs in its quality gates.</td>
+</tr>
+<tr>
+<td>The opening paragraph of <code>## Document Shapes</code> (§8.1).</td>
+<td>Both skills need the same four instructions, and a test looks for one of them.</td>
+</tr>
+<tr>
+<td>No <code>SKILL.md</code> holds the old word, with no exception. A skill that reads a phase plan says that an older plan is written differently without printing the old marker (§7.5).</td>
+<td>The design record says that the test fails when the word is in a <code>SKILL.md</code>. It wins over the implementation plan, which allowed one quoted line per skill.</td>
+</tr>
+<tr>
+<td>A second sentence of §7.5, for a skill that reads a <code>request</code> entry.</td>
+<td><code>hsdd-reconcile</code> and <code>hsdd-config</code> read the label of that entry, and an older entry has the old label.</td>
+</tr>
+<tr>
+<td>What each row of the Bottom line counts (§3.1).</td>
+<td>The template fixes the labels. The rules are those of v0.18, written per row.</td>
+</tr>
+<tr>
+<td>The header ends at the first line that is not part of its list (§2.1).</td>
+<td>The atlas has a fixed line between its header and its first heading.</td>
+</tr>
+<tr>
+<td>For an atlas table with no <code>Live</code> column, the checkpoint page takes the live count from <code>Phases</code> and computes what remains as <code>Phases</code> minus <code>Done</code>, or the empty string when a cell holds no number (§6.2).</td>
+<td>The extractor shows the <code>Planned</code> cell as &quot;Remaining&quot;. In the table of §3.4 that cell is only the count of planned phases, without those in progress and waiting.</td>
+</tr>
+<tr>
+<td>A waiting phase whose open question no spec defines is shown as <code>waits on</code> (§5.4).</td>
+<td>The atlas must show the wait and must not fail. <code>checks-plan.mjs</code> reports the undefined question elsewhere.</td>
+</tr>
+<tr>
+<td>A <code>--repo</code> path that is not a directory is an error (§5.6).</td>
+<td>An atlas written without that repository would leave out its started work and say nothing.</td>
+</tr>
+<tr>
+<td>The opening, the core principle, the note under When to Use and the precondition note of <code>hsdd-milestone</code> are rewritten (§8.2). This goes beyond the implementation plan&#39;s task for that skill.</td>
+<td>The model copied those phrases into documents (§1.1).</td>
+</tr>
+<tr>
+<td>§7.3 says that no script reads the label of a <code>request</code> entry. The design record says that <code>hsdd-auto</code>&#39;s reader reads both labels.</td>
+<td>The code: <code>hsdd-auto</code>&#39;s tree reader counts the top-level item of an entry and reads no sub-item.</td>
+</tr>
+<tr>
+<td>The exceptions to v0.10.0 §15.3 are stated (§9.2).</td>
+<td>The management documents, the phase record and the pending section are in the frozen set, and the design record does not mention the freeze.</td>
+</tr>
+<tr>
+<td>A diagram that would have more than 20 nodes: a tree diagram is split into groups of children that repeat the parent; a contract diagram falls back to the children that take part, and is not drawn when that is still too many. A contract with no active producer comes from <code>external</code> in the overview and is left out of a detail diagram. Contract diagrams are blue with an indigo <code>external</code> (§5.5).</td>
+<td>The limit holds for every diagram. The design record gives the limit and the split of the tree only.</td>
+</tr>
+<tr>
+<td><code>--main-ref</code>, the three exit codes, <code>(detached)</code>, and <code>None.</code> for a tree with no contract or no ADR (chapter 5).</td>
+<td>They are the implementation plan&#39;s answers to cases that the design record leaves open.</td>
+</tr>
+<tr>
+<td>The test of the two forms compares strictly what the template leaves to the document, and compares the text that the template words by its ids, lanes and ticks (§6.2).</td>
+<td>The design record asks for the same model. A v0.19 document carries the template&#39;s fixed words, so that text cannot equal the v0.18 text.</td>
+</tr>
+<tr>
+<td>Two views of the checkpoint page change: a decision&#39;s options are shown as a list, and a reached milestone with no items says that every gate item is met (§6.2).</td>
+<td>In the v0.19 form the options showed as one paragraph with literal dashes, and a reached milestone showed its raw table row. The design record says that no view changes.</td>
+</tr>
+<tr>
+<td>The slot <code>{project}</code> is the id of the root node (chapter 3).</td>
+<td>Every existing management file, the v0.19 fixtures and the three tutorials use the root id, so the atlas and the documents a model fills agree.</td>
+</tr>
+<tr>
+<td>The atlas script exits 2 with its usage line on an unknown argument or an option with no value, as on a bad <code>--date</code> (§5.2). The <code>(as-built)</code> and <code>(promoted)</code> marks stand in the tree diagram and the node&#39;s section heading, not in the summary table (§5.5). A contract or ADR table leaves out the ids of retired nodes (§5.5).</td>
+<td>A mistyped <code>--repo</code> that the script ignored would leave out that repository&#39;s started work and say nothing. The checkpoint page reads the summary table&#39;s <code>Node</code> cell as a node id, and a mark there would make it an unparsed entry. §5.5 puts retired nodes in no table.</td>
+</tr>
+<tr>
+<td>The header comments of the progress report and the execution plan give the form of a submodule pointer, of a stale page, and of a scoped run that carries numbers (§10.2).</td>
+<td>The chain rules pin each repository&#39;s submodule pointer, step 3 of <code>hsdd-checkpoint</code> lists stale pages, and a scoped run says that it carried numbers. No line of the templates held these values, and §4.1 lets a model add no label of its own.</td>
+</tr>
+<tr>
+<td>The milestone document&#39;s dates and <code>Rate</code> line use the rate used for planning in the Basis report, with one value per lane (§3.3).</td>
+<td>v0.10.0 §12.7 takes the rate from the report&#39;s calibration, and the Velocity table gives one rate per lane. The confirmed draft said &quot;observed&quot;.</td>
+</tr>
+<tr>
+<td>Before the first progress report, the milestone document leaves out <code>Companion docs</code>, and its change log starts with <code>created from the phase plans</code> (§3.3).</td>
+<td>No execution plan and no atlas exist yet, and no line of the template held these cases.</td>
+</tr>
+<tr>
+<td>Week 1 of the milestone document is the week that holds its <code>Date</code>. The slip tolerance is that of the document it supersedes; for a first document the user gives it. <code>hsdd-milestone</code> states both.</td>
+<td>Neither v0.18 nor the templates said where these numbers come from.</td>
+</tr>
+<tr>
+<td>The decision line of a gate names the open question&#39;s id and the decision in a few words, and its box is ticked when that question is <code>RESOLVED</code> in its spec. The comment of §3.3 says so, and so do <code>hsdd-milestone</code> and step 6 of <code>hsdd-checkpoint</code>.</td>
+<td>A gate item must be either done or not done, and the checkpoint that ticks needs the rule.</td>
+</tr>
+<tr>
+<td>The line <code>Late for two reports in a row</code> says that it cannot be checked until two progress reports have evaluated the current milestone document. A report whose section says that there is no milestone document does not count. Step 6 of <code>hsdd-checkpoint</code> says so.</td>
+<td>The first report after a milestone document is written has a previous report, but that report evaluated no document.</td>
+</tr>
+<tr>
+<td>The guard reads the whole source of each script, with the names that §7.4 keeps and the pattern that reads the old marker taken out, so a comment that holds the word fails as well as a printed string (§7.5).</td>
+<td>The implementation plan scanned quoted strings. That scan missed single-quoted strings, a string inside a nested template literal, and a string that also held the CSS role.</td>
+</tr>
+<tr>
+<td>A warning that the atlas script prints is a finding of the run, with its step in the plan. On an exit code other than 0 the run stops, the progress report and the plan stay written and uncommitted, and the closing report says so (§8.1, step 5).</td>
+<td>§5.7 speaks only of something in the atlas that looks wrong. A warning means that a part of a phase plan was not read, and the fix is in the tree.</td>
+</tr>
+<tr>
+<td>An accepted guardrail keeps its number and is never deleted. A proposal that the sync accepted is copied without <code>Proposed:</code> under the next free number, and a rejected one is left out with a line in the Change log (§8.1).</td>
+<td>The template marks a proposal and did not say what the next plan does with it.</td>
+</tr>
+<tr>
+<td>When a tick seals the milestone document, the Bottom line sentence of the progress report says that the campaign closed, and the closing report recommends <code>hsdd-milestone</code> (§8.1, step 6).</td>
+<td>A document may not name a skill (§4.1), so the recommendation moved out of the report.</td>
+</tr>
+<tr>
+<td>The counts of open and closed intakes go in the closing report, not in a document (§8.1, step 2).</td>
+<td>No line of the templates holds them.</td>
+</tr>
+<tr>
+<td>At the upgrade run, the Grandfathered contracts row gives <code>none</code> as its previous count (§3.1).</td>
+<td>There is no previous report in the new form to copy the count from.</td>
+</tr>
+<tr>
+<td><code>hsdd/scripts/checkpoint/</code> is in the write scope of <code>hsdd-checkpoint</code> and in its commit at Setup (§8.1).</td>
+<td>The script must be in the tree for the next run, and the skill&#39;s scope named only <code>hsdd/management/</code> and <code>hsdd/summary/</code>.</td>
+</tr>
+<tr>
+<td>The week numbers of an execution plan are those of the milestone document that was current when the plan was written. After a re-baseline they can differ from the new document until the next checkpoint (§8.1, Timeline).</td>
+<td>A plan is not rewritten after it is published.</td>
+</tr>
+<tr>
+<td>The sentence for a contract diagram that is not drawn is fixed in the script: &quot;The diagram is left out because it would have more than 20 nodes. The table lists every contract.&quot; (§5.5).</td>
+<td>§5.5 says that the document says so in a sentence and did not give the sentence.</td>
+</tr>
+<tr>
+<td>The rule &quot;Add nothing about the method&quot; holds for text that a document carries from an older one too: a carried decision, track, waiver or guardrail is written again without such sentences, and keeps its ID (§4.1).</td>
+<td>Both trial runs on tree A carried such sentences from the older plan, and the rule spoke only of what the model adds. The rule rewrites a carried item in the new document only, and no older document is edited: an accepted guardrail is still never deleted, and a historical document is never rewritten.</td>
+</tr>
+<tr>
+<td>An Unblocks line lists only the steps that wait on nothing but the sync. A step that also waits on another step is left out of the line, and its Depends cell names the sync and that step. The template&#39;s comment and the Sync sections rule of <code>hsdd-checkpoint</code> say so (§3.2, §8.1). The line has no variant for a step that waits on both.</td>
+<td>Both second-round trial plans wrote such a condition into the line. The plan graph draws an arrow from the sync to every step id in the line, so a condition in the line makes a false arrow, and the reader of that line is a script that works today.</td>
+</tr>
+</tbody></table></div>
+<h3 id="104-considered-and-not-chosen"><a class="anchor" href="#104-considered-and-not-chosen" aria-hidden="true" tabindex="-1">#</a>10.4 Considered and not chosen</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Alternative</th>
+<th>Why not</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Templates filled by the model for all four files, with no script.</td>
+<td>The atlas has no part that needs judgement, so a model would only copy values.</td>
+</tr>
+<tr>
+<td>A script that assembles every document from a data file that the model writes.</td>
+<td>It gives the largest saving and makes the largest change: a new data format, and a script inside the evidence pass, which works today.</td>
+</tr>
+<tr>
+<td>Editing existing documents to the new header or the new word.</td>
+<td>Historical documents are never rewritten, and the owner&#39;s ruling is about documents generated from now on. The tutorials&#39; management files are the one exception, on the owner&#39;s request of 2026-12-18 (§8.5).</td>
+</tr>
+</tbody></table></div>
+<h3 id="105-decided-for-the-owner-on-2026-12-18"><a class="anchor" href="#105-decided-for-the-owner-on-2026-12-18" aria-hidden="true" tabindex="-1">#</a>10.5 Decided for the owner on 2026-12-18</h3>
+<p>On 2026-12-18 the owner asked the author to make the open decisions for
+him and to write the tutorials&#39; management files again. The decisions in
+the table are the author&#39;s, made on that request; the owner can still
+correct each one.</p>
+<div class="tbl-wrap"><table class="tbl">
+<thead>
+<tr>
+<th>Decision</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The checkpoint page reads a decision id of any letter. A decision id is one or two capital letters, a hyphen and a number. <code>extract-checkpoint.mjs</code> reads an Agenda paragraph that starts with such an id in bold as a decision, <code>dependsRefs</code> in <code>graph.mjs</code> reads an id in a Depends cell as a decision when an Agenda defines it, and the schema of the checkpoint model takes the id (§6.2). A <code>D-n</code> id is read as before.</td>
+<td>A plan that <code>hsdd-auto</code> started names its decisions by the letter of the sync (<code>A-1</code> to <code>A-11</code> in Sync A of the <code>meeting-rooms</code> tutorial), and this release says that a carried decision keeps its ID. Before the change such a sync showed an empty agenda, each Depends cell that named one of its decisions was an unresolved reference, and nothing said that anything was missing. The final review found the gap, which is older than this release, and it was left for the owner. The schema changes too, because without it the page refuses to render such a plan.</td>
+</tr>
+<tr>
+<td>The fixed sentence above the tables of <code>What is done</code> reads &quot;A phase is done when its verification document is merged to <code>{main-branch}</code> with a sign-off.&quot; It said &quot;and a person signed it&quot;.</td>
+<td>A sign-off may be delegated (<code>{agent} for {person}</code>), and the old sentence was not true for those rows. <code>hsdd-checkpoint</code> keeps its rule for a delegated sign-off: the delegated sign-offs form one finding, for the person to ratify.</td>
+</tr>
+<tr>
+<td>The phase totals moved when the gates of the milestone document no longer hold the plan: a planned phase of a node that the gates name is in no gate, or a gate names a phase that is dropped. Step 6 of <code>hsdd-checkpoint</code> and When to Use of <code>hsdd-milestone</code> carry this sentence, and both call the two re-baseline triggers the slip trigger and the scope trigger (§8.1, §8.2). The user&#39;s guide says the same.</td>
+<td>Neither skill said what the totals are compared with. The definition can be checked at every checkpoint from the milestone document and the phase plans, and it stays true until a re-baseline changes the gates.</td>
+</tr>
+<tr>
+<td>The atlas script keeps its warning on a third-level heading under <code>## Phase Plan</code> that is not a phase, and the tutorials&#39; specs that hold a <code>### Decisions</code> section there keep it. No script and no spec changes.</td>
+<td>The warning is the plan reader&#39;s own entry, &quot;could not be read&quot;, the same entry that the plan page shows, so the atlas and the page agree. The specs are records. A project with such a heading files one finding and either waives it or moves the heading.</td>
+</tr>
+<tr>
+<td>The template text that changed after the owner confirmed the drafts stands as §10.2 lists it, with the calls of §10.3.</td>
+<td>Each change answers a case that a trial run or a review found. Taking one back would bring its case back.</td>
+</tr>
+<tr>
+<td>A step detail may open with a <code>When</code> line, one sentence that states the condition under which the step runs; the line is left out when the step runs as soon as its Depends cell is met. A step that needs more than one prompt holds them in one code block, one prompt on each line, in the order to run them. A condition is never written in the Unblocks line of a sync, in the Action cell or after the prompt (§3.2, §8.1).</td>
+<td>In all three rounds of the trials a run wrote a sentence that says when a step runs, and a step with two prompts, where the form had no place for either. The checkpoint page needs no change: it takes the first code block after <code>**Prompt:**</code>, and it shows the whole block of a detail.</td>
+</tr>
+<tr>
+<td>The prefix of a new step is never a letter that the plan&#39;s decisions use (<code>D</code> in a first plan), <code>E</code>, <code>F</code> or <code>M</code>. The rule of <code>hsdd-checkpoint</code>, §8.1 and the comment under the Legend said &quot;the letter of the plan&#39;s decisions&quot; or &quot;the decisions&#39; letter&quot;.</td>
+<td>A plan that <code>hsdd-auto</code> started names its decisions by the letter of each sync, so one plan can use several letters for its decisions (<code>A-n</code>, <code>B-n</code>).</td>
+</tr>
+<tr>
+<td>The progress reports, execution plans and atlases under <code>docs/tutorial/simple-login-update/</code> and <code>docs/tutorial/meeting-rooms/</code> are written again in the form of this release. Each dated document keeps its date, its IDs, its facts, its ticks and its links; only the form changes. The atlas of each tree is written by the atlas script, run inside this repository, so its Baselines item names this repository&#39;s commit (§8.5).</td>
+<td>The owner asked for it (§10.1). The files are written again as a transposition, not by a new checkpoint run, because a new run would add documents of 2026-12-18 and change the story that the tutorials record. The repository of the recorded run no longer exists, and a run of the script inside this repository can be repeated by anyone at that commit. The atlas&#39;s baseline then differs from the baselines that the progress report of the same day names.</td>
+</tr>
+<tr>
+<td>Everything else in the tutorials stays as recorded: the specs, the phase plans (which keep the older marker of a waiting phase), the intake records, the run&#39;s records and the process logs.</td>
+<td>They record what the runs did. The scripts read both markers of a waiting phase (§7.3), and no skill rewrites a phase plan that exists (§7.4).</td>
+</tr>
+</tbody></table></div>
+</article>
+    <footer class="doc-foot"><span>Edit or comment on <a href="https://github.com/mpurbo/hsdd/blob/main/spec/hsdd-spec-v0_19.md">GitHub</a>.</span><a href="#main">Back to top ↑</a></footer></main>
+  </div>
+  <footer class="site-foot">
+    <div class="foot-inner">
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/bb8838f04ae59e16c5c9279e02a60fa361768b22"><code>mpurbo/hsdd@bb8838f</code></a>, 2026-12-18.</p>
+      <p class="foot-links"><a href="../../changelog/">Changelog</a><a href="../../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../../">Purbo Mohamad</a></p>
+    </div>
+  </footer>
+</body>
+</html>

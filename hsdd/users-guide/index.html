@@ -38,7 +38,7 @@
     </div>
   </header>
   <div class="shell has-toc">
-    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#publishing-the-phases-to-jira" data-id="publishing-the-phases-to-jira">Publishing the phases to JIRA</a><ol><li><a href="#how-it-works" data-id="how-it-works">How it works</a></li><li><a href="#the-first-publish" data-id="the-first-publish">The first publish</a></li><li><a href="#publishing-again-after-the-phase-plan-changed" data-id="publishing-again-after-the-phase-plan-changed">Publishing again after the phase plan changed</a></li><li><a href="#a-second-epic" data-id="a-second-epic">A second Epic</a></li><li><a href="#when-the-script-stops" data-id="when-the-script-stops">When the script stops</a></li><li><a href="#behind-a-proxy" data-id="behind-a-proxy">Behind a proxy</a></li><li><a href="#upgrading-from-0170" data-id="upgrading-from-0170">Upgrading from 0.17.0</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#starting-a-tree-when-some-code-already-exists" data-id="starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0170-to-0180" data-id="from-0170-to-0180">From 0.17.0 to 0.18.0</a></li><li><a href="#from-0160-to-0170" data-id="from-0160-to-0170">From 0.16.0 to 0.17.0</a></li><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
+    <nav class="toc" id="toc" aria-label="On this page"><p class="toc-label">On this page</p><ol class="toc-list"><li><a href="#before-you-start" data-id="before-you-start">Before you start</a></li><li><a href="#how-hsdd-works" data-id="how-hsdd-works">How HSDD works</a><ol><li><a href="#plain-openspec-vs-hsdd" data-id="plain-openspec-vs-hsdd">Plain OpenSpec vs HSDD</a></li><li><a href="#the-hsdd-workflow" data-id="the-hsdd-workflow">The HSDD workflow</a></li><li><a href="#review-tiers" data-id="review-tiers">Review tiers</a></li><li><a href="#where-everything-lives" data-id="where-everything-lives">Where everything lives</a></li></ol></li><li><a href="#example-1-a-simple-project-single-level" data-id="example-1-a-simple-project-single-level">Example 1: A simple project (single level)</a><ol><li><a href="#step-1-spec-it" data-id="step-1-spec-it">Step 1: Spec it</a></li><li><a href="#step-2-one-contract" data-id="step-2-one-contract">Step 2: One contract</a></li><li><a href="#step-3-phase-plan" data-id="step-3-phase-plan">Step 3: Phase-plan</a></li><li><a href="#step-4-configure-run-review" data-id="step-4-configure-run-review">Step 4: Configure, run, review</a></li></ol></li><li><a href="#example-2-a-multi-level-system" data-id="example-2-a-multi-level-system">Example 2: A multi-level system</a><ol><li><a href="#step-1-decompose-the-root" data-id="step-1-decompose-the-root">Step 1: Decompose the root</a></li><li><a href="#step-2-recurse-into-the-backend" data-id="step-2-recurse-into-the-backend">Step 2: Recurse into the backend</a></li><li><a href="#step-3-contracts-and-a-decision" data-id="step-3-contracts-and-a-decision">Step 3: Contracts and a decision</a></li><li><a href="#step-4-phase-plan-the-leaf-parent" data-id="step-4-phase-plan-the-leaf-parent">Step 4: Phase-plan the leaf-parent</a></li><li><a href="#step-5-configure-and-switch-phase-context" data-id="step-5-configure-and-switch-phase-context">Step 5: Configure and switch phase context</a></li><li><a href="#step-6-run-verify-parallelize" data-id="step-6-run-verify-parallelize">Step 6: Run, verify, parallelize</a></li><li><a href="#step-7-parallel-leaf-parents-worktrees-reconcile" data-id="step-7-parallel-leaf-parents-worktrees-reconcile">Step 7: Parallel leaf-parents, worktrees, reconcile</a></li><li><a href="#step-8-execute-phases-on-branches" data-id="step-8-execute-phases-on-branches">Step 8: Execute phases on branches</a></li><li><a href="#the-resulting-tree" data-id="the-resulting-tree">The resulting tree</a></li></ol></li><li><a href="#example-3-a-brownfield-system-adopt-intake-promote" data-id="example-3-a-brownfield-system-adopt-intake-promote">Example 3: A brownfield system (adopt, intake, promote)</a><ol><li><a href="#step-1-extract-the-seams" data-id="step-1-extract-the-seams">Step 1: Extract the seams</a></li><li><a href="#step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written" data-id="step-2-confirm-the-tree-before-any-node-spec-or-contract-is-written">Step 2: Confirm the tree before any node spec or contract is written</a></li><li><a href="#step-3-as-built-node-specs" data-id="step-3-as-built-node-specs">Step 3: As-built node specs</a></li><li><a href="#step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach" data-id="step-4-contracts-at-v0-with-what-the-fixtures-do-not-reach">Step 4: Contracts at v0, with what the fixtures do not reach</a></li><li><a href="#step-5-prove-the-tree-and-stop" data-id="step-5-prove-the-tree-and-stop">Step 5: Prove the tree, and stop</a></li><li><a href="#step-6-route-the-prd-through-intake" data-id="step-6-route-the-prd-through-intake">Step 6: Route the PRD through intake</a></li><li><a href="#step-7-promote-the-node-then-phase-plan-it" data-id="step-7-promote-the-node-then-phase-plan-it">Step 7: Promote the node, then phase-plan it</a></li><li><a href="#step-8-living-with-a-mixed-tree" data-id="step-8-living-with-a-mixed-tree">Step 8: Living with a mixed tree</a></li><li><a href="#the-other-way-in-a-governed-tree-with-unadopted-surroundings" data-id="the-other-way-in-a-governed-tree-with-unadopted-surroundings">The other way in: a governed tree with unadopted surroundings</a></li></ol></li><li><a href="#running-the-project" data-id="running-the-project">Running the project</a><ol><li><a href="#two-roles" data-id="two-roles">Two roles</a></li><li><a href="#the-weekly-checkpoint" data-id="the-weekly-checkpoint">The weekly checkpoint</a></li><li><a href="#reading-aids" data-id="reading-aids">Reading aids</a></li><li><a href="#milestones" data-id="milestones">Milestones</a></li><li><a href="#open-questions" data-id="open-questions">Open questions</a></li><li><a href="#multi-repo-projects" data-id="multi-repo-projects">Multi-repo projects</a></li><li><a href="#adopting-on-a-project-already-underway" data-id="adopting-on-a-project-already-underway">Adopting on a project already underway</a></li></ol></li><li><a href="#unattended-runs" data-id="unattended-runs">Unattended runs</a><ol><li><a href="#first-run" data-id="first-run">First run</a></li><li><a href="#plan-and-intake-segments" data-id="plan-and-intake-segments">Plan and intake segments</a></li><li><a href="#the-stop-policy" data-id="the-stop-policy">The stop policy</a></li><li><a href="#answering-stopmd" data-id="answering-stopmd">Answering STOP.md</a></li><li><a href="#reviewing-a-segment" data-id="reviewing-a-segment">Reviewing a segment</a></li><li><a href="#isolation-on-claude-code" data-id="isolation-on-claude-code">Isolation on Claude Code</a></li></ol></li><li><a href="#publishing-the-phases-to-jira" data-id="publishing-the-phases-to-jira">Publishing the phases to JIRA</a><ol><li><a href="#how-it-works" data-id="how-it-works">How it works</a></li><li><a href="#the-first-publish" data-id="the-first-publish">The first publish</a></li><li><a href="#publishing-again-after-the-phase-plan-changed" data-id="publishing-again-after-the-phase-plan-changed">Publishing again after the phase plan changed</a></li><li><a href="#a-second-epic" data-id="a-second-epic">A second Epic</a></li><li><a href="#when-the-script-stops" data-id="when-the-script-stops">When the script stops</a></li><li><a href="#behind-a-proxy" data-id="behind-a-proxy">Behind a proxy</a></li><li><a href="#upgrading-from-0170" data-id="upgrading-from-0170">Upgrading from 0.17.0</a></li></ol></li><li><a href="#outside-the-loop" data-id="outside-the-loop">Outside the loop</a><ol><li><a href="#estimating-in-pe" data-id="estimating-in-pe">Estimating in PE</a></li><li><a href="#starting-a-tree-when-some-code-already-exists" data-id="starting-a-tree-when-some-code-already-exists">Starting a tree when some code already exists</a></li><li><a href="#a-knowledge-base-beside-the-tree" data-id="a-knowledge-base-beside-the-tree">A knowledge base beside the tree</a></li><li><a href="#small-fixes-and-small-requests-on-a-launched-system" data-id="small-fixes-and-small-requests-on-a-launched-system">Small fixes and small requests on a launched system</a></li><li><a href="#sealing-a-released-tree" data-id="sealing-a-released-tree">Sealing a released tree</a></li></ol></li><li><a href="#tips" data-id="tips">Tips</a></li><li><a href="#upgrading" data-id="upgrading">Upgrading</a><ol><li><a href="#from-0180-to-0190" data-id="from-0180-to-0190">From 0.18.0 to 0.19.0</a></li><li><a href="#from-0170-to-0180" data-id="from-0170-to-0180">From 0.17.0 to 0.18.0</a></li><li><a href="#from-0160-to-0170" data-id="from-0160-to-0170">From 0.16.0 to 0.17.0</a></li><li><a href="#from-0151-to-0152" data-id="from-0151-to-0152">From 0.15.1 to 0.15.2</a></li><li><a href="#from-0150-to-0151" data-id="from-0150-to-0151">From 0.15.0 to 0.15.1</a></li><li><a href="#from-0140-to-0150" data-id="from-0140-to-0150">From 0.14.0 to 0.15.0</a></li><li><a href="#from-0131-to-0140" data-id="from-0131-to-0140">From 0.13.1 to 0.14.0</a></li><li><a href="#from-0130-to-0131" data-id="from-0130-to-0131">From 0.13.0 to 0.13.1</a></li><li><a href="#from-0120-to-0130" data-id="from-0120-to-0130">From 0.12.0 to 0.13.0</a></li><li><a href="#from-0110-to-0120" data-id="from-0110-to-0120">From 0.11.0 to 0.12.0</a></li><li><a href="#from-0102-to-0110" data-id="from-0102-to-0110">From 0.10.2 to 0.11.0</a></li><li><a href="#from-0101-to-0102" data-id="from-0101-to-0102">From 0.10.1 to 0.10.2</a></li><li><a href="#from-0100-to-0101" data-id="from-0100-to-0101">From 0.10.0 to 0.10.1</a></li><li><a href="#from-061-or-later-to-0100" data-id="from-061-or-later-to-0100">From 0.6.1 or later to 0.10.0</a></li></ol></li></ol><div class="toc-foot"><a href="../guide/">Interactive guide →</a><a href="../tutorial/">Tutorials →</a><a href="../reference/">Skills and glossary →</a></div></nav>
     <main id="main" tabindex="-1"><header class="doc-head">
       <p class="eyebrow">User's guide</p>
       <h1>HSDD User&#39;s Guide</h1>
@@ -267,6 +267,9 @@ hsdd/adr/{nnn}-{title}.md + INDEX.md       cross-cutting decisions (hsdd-adr, re
 hsdd/scripts/gen-registry.mjs              registry generator (copied from hsdd-contract)
 hsdd/scripts/seams/                        seam extractor (copied from hsdd-adopt; adopted trees only)
 hsdd/scripts/summary/                      hsdd-summary&#39;s scripts (copied verbatim)
+hsdd/scripts/checkpoint/                   atlas script (copied verbatim from hsdd-checkpoint; present after the first checkpoint)
+hsdd/scripts/seal/                         seal scripts (copied verbatim from hsdd-seal; sealed trees only)
+hsdd/scripts/sweep/                        sweep script (copied verbatim from hsdd-intake; swept trees only)
 hsdd/scripts/auto/                         hsdd-auto&#39;s scripts (copied by its first setup step; unattended runs only)
 hsdd/scripts/jira/                         hsdd-jira&#39;s scripts (copied verbatim by the skill)
 hsdd/templates/verification.md             verification-doc template, copied from hsdd-config
@@ -1332,7 +1335,7 @@ Billing&#39;s section might read:</p>
 - confirm `auth-token@v1` consumers: [acme.backend.billing.2]
 - request `auth-token@v1`: which fixture do consumers mock against?
   - assumption: `hsdd/contract/fixture/auth-token/`
-  - contingent phases: acme.backend.billing.2</code></pre></div>
+  - waiting phases: acme.backend.billing.2</code></pre></div>
 <p>A planner may find that its node relies on a fact from a sibling that no
 contract, ADR or decision states, such as the name of a script the sibling
 provides. If the answer changes which phases exist, the planner stops and
@@ -1782,23 +1785,54 @@ repo, then writes four outputs:</p>
 <ul>
 <li>a dated <strong>progress report</strong>: what is actually done, velocity, ranked
 blockers, and a findings register;</li>
-<li>a dated <strong>execution plan</strong> that supersedes last week&#39;s: a plan graph of the
-week&#39;s shape; a section for each sync the week depends on, with its entry
-criteria, the decisions it settles, its exit criteria and what it unblocks
-per lane; step tables where every step carries a detail block; external
-tracks; and append-only guardrails;</li>
-<li>a regenerated <strong>atlas</strong>, <code>hsdd/management/atlas.md</code>, with the tree and its
-phase status, the contract graph and the ADR coverage map;</li>
+<li>a dated <strong>execution plan</strong> that supersedes last week&#39;s: a legend of the
+codes the plan uses; a plan graph of the week&#39;s shape; a section for each
+sync the week depends on, with its entry criteria, the decisions it
+settles, its exit criteria and what it unblocks per lane; step tables
+where every step carries a detail block; external tracks; and append-only
+guardrails;</li>
+<li>the <strong>atlas</strong>, <code>hsdd/management/atlas.md</code>: the tree with the status of
+each phase, the contract graph and the ADR coverage;</li>
 <li>ticked <strong>milestone gates</strong>.</li>
 </ul>
 <p>Pass the repo paths in the prompt. They differ per machine, and the skill asks
 if you leave them out. Every finding becomes a plan step or an explicit
 waiver: the review compiles into next week&#39;s work, it never just advises.</p>
+<p>The progress report and the execution plan are written from templates in
+the skill, as the milestone document is. Their headings, labels and fixed
+sentences are the same every week, and the agent writes only the parts
+that need judgment. The header of each file is a list, with one field on
+each line. The header of a progress report names the report that it
+supersedes and the commit of every repository that the pass reviewed. When
+the tree lives in its own spec repo, the item of each implementation repo
+also gives the commit that its <code>hsdd/</code> submodule points at:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># acme · Progress report (2026-10-30)
+
+- **Date:** 2026-10-30
+- **Supersedes:** [2026-10-23-progress.md](2026-10-23-progress.md)
+- **Mode:** full
+- **Repo baselines:**
+  - `acme-spec@4f2a9c1` (branch `main`)
+  - `acme-be@b81d3e0` (branch `main`, `hsdd` at `4f2a9c1`)
+  - `acme-fe@9c0e7a2` (branch `main`, `hsdd` at `4f2a9c1`)
+- **Companion docs:** [2026-10-30-execution-plan.md](2026-10-30-execution-plan.md) · [atlas.md](atlas.md)</code></pre></div>
+<p>The atlas has no part that needs judgment, so no agent writes any of it.
+A script writes the whole file. The checkpoint fetches the spec repo&#39;s main
+branch, then runs
+<code>node hsdd/scripts/checkpoint/atlas.mjs --date YYYY-MM-DD</code> and passes the
+path of every other implementation repo with <code>--repo</code>. The first checkpoint
+of a project copies the script to <code>hsdd/scripts/checkpoint/</code>. Do not edit
+the atlas: the next checkpoint overwrites it. Something in the atlas that
+looks wrong is a finding in the progress report, and its fix goes in the
+tree.</p>
 <p>The plan is written for its readers, not its author. Agent-run steps (🤖/🤝)
 carry the exact prompt to paste and a <em>Validate:</em> line. Human-only steps (👤)
 carry a <em>Why / Do / Done when</em> briefing, the fullest write-up in the plan
 rather than the tersest, because an agent mid-task can be re-prompted while
-the human at Monday&#39;s sync has only what the plan gave them.</p>
+the human at Monday&#39;s sync has only what the plan gave them. A step that
+runs only when a condition holds opens its detail with a <em>When:</em> line. A
+step that needs several prompts holds them in one code block, one prompt on
+each line, in the order to run them.</p>
 <p><strong>When new context lands mid-week</strong> (a PRD revision, a design drop, a decision):</p>
 <blockquote>
 <p><code>/hsdd-checkpoint</code> scoped. New context landed in commits <code>abc1234</code> and
@@ -1819,12 +1853,13 @@ plan, so the reviewer opens it in the same MR:</p>
 </blockquote>
 </li>
 <li><p><strong>The checkpoint page</strong> (<code>checkpoint.html</code>): the newest progress report
-and execution plan laid out for the sync. The lead sees the read, the
-gates and their movement, the syncs, the plan graph, the blockers, and
-how long each finding has been carried; each executor picks a lane and
-works its steps in order, copying prompts from the page; stakeholders see
-the verdict and the milestones in plain words. Once <code>hsdd/summary/</code>
-exists, every checkpoint renders it at step 7, before the commit lands.</p>
+and execution plan laid out for the sync. The lead sees the sentence that
+opens the progress report, the gates and their movement, the syncs, the
+plan graph, the blockers, and how long each finding has been carried;
+each executor picks a lane and works its steps in order, copying prompts
+from the page; stakeholders see the verdict and the milestones in plain
+words. Once <code>hsdd/summary/</code> exists, every checkpoint renders it at step
+7, before the commit lands.</p>
 </li>
 </ul>
 <p><code>/hsdd-summary</code> check lists any page or prose that has gone stale.</p>
@@ -1837,35 +1872,187 @@ on cell must name phases or <code>none</code>: a cell that names a node is repor
 not parsed.</p>
 <h3 id="milestones"><a class="anchor" href="#milestones" aria-hidden="true" tabindex="-1">#</a>Milestones</h3>
 <p>Once every leaf-parent in the campaign&#39;s scope is phase-planned, which is
-the first moment total scope is computable, generate the stakeholder
-document:</p>
+the first moment the total scope can be counted, generate the milestone
+document for the stakeholders:</p>
 <blockquote>
 <p><code>/hsdd-milestone</code> generate the milestone document.</p>
 </blockquote>
-<p>Each milestone is a <strong>demo</strong> (something a stakeholder can watch work) plus a
-<strong>gate</strong> (yes/no checkboxes). Externally-gated phases go to the <strong>contingent
-tail</strong>: excluded from the launch gate, each with a pre-agreed degradation path,
-so an external team&#39;s silence is a plan rather than a slip. The weekly
-checkpoint ticks the gates. <code>hsdd-milestone</code> runs again only to re-baseline,
-on a gate red two checkpoints running or a scope change the dates cannot
-absorb, and a re-baseline states the old window and the new one together, so
-slips stay visible.</p>
+<p>The document is <code>hsdd/management/{date}-milestones.md</code>. It holds the
+milestones of one campaign, the launch window, and the phases that wait on
+an external answer. Each milestone has a target date, a <strong>demo</strong> and a
+<strong>gate</strong>. The demo is what a stakeholder can see working at the target
+date. The gate is a list of boxes, one for each phase that the milestone
+adds. <code>hsdd-milestone</code> writes the document from a template, so its
+headings, labels and fixed sentences are the same in every campaign. The
+document does not explain how milestones work. This section does.</p>
+<p><strong>When a box is ticked.</strong> A box is ticked when the verification doc of its
+phase is merged to the spec repo&#39;s main branch. The document states this
+rule in one fixed sentence, which calls the verification doc by its full
+name and gives the name of your main branch: &quot;A box is ticked when the
+verification document of its phase is merged to <code>main</code>.&quot; Nobody
+ticks a box by hand, and <code>hsdd-milestone</code> never ticks one. The weekly
+checkpoint, <code>hsdd-checkpoint</code>, ticks the boxes from the same evidence that
+it counts in the progress report. A gate can also hold a line for a
+decision that your own organization must make before a phase of the gate
+can start, such as a product decision or a legal sign-off. This decision
+line names the open question, the person who decides, and the date by
+which they must decide for the milestone to keep its target. Its box is
+ticked when that open question is marked <code>RESOLVED</code> in its spec.</p>
+<p><strong>The slip tolerance.</strong> The <code>Launch window</code> section gives a slip tolerance
+in days. A milestone is late when it missed its target date by more than
+the slip tolerance of the milestone document. When <code>hsdd-milestone</code> writes
+the first document of a campaign, it asks you for the number of days. A
+document that replaces an older one keeps the slip tolerance of the older
+one.</p>
+<p><strong>The three launch cases.</strong> The launch gate is the set of milestones that
+must be met before the launch, from M1 to the last one. The <code>Launch window</code>
+section names them and counts their phases, and its table gives three
+launch dates. The dates come from the rate used for planning. Each weekly
+checkpoint measures an observed rate, in PE per manday, from the phases
+that were finished, and sets the rate used for planning from it. The
+Velocity table of the progress report shows both. The milestone document
+gives the rate used for planning of its Basis report in its <code>Rate</code> item.
+The base case is the launch date at the rate used for planning. The
+optimistic case and the pessimistic case are the earliest and the latest
+launch date that the same evidence supports, and each row says what its
+case assumes. Before the first progress report there is no rate used for
+planning yet, so the document uses the rate that the phase plans assume.
+The optimistic and the pessimistic dates are then further from the base
+date than they are after the first report. Week 1 is the week that holds
+the document&#39;s date.</p>
+<p><strong>When the dates need a new plan.</strong> Every weekly checkpoint compares the
+gates with their target dates and writes the result in the progress
+report&#39;s <code>Milestone gate status</code> section. The section ends with two lines:</p>
+<ul>
+<li><code>Late for two reports in a row</code> lists the milestones that were late in
+this report and in the previous one. Until two progress reports have
+checked the current milestone document, the line reads &quot;cannot be
+checked before the second report&quot;.</li>
+<li><code>Dates need a new plan</code> reads <code>yes</code> for one of two reasons: a milestone
+is on the line above, or the phase totals moved because the scope
+changed. The phase totals moved when the gates of the milestone document
+no longer hold the plan: a planned phase of a node that the gates name is
+in no gate, or a gate names a phase that is dropped. The line gives the
+reason and tells you to run <code>hsdd-milestone</code>.</li>
+</ul>
+<p>Running <code>hsdd-milestone</code> again for one of these reasons is called a
+re-baseline, and it either changes the gates of the same document or
+writes a new dated document. When the dates still hold, it changes the
+gates in the same file and adds a line to the change log that says why the
+dates hold. When the dates move, it writes the new document. The new
+document links the old one in its <code>Supersedes</code> item, and its
+<code>Launch window</code> section gives the previous base date beside the new one
+and says why it moved, so that the slip stays visible. You can also start
+a re-baseline yourself when you learn of a slip or a change of scope
+before a report shows it.</p>
+<p><strong>When the last box is ticked.</strong> The campaign is over. The checkpoint that
+ticks the last box seals the document: it adds <code>- **Sealed:** {date}</code> as
+the last item of the header, adds a line to the change log, and moves the
+file to <code>hsdd/management/archive/</code>. Nobody ticks or edits a sealed document
+again. After the seal the project has no unsealed milestone document, so
+run <code>hsdd-milestone</code> to write the document of the next campaign. A project
+never has more than one unsealed milestone document. When <code>hsdd-seal</code>
+closes a released tree, it seals the document in the same way.</p>
+<p><strong>Phases that wait on an external answer.</strong> A phase waits on an external
+answer when its Dependencies line names an open question that has <code>ext:</code>
+in the <code>Waits on</code> column of the open questions table in the spec that owns
+the question, and that question is not resolved. The project cannot
+promise a date that another organization controls, so such a phase is
+outside the launch gate. The document lists it in the section
+<code>Waiting on an external answer</code>, with the question it waits on and who
+answers it, when it can start, its estimate, and what ships without it.
+What ships without it is the fallback that the stakeholders accept in
+advance, so that a late answer does not move the launch. A phase that
+waits on a decision of your own organization stays in its gate, with the
+decision line described above, because someone in your organization can
+be asked to decide.</p>
+<p>A milestone document for a small campaign of the acme example, as
+<code>hsdd-milestone</code> writes it:</p>
+<div class="code"><div class="code-tab"><span>markdown</span><button class="copy" type="button" aria-label="Copy this block">Copy</button></div><pre><code class="language-markdown"># acme · Milestones (2026-11-02)
+
+- **Date:** 2026-11-02
+- **Campaign:** Merchant onboarding, first release
+- **Basis:** [2026-10-30-progress.md](2026-10-30-progress.md)
+- **Rate:** 0.3 PE per manday, the rate used for planning in the Basis report
+- **Companion docs:** [2026-10-30-execution-plan.md](2026-10-30-execution-plan.md) · [atlas.md](atlas.md)
+
+## Launch window
+
+- **Launch gate:** M1 to M2, 6 phases.
+- **Slip tolerance:** 3 days. A milestone that misses its target by more than this is late.
+
+| Case | Week | Date | Assumes |
+|---|---|---|---|
+| Optimistic | 5 | 2026-12-04 | Every full-review phase passes its first review. |
+| Base | 6 | 2026-12-11 | The team keeps the rate used for planning. |
+| Pessimistic | 7 | 2026-12-18 | Two full-review phases need a second review each. |
+
+## Milestones
+
+A box is ticked when the verification document of its phase is merged to `main`.
+
+| Milestone | Target | Phases |
+|---|---|---:|
+| M1: A merchant signs up and gets a token | week 3 (2026-11-20) | 4 |
+| M2: A merchant pays the first invoice | week 6 (2026-12-11) | 2 |
+| Waiting on an external answer | after its answer | 1 |
+| **Total** | | **7** |
+
+### M1: A merchant signs up and gets a token
+
+- **Target:** week 3 (2026-11-20)
+- **Demo:** On staging, a merchant signs up through the API and receives a
+  token.
+
+**Gate:**
+
+- [ ] `acme.backend.auth.1` Types + auth-token contract
+- [ ] `acme.backend.auth.2` Token issuance (provider X)
+- [ ] `acme.backend.auth.3` Session store
+- [ ] `acme.backend.auth.4` Auth API + wiring
+- [ ] OQ2 how long a token lives: the product lead decides by 2026-11-13
+
+### M2: A merchant pays the first invoice
+
+- **Target:** week 6 (2026-12-11)
+- **Demo:** On staging, a merchant pays the first invoice with a test card
+  and sees it marked as paid.
+
+**Gate:**
+
+- [ ] `acme.backend.billing.1` Invoice model
+- [ ] `acme.backend.billing.2` Invoice payment
+
+## Waiting on an external answer
+
+These phases are outside the launch gate. Each one starts when its answer arrives.
+
+| Phase | Waits on | Starts when | Estimate | What ships without it |
+|---|---|---|---:|---|
+| `acme.backend.billing.3` Bank payouts | OQ-B5, the bank | The bank gives the billing team access to its test system. | 1 PE | The finance team pays merchants by hand. Merchants see the payout date on their billing page. |
+
+## Change log
+
+- 2026-11-02: created from [2026-10-30-progress.md](2026-10-30-progress.md).</code></pre></div>
 <h3 id="open-questions"><a class="anchor" href="#open-questions" aria-hidden="true" tabindex="-1">#</a>Open questions</h3>
 <p>Open questions get the same discipline as contracts: minted once in the owning
 spec (<code>OQ{n}</code> at the root, <code>OQ-B3</code>-style in nodes, prefixes declared in
 <code>conventions.md</code>) with a status table (<code>OPEN</code> / <code>PARTIAL</code> / <code>RESOLVED (date)</code>);
 every other artifact cites the ID. Each question also has a detail
 subsection in the owning spec, headed with its id, a colon and a title:
-<code>### OQ-B3: Retry window</code>. Phase plans mark contingent phases
-<code>contingent (OQ-…)</code>, and both the milestone tail and the checkpoint&#39;s health
-pass are built from those markers. A plan that goes ahead on an assumed
-answer marks the Scope item that depends on it <code>(assumed, OQ-B3)</code>, so that
-reconcile finds the item when the real answer arrives. When an ADR or a
-contract settles a question, the skill that writes it marks the question
-<code>RESOLVED (date)</code> in the owning spec and adds one paragraph to its detail
-subsection that opens &quot;Resolved on {date}&quot; and says who decided and where
-the answer is. An ID that is cited but never defined, the
-classic <code>OQ-B3</code> phantom, is a finding, not a typo.</p>
+<code>### OQ-B3: Retry window</code>. The table&#39;s <code>Waits on</code> column names who answers
+the question, and <code>ext:</code> in that column marks an answer from outside your
+organization. A phase that cannot start before a question is answered is a
+<strong>waiting phase</strong>, and its Dependencies line says <code>waits on OQ-B3</code>. The
+milestone document&#39;s <code>Waiting on an external answer</code> section and the
+checkpoint&#39;s health pass are built from those markers. A plan that goes
+ahead on an assumed answer marks the Scope item that depends on it
+<code>(assumed, OQ-B3)</code>, so that reconcile finds the item when the real answer
+arrives. When an ADR or a contract settles a question, the skill that
+writes it marks the question <code>RESOLVED (date)</code> in the owning spec and adds
+one paragraph to its detail subsection that opens &quot;Resolved on {date}&quot; and
+says who decided and where the answer is. An ID that is cited but never
+defined, the classic <code>OQ-B3</code> phantom, is a finding, not a typo.</p>
 <h3 id="multi-repo-projects"><a class="anchor" href="#multi-repo-projects" aria-hidden="true" tabindex="-1">#</a>Multi-repo projects</h3>
 <p>When backend and frontend live in separate repos, keep the HSDD tree in its own
 <strong>spec repo</strong> and mount it as a git submodule <strong>at <code>hsdd/</code></strong> in each
@@ -2625,9 +2812,10 @@ inside a phase plan that has no number, such as &quot;Decisions&quot;, is not a 
 The file lists it under &quot;Sections not read as phases&quot; so that you can check
 it. The script cannot see a phase that
 is really bigger than one Phase Equivalent. Mandays appear only when you pass
-<code>--rate</code>, the number of Phase Equivalents your team finishes in a day. The
-calibration in your newest progress report replaces this file once you have
-one. If the tree is not planned yet, use the recipe below.</p>
+<code>--rate</code>, the number of Phase Equivalents your team finishes in a day. Once
+you have a progress report, its remaining effort and its expected finish
+replace this file; the expected finish comes from the rate used for
+planning. If the tree is not planned yet, use the recipe below.</p>
 <p><strong>Before the first spec, with only a PRD.</strong></p>
 <p>Stakeholders ask for a size before anyone has run <code>hsdd-spec</code>, and the only
 input is the PRD. A plain agent that has heard of HSDD will produce a number.
@@ -3551,6 +3739,45 @@ business logic, integrations, and security. Let scaffolding be <code>gate-only</
 rewritten. Each release&#39;s entry in the <a href="../changelog/">changelog</a> has the
 full list of changes. The notes below say what changes for a project in
 flight, newest release first.</p>
+<h3 id="from-0180-to-0190"><a class="anchor" href="#from-0180-to-0190" aria-hidden="true" tabindex="-1">#</a>From 0.18.0 to 0.19.0</h3>
+<p>Reinstall the fourteen skills. No existing document is rewritten. The
+release changes how the four management files are written: the progress
+report, the execution plan and the milestone document come from templates,
+a script writes the atlas, and the header of each file is a list. It also
+changes the words for a phase that waits on an open question. Then copy
+the scripts:</p>
+<ul>
+<li>Copy <code>hsdd-checkpoint</code>&#39;s <code>scripts/</code> directory to
+<code>hsdd/scripts/checkpoint/</code>. It holds the script that writes the atlas. If
+you do not copy it, the first checkpoint after the upgrade copies it and
+commits it with its documents.</li>
+<li>As after any release, copy again each of these directories that your
+project has, from the skill it came from: <code>hsdd/scripts/summary/</code>,
+<code>hsdd/scripts/seal/</code>, <code>hsdd/scripts/sweep/</code> and <code>hsdd/scripts/jira/</code>.
+Each holds a file that this release changes.</li>
+</ul>
+<p>What you already have stays as it is, and the skills and scripts still read
+it:</p>
+<ul>
+<li>A management file written before 0.19.0 keeps its header of
+<code>**Field:** value</code> lines and its sections. The checkpoint page reads both
+forms, a new document may supersede an older one, and the checkpoint
+ticks and seals an older milestone document in the form it has.</li>
+<li>A phase plan written before 0.19.0 marks a waiting phase
+<code>contingent (OQ-id)</code>. A plan written from 0.19.0 on marks it
+<code>waits on OQ-id</code>. Both are read, and an older plan is not rewritten. The
+label in a <code>request</code> entry of the pending-governance section changes in
+the same way, from <code>contingent phases:</code> to <code>waiting phases:</code>, and both
+labels are read.</li>
+</ul>
+<p>New documents use the new forms from the next checkpoint and the next run
+of <code>hsdd-milestone</code>. The next checkpoint overwrites
+<code>hsdd/management/atlas.md</code> with the script&#39;s output; do not edit it. In a
+new milestone document, the phases that wait on an external answer are in
+the section <code>Waiting on an external answer</code>.
+<a href="#milestones">Milestones</a> explains what the milestone document no longer
+says about itself, and the
+<a href="../spec/v0.19/">v0.19 specification</a> has the rules.</p>
 <h3 id="from-0170-to-0180"><a class="anchor" href="#from-0170-to-0180" aria-hidden="true" tabindex="-1">#</a>From 0.17.0 to 0.18.0</h3>
 <p>Reinstall the fourteen skills. No existing document is rewritten, and a
 project that never runs <code>hsdd-jira</code> sees no change. The release adds one
@@ -3794,7 +4021,7 @@ carries the step forward unchanged.</li>
   </div>
   <footer class="site-foot">
     <div class="foot-inner">
-      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/083ecc4ae1d2b5c4ab02f383fb8ef5424ce4dbd4"><code>mpurbo/hsdd@083ecc4</code></a>, 2026-12-16.</p>
+      <p>HSDD is open source under the <a href="https://github.com/mpurbo/hsdd/blob/main/LICENSE">Apache License 2.0</a>. Built from <a href="https://github.com/mpurbo/hsdd/commit/bb8838f04ae59e16c5c9279e02a60fa361768b22"><code>mpurbo/hsdd@bb8838f</code></a>, 2026-12-18.</p>
       <p class="foot-links"><a href="../changelog/">Changelog</a><a href="../spec/">Specification</a><a href="https://github.com/mpurbo/hsdd">GitHub</a><a href="../../">Purbo Mohamad</a></p>
     </div>
   </footer>

@@ -50,6 +50,7 @@ const SPECS = [
   { file: "hsdd-spec-v0_15.md", slug: "v0.15", label: "v0.15 delta" },
   { file: "hsdd-spec-v0_17.md", slug: "v0.17", label: "v0.17 delta" },
   { file: "hsdd-spec-v0_18.md", slug: "v0.18", label: "v0.18 delta" },
+  { file: "hsdd-spec-v0_19.md", slug: "v0.19", label: "v0.19 delta" },
 ];
 const TUTORIALS = readTutorials(SRC);
 
